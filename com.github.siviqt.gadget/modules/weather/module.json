@@ -2,7 +2,7 @@
   "format": 1,
   "id": "weather",
   "name": "Weather",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "sdk": 1,
   "kind": "combined",
   "face": 4,
@@ -12,6 +12,8 @@
   "dependencies": [],
   "settings": {
     "location": "",
-    "refresh_minutes": 15
+    "refresh_minutes": 15,
+    "sensors_enabled": 1,
+    "sensor_auto_detect": 1
   }
 }
