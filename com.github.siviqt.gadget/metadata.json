@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 14,
+      "revision": 16,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "gadget.bin",

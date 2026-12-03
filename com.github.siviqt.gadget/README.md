@@ -1,6 +1,6 @@
 # Gadget for Tanmatsu
 
-Gadget 0.6.0, SD revision 14, gives Tanmatsu six switchable workspaces for a clock, internet radio, animated eyes, weather forecasts, a demo, and system status. Install it on the SD card. Radio keeps playing while you use another workspace.
+Gadget 0.6.0, SD revision 16, gives Tanmatsu six switchable workspaces for a clock, internet radio, animated eyes, weather, a demo, and system status. Install it on the SD card. Radio and weather sensing keep running while you use another workspace.
 
 ## Controls
 
@@ -13,6 +13,10 @@ Tap the power button to turn off the display and keyboard backlights while backg
 Hold `Hyper` and press the orange triangle in the default layout, then use the arrows and `Enter` to play a station. Open Options with the red cross to add a direct MP3 or AAC stream or choose a theme. Use the orange triangle to find stations by name or country. Search looks ahead for playable streams, shows the codec and bitrate when reported, and marks HLS entries **Playback unavailable**.
 
 Press the purple diamond on a search result or `Tab` in Now Playing to see the URL, codec and available bitrate. A rate prefixed with `~` is estimated from decoded audio. Press the cyan clover to save a highlighted preview or Backspace on the player to remove the highlighted station. Station changes are saved on the SD card.
+
+## Weather
+
+Hold `Hyper` and press the green circle in the default layout. Press `Tab` to switch between Forecast and Sensors. A BMP390 connected to CATT supplies sensor temperature and station pressure every 10 seconds. In Sensors, press `F3` to detect the sensor, `F4` to toggle external sensors or `F5` to toggle automatic detection for the current session.
 
 ## ELF modules
 
