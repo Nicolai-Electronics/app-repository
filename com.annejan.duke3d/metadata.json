@@ -1,0 +1,29 @@
+{
+  "name": "Duke Nukem 3D",
+  "description": "Duke Nukem 3D (1996) on Chocolate Duke3D with sound and OPL3 music. Bring your own data - DUKE3D.GRP in /duke3d on the SD card. The Atomic Edition works - the World Tour version (Steam) and version 1.3D should.",
+  "repository_url": "https://github.com/annejan/tanmatsu-duke3d",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "3D Realms, Ken Silverman, Chocolate Duke3D contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND LicenseRef-BUILD AND LGPL-2.1-or-later AND MIT AND BSD-2-Clause AND BSL-1.0 AND Zlib",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "duke3d.bin"
+    }
+  ]
+}
