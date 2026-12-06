@@ -5,14 +5,14 @@
   "categories": [
     "games"
   ],
-  "version": "0.2.1",
+  "version": "0.3.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
     "64x64": "icon64.png"
   },
   "author": "Timur Gagiev (XProger) - Tanmatsu port by Anne Jan Brouwer",
-  "license_type": "BSD-2-Clause AND MIT AND Zlib",
+  "license_type": "BSD-2-Clause AND MIT AND MIT-0 AND Zlib",
   "license_file": "LICENSE",
   "application": [
     {
@@ -20,7 +20,7 @@
         "tanmatsu",
         "konsool"
       ],
-      "revision": 4,
+      "revision": 5,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "openlara.bin"
