@@ -1,0 +1,29 @@
+{
+  "name": "Descent",
+  "description": "Descent (1995) on DXX-Rebirth with the software renderer and sound and music. USB mouse and gamepad work. Bring your own data - descent.hog and descent.pig in /descent on the SD card. The full game (GOG or Steam) and the free shareware version work.",
+  "repository_url": "https://github.com/annejan/tanmatsu-descent",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Parallax Software, DXX-Rebirth contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-only AND LicenseRef-Parallax AND GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT AND BSD-2-Clause AND BSL-1.0 AND Zlib AND Apache-2.0 AND Unlicense",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "descent.bin"
+    }
+  ]
+}
