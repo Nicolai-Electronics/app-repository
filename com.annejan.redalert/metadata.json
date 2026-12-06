@@ -1,0 +1,29 @@
+{
+  "name": "Red Alert",
+  "description": "Command & Conquer Red Alert on Vanilla Conquer with sound and USB mouse. LAN play is untested. Bring your own data - REDALERT.MIX in /redalert and the MAIN.MIX of each CD in /redalert/allied and /redalert/soviet on the SD card. The freeware CDs work.",
+  "repository_url": "https://github.com/annejan/tanmatsu-redalert",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Westwood Studios / Electronic Arts, Vanilla Conquer contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND LicenseRef-EA-GPL-Section-7 AND MIT AND BSD-2-Clause AND Zlib",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 2,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "redalert.bin"
+    }
+  ]
+}
