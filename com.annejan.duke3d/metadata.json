@@ -1,6 +1,6 @@
 {
   "name": "Duke Nukem 3D",
-  "description": "Duke Nukem 3D (1996) on Chocolate Duke3D with sound and OPL3 music. Bring your own data - DUKE3D.GRP in /duke3d on the SD card. The add-ons Duke It Out in D.C. - Nuclear Winter and Caribbean play too: put their GRP files next to it.",
+  "description": "Duke Nukem 3D (1996) on Chocolate Duke3D with sound and OPL3 music. Bring your own data - DUKE3D.GRP in /duke3d on the SD card. The add-ons Duke It Out in D.C. - Nuclear Winter and Caribbean play too - put their GRP files next to it.",
   "repository_url": "https://github.com/annejan/tanmatsu-duke3d",
   "categories": [
     "games"
