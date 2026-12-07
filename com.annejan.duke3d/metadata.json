@@ -1,11 +1,11 @@
 {
   "name": "Duke Nukem 3D",
-  "description": "Duke Nukem 3D (1996) on Chocolate Duke3D with sound and OPL3 music. Bring your own data - DUKE3D.GRP in /duke3d on the SD card. The Atomic Edition works - the World Tour version (Steam) and version 1.3D should.",
+  "description": "Duke Nukem 3D (1996) on Chocolate Duke3D with sound and OPL3 music. Bring your own data - DUKE3D.GRP in /duke3d on the SD card. The add-ons Duke It Out in D.C. - Nuclear Winter and Caribbean play too: put their GRP files next to it.",
   "repository_url": "https://github.com/annejan/tanmatsu-duke3d",
   "categories": [
     "games"
   ],
-  "version": "0.1.0",
+  "version": "0.2.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
