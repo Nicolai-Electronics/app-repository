@@ -1,11 +1,11 @@
 {
   "name": "Shadow Warrior",
-  "description": "Shadow Warrior (1997) on JFShadowWarrior with sound and music. Bring your own data - SW.GRP and track02.ogg to track14.ogg in /shadowwarrior on the SD card. Version 1.2 is tested - the add-ons (WT.GRP and TD.GRP) and the shareware version should work.",
+  "description": "Shadow Warrior (1997) on JFShadowWarrior with sound and music. Bring your own data - SW.GRP and track02.ogg to track14.ogg in /shadowwarrior on the SD card. Version 1.2 and the add-ons Wanton Destruction and Twin Dragon are tested.",
   "repository_url": "https://github.com/annejan/tanmatsu-shadowwarrior",
   "categories": [
     "games"
   ],
-  "version": "0.1.0",
+  "version": "0.1.1",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
