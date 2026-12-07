@@ -1,11 +1,11 @@
 {
   "name": "ScummVM",
-  "description": "Adventures on ScummVM. Beneath a Steel Sky - SCUMM up to version 8 (Monkey Island - Indiana Jones - Day of the Tentacle - The Dig) - Sierra AGI and SCI (Kings Quest - Space Quest - Police Quest). Bring your own data in /scummvm on the SD card.",
+  "description": "Adventures on ScummVM. LucasArts SCUMM games up to Curse of Monkey Island - Sierra AGI and SCI - Simon the Sorcerer - Beneath a Steel Sky - Flight of the Amazon Queen - Lure - Drascula and more. Bring your own data in /scummvm on the SD card.",
   "repository_url": "https://github.com/annejan/tanmatsu-scummvm",
   "categories": [
     "games"
   ],
-  "version": "0.3.0",
+  "version": "0.4.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -20,7 +20,7 @@
         "tanmatsu",
         "konsool"
       ],
-      "revision": 3,
+      "revision": 4,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "scummvm.bin",
@@ -28,6 +28,46 @@
         {
           "source_file": "engines/agi.plg",
           "target_file": "engines/agi.plg"
+        },
+        {
+          "source_file": "engines/agos.plg",
+          "target_file": "engines/agos.plg"
+        },
+        {
+          "source_file": "engines/cge.plg",
+          "target_file": "engines/cge.plg"
+        },
+        {
+          "source_file": "engines/cge2.plg",
+          "target_file": "engines/cge2.plg"
+        },
+        {
+          "source_file": "engines/drascula.plg",
+          "target_file": "engines/drascula.plg"
+        },
+        {
+          "source_file": "engines/dreamweb.plg",
+          "target_file": "engines/dreamweb.plg"
+        },
+        {
+          "source_file": "engines/got.plg",
+          "target_file": "engines/got.plg"
+        },
+        {
+          "source_file": "engines/griffon.plg",
+          "target_file": "engines/griffon.plg"
+        },
+        {
+          "source_file": "engines/lure.plg",
+          "target_file": "engines/lure.plg"
+        },
+        {
+          "source_file": "engines/parallaction.plg",
+          "target_file": "engines/parallaction.plg"
+        },
+        {
+          "source_file": "engines/queen.plg",
+          "target_file": "engines/queen.plg"
         },
         {
           "source_file": "engines/sci.plg",
@@ -40,6 +80,10 @@
         {
           "source_file": "engines/sky.plg",
           "target_file": "engines/sky.plg"
+        },
+        {
+          "source_file": "engines/teenagent.plg",
+          "target_file": "engines/teenagent.plg"
         }
       ]
     }
