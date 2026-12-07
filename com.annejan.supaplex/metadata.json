@@ -1,0 +1,29 @@
+{
+  "name": "Supaplex",
+  "description": "Supaplex (1991) on OpenSupaplex with music and sound. Put the freeware game data from the OpenSupaplex resources folder in /supaplex on the SD card. Arrows and space to play. Arrows and the left and right space bars or a USB mouse for the menus.",
+  "repository_url": "https://github.com/annejan/tanmatsu-supaplex",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Dream Factory (Supaplex), Sergio Padrino (OpenSupaplex) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-only AND GPL-3.0-or-later AND MIT AND BSD-2-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "supaplex.bin"
+    }
+  ]
+}
