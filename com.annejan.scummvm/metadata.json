@@ -1,11 +1,11 @@
 {
   "name": "ScummVM",
-  "description": "Adventures on ScummVM. LucasArts SCUMM games up to Curse of Monkey Island - Sierra AGI and SCI - Simon the Sorcerer - Beneath a Steel Sky - Flight of the Amazon Queen - Lure - Drascula and more. Bring your own data in /scummvm on the SD card.",
+  "description": "Adventures on ScummVM. LucasArts SCUMM games up to Curse of Monkey Island - Sierra AGI and SCI - Discworld 1 and 2 - Simon the Sorcerer - Beneath a Steel Sky - Flight of the Amazon Queen and more. Bring your own data in /scummvm on the SD card.",
   "repository_url": "https://github.com/annejan/tanmatsu-scummvm",
   "categories": [
     "games"
   ],
-  "version": "0.4.0",
+  "version": "0.5.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -20,7 +20,7 @@
         "tanmatsu",
         "konsool"
       ],
-      "revision": 4,
+      "revision": 5,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "scummvm.bin",
@@ -42,6 +42,10 @@
           "target_file": "engines/cge2.plg"
         },
         {
+          "source_file": "engines/draci.plg",
+          "target_file": "engines/draci.plg"
+        },
+        {
           "source_file": "engines/drascula.plg",
           "target_file": "engines/drascula.plg"
         },
@@ -56,6 +60,10 @@
         {
           "source_file": "engines/griffon.plg",
           "target_file": "engines/griffon.plg"
+        },
+        {
+          "source_file": "engines/hugo.plg",
+          "target_file": "engines/hugo.plg"
         },
         {
           "source_file": "engines/lure.plg",
@@ -84,6 +92,10 @@
         {
           "source_file": "engines/teenagent.plg",
           "target_file": "engines/teenagent.plg"
+        },
+        {
+          "source_file": "engines/tinsel.plg",
+          "target_file": "engines/tinsel.plg"
         }
       ]
     }
