@@ -1,0 +1,29 @@
+{
+  "name": "Quake",
+  "description": "Quake (1996) with sound and CD music. Bring your own data - id1/pak0.pak and pak1.pak (or the shareware pak0.pak) in /quake on the SD card. Music as id1/music/track02.ogg to track11.ogg. The mission packs hipnotic and rogue work too.",
+  "repository_url": "https://github.com/annejan/tanmatsu-quake",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "id Software (Quake), erysdren (quakegeneric), Espressif (esp32-quake) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND BSD-2-Clause AND MIT",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "quake.bin"
+    }
+  ]
+}
