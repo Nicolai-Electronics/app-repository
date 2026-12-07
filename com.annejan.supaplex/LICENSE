@@ -25,9 +25,10 @@ Supaplex (1991, Dream Factory). The parts have these licences:
 So the app as a whole is under the GNU General Public License, version 3,
 which is below. LICENSES/ has the texts of the other licences.
 
-The app does not contain game data. The game data of Supaplex is freeware
-and belongs to its original authors. It is in OpenSupaplex's resources
-folder, and goes in /supaplex on the SD card.
+The app binary does not contain game data. The game data of Supaplex is
+freeware and belongs to its original authors. It is in OpenSupaplex's
+resources folder, and the app repository package brings it along, unchanged,
+in its data folder.
 
 -------------------------------------------------------------------------------
 
