@@ -1,0 +1,29 @@
+{
+  "name": "ScummVM",
+  "description": "Point-and-click adventures on ScummVM. Beneath a Steel Sky and the SCUMM games up to version 6 (Monkey Island 1 and 2 - Day of the Tentacle - Maniac Mansion). Bring your own data - put each game in a folder of its own in /scummvm on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-scummvm",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "The ScummVM Team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "scummvm.bin"
+    }
+  ]
+}
