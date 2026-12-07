@@ -25,8 +25,9 @@
   [Tanmatsu coprocessor MIT](#tanmatsu-coprocessor-mit). The original MIT `m2-input-test`
   uses the same supported userspace ABI.
 - `main/display_commands.h`: Tanmatsu ST7701 command sequence copied from
-  Nicolai Electronics' MIT `mipi_dsi_abstraction` **1.2.1**, pinned by
-  `dependencies.lock`. Original copyright and identifier are retained.
+  Nicolai Electronics' MIT `mipi_dsi_abstraction` **1.2.1**. The pinned
+  **2.0.0** uses the same rev7 command sequence. Original copyright and
+  identifier are retained.
   `main/display.c` adapts ESP-IDF v6.0.2's Apache-2.0 DPI setup and uses its
   public HAL and driver APIs; original Espressif attribution is retained.
   The native Linux framebuffer driver is original GPL-2.0-only code using
@@ -39,7 +40,7 @@
   `legal-info` output, including applicable static-linking/relink materials
   and toolchain runtime notices. The original ABI probe is MIT licensed.
 - The native bounded-write SD host uses the pinned ESP-IDF P4 descriptor format
-  and transfer driver as its hardware reference, BSP 1.6.4 Tanmatsu wiring,
+  and transfer driver as its hardware reference, BSP 2.0.0 Tanmatsu wiring,
   Linux streaming DMA APIs and DesignWare register definitions. The SD base
   uses Linux's GPL FAT, loop and SquashFS implementations. M3 adds the
   kernel's ext2 and device-mapper linear support; `gaijin-state-map` is original
@@ -52,8 +53,8 @@
   uses ESP-IDF's APIs. Apache terms: [Apache-2.0](#apache-20).
 - ESP-IDF and registry components are downloaded build dependencies with
   their own license files; their resolved identities are in `dependencies.lock`.
-  BSP 1.6.4's MIT storage implementation is used directly, not copied or
-  modified. Radio and coprocessor firmware are not redistributed or rebuilt.
+  The loader uses ESP-IDF SDMMC and FatFS with the Tanmatsu slot wiring from
+  BSP 2.0.0. Radio and coprocessor firmware are separate from this build.
 
 `sources.lock.json` records source URLs, versions and revisions. Original
 project specification documents are user-supplied source material and retain

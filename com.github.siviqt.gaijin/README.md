@@ -1,8 +1,8 @@
 # Gaijin
 
 Gaijin runs native 32-bit RISC-V NOMMU Linux on Tanmatsu rev7, launched from
-AppFS. This development bundle is **0.5.23 / revision 37**, with
-**Linux 6.18.35-gaijin-m5**.
+AppFS. The current build is **0.5.25 / revision 39**, with **Badge BSP 2.0.0**
+and **Linux 6.18.35-gaijin-m5**.
 
 It provides:
 
@@ -19,9 +19,9 @@ It provides:
 USB console, SD storage, persistence, keyboard and framebuffer/fbcon milestones
 are accepted. The user confirmed all revision-33 device checks passed on
 8 November 2026, including standalone battery boot and late USB attachment.
+The revision 39 BSP update passed device checks on 8 December 2026. Full
+storage durability and interruption qualification remains pending.
 Wi-Fi, a package manager and a graphical shell are planned.
-The new revision-37 home creation/reset/progress paths need separate device
-acceptance; revision 33 remains the last user-confirmed hardware baseline.
 
 Keep the SD card inserted while running and preserve `/gaijin/userdata.ext2`
 when updating. [Source, installation and documentation](https://github.com/siviqt/Gaijin).
