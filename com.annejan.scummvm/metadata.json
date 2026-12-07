@@ -1,11 +1,11 @@
 {
   "name": "ScummVM",
-  "description": "Point-and-click adventures on ScummVM. Beneath a Steel Sky and the SCUMM games up to version 8 (Monkey Island - Indiana Jones - Day of the Tentacle - The Dig). Bring your own data - put each game in a folder of its own in /scummvm on the SD card.",
+  "description": "Adventures on ScummVM. Beneath a Steel Sky - SCUMM up to version 8 (Monkey Island - Indiana Jones - Day of the Tentacle - The Dig) - Sierra AGI and SCI (Kings Quest - Space Quest - Police Quest). Bring your own data in /scummvm on the SD card.",
   "repository_url": "https://github.com/annejan/tanmatsu-scummvm",
   "categories": [
     "games"
   ],
-  "version": "0.2.0",
+  "version": "0.3.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -20,11 +20,19 @@
         "tanmatsu",
         "konsool"
       ],
-      "revision": 2,
+      "revision": 3,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "scummvm.bin",
       "assets": [
+        {
+          "source_file": "engines/agi.plg",
+          "target_file": "engines/agi.plg"
+        },
+        {
+          "source_file": "engines/sci.plg",
+          "target_file": "engines/sci.plg"
+        },
         {
           "source_file": "engines/scumm.plg",
           "target_file": "engines/scumm.plg"
