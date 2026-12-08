@@ -1,0 +1,29 @@
+{
+  "name": "System Shock",
+  "description": "System Shock (1994) on Shockolate with music and USB mouse. Bring your own data - copy DATA and SOUND of the DOS CD version (GOG Classic Edition) to /shock/res/data and /shock/res/sound on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-shockolate",
+  "categories": [
+    "games"
+  ],
+  "version": "0.2.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Looking Glass Technologies / Night Dive Studios, Shockolate contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND MIT AND BSD-2-Clause AND BSL-1.0 AND Zlib",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 2,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "systemshock.bin"
+    }
+  ]
+}
