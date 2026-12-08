@@ -1,0 +1,103 @@
+{
+  "name": "ScummVM",
+  "description": "Adventures on ScummVM. LucasArts SCUMM games up to Curse of Monkey Island - Humongous (Putt-Putt) - Sierra AGI and SCI - Discworld 1 and 2 - Simon the Sorcerer - Beneath a Steel Sky and more. Bring your own data in /scummvm on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-scummvm",
+  "categories": [
+    "games"
+  ],
+  "version": "0.6.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "The ScummVM Team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 6,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "scummvm.bin",
+      "assets": [
+        {
+          "source_file": "engines/agi.plg",
+          "target_file": "engines/agi.plg"
+        },
+        {
+          "source_file": "engines/agos.plg",
+          "target_file": "engines/agos.plg"
+        },
+        {
+          "source_file": "engines/cge.plg",
+          "target_file": "engines/cge.plg"
+        },
+        {
+          "source_file": "engines/cge2.plg",
+          "target_file": "engines/cge2.plg"
+        },
+        {
+          "source_file": "engines/draci.plg",
+          "target_file": "engines/draci.plg"
+        },
+        {
+          "source_file": "engines/drascula.plg",
+          "target_file": "engines/drascula.plg"
+        },
+        {
+          "source_file": "engines/dreamweb.plg",
+          "target_file": "engines/dreamweb.plg"
+        },
+        {
+          "source_file": "engines/got.plg",
+          "target_file": "engines/got.plg"
+        },
+        {
+          "source_file": "engines/griffon.plg",
+          "target_file": "engines/griffon.plg"
+        },
+        {
+          "source_file": "engines/hugo.plg",
+          "target_file": "engines/hugo.plg"
+        },
+        {
+          "source_file": "engines/lure.plg",
+          "target_file": "engines/lure.plg"
+        },
+        {
+          "source_file": "engines/parallaction.plg",
+          "target_file": "engines/parallaction.plg"
+        },
+        {
+          "source_file": "engines/queen.plg",
+          "target_file": "engines/queen.plg"
+        },
+        {
+          "source_file": "engines/sci.plg",
+          "target_file": "engines/sci.plg"
+        },
+        {
+          "source_file": "engines/scumm.plg",
+          "target_file": "engines/scumm.plg"
+        },
+        {
+          "source_file": "engines/sky.plg",
+          "target_file": "engines/sky.plg"
+        },
+        {
+          "source_file": "engines/teenagent.plg",
+          "target_file": "engines/teenagent.plg"
+        },
+        {
+          "source_file": "engines/tinsel.plg",
+          "target_file": "engines/tinsel.plg"
+        }
+      ]
+    }
+  ]
+}
