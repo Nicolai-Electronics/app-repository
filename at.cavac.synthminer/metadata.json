@@ -15,8 +15,7 @@
   "application": [
     {
       "targets": [
-        "tanmatsu",
-        "konsool"
+        "tanmatsu"
       ],
       "revision": 5,
       "type": "script",

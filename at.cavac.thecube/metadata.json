@@ -12,7 +12,7 @@
   "license_type": "CC0-1.0",
   "application": [
     {
-      "targets": ["tanmatsu", "konsool"],
+      "targets": ["tanmatsu"],
       "revision": 5,
       "type": "script",
       "interpreter": "at.cavac.graceloader",

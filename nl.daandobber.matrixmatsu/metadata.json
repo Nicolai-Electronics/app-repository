@@ -1,6 +1,6 @@
 {
   "name": "MatrixMatsu",
-  "description": "Matrix chat client for Tanmatsu and Konsool",
+  "description": "Matrix chat client for Tanmatsu",
   "categories": [
     "communication"
   ],
@@ -16,8 +16,7 @@
   "application": [
     {
       "targets": [
-        "tanmatsu",
-        "konsool"
+        "tanmatsu"
       ],
       "revision": 3,
       "bsp_version": 1,

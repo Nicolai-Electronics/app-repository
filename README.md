@@ -25,7 +25,7 @@ The metadata file should contain an object with information about your app.
 
 Each object in the application array must contain the following entries:
 
- - `targets`: an array containing the names of supported boards, such as `tanmatsu`, `konsool` or `why2025`. Since Tanmatsu and Konsool are essentially the same device we recommend always adding both to apps that have been developed for one of these boards.
+ - `targets`: an array containing the names of supported boards, such as `tanmatsu`, `mch2022` or `why2025`
  - `type`: the application type. Supported values are `appfs` (a binary executed directly from the application filesystem) and `script` (an application run by another installed app acting as an interpreter, specified via `interpreter`)
  - `revision`: an integer revision number for this build of your app, change to trigger an update of your app on devices which have it installed (optional)
  - `bsp_version`: the major BSP version used to build this application, used to indicate support for newer hardware such as the updated Tanmatsu display (optional, place it directly below `revision`)
@@ -59,8 +59,7 @@ Example:
   "application": [
     {
       "targets": [
-        "tanmatsu",
-        "konsool"
+        "tanmatsu"
       ],
       "revision": 1,
       "bsp_version": 1,

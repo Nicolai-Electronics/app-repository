@@ -10,7 +10,7 @@
   "license_type": "MIT",
   "application": [
     {
-      "targets": ["tanmatsu", "konsool"],
+      "targets": ["tanmatsu"],
       "revision": 1,
       "type": "script",
       "interpreter": "nl.mansoft.micropython",

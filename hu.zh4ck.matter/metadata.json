@@ -15,8 +15,7 @@
     "application": [
         {
             "targets": [
-                "tanmatsu",
-                "konsool"
+                "tanmatsu"
             ],
             "revision": 4,
             "bsp_version": 1,

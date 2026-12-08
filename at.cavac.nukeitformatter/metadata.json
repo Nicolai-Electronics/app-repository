@@ -15,8 +15,7 @@
     "application": [
         {
             "targets": [
-                "tanmatsu",
-                "konsool"
+                "tanmatsu"
             ],
             "internal_only": true,
             "revision": 3,

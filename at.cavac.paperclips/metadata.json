@@ -12,7 +12,7 @@
   "license_type": "MIT",
   "application": [
     {
-      "targets": ["tanmatsu", "konsool"],
+      "targets": ["tanmatsu"],
       "revision": 5,
       "type": "script",
       "interpreter": "at.cavac.graceloader",

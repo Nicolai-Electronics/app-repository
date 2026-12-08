@@ -10,7 +10,7 @@
   "license_type": "MIT",
   "application": [
     {
-      "targets": ["tanmatsu", "konsool"],
+      "targets": ["tanmatsu"],
       "revision": 2,
       "bsp_version": 1,
       "type": "appfs",

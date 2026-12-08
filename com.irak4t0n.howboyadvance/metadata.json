@@ -12,7 +12,7 @@
     },
     "application": [
         {
-            "targets": ["tanmatsu", "konsool"],
+            "targets": ["tanmatsu"],
             "type": "appfs",
             "executable": "application.bin",
             "revision": 1,

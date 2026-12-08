@@ -15,8 +15,7 @@
     "application": [
         {
             "targets": [
-                "tanmatsu",
-                "konsool"
+                "tanmatsu"
             ],
             "type": "appfs",
             "revision": 9,
