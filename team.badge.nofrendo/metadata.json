@@ -1,7 +1,7 @@
 {
     "name": "Nofrendo NES emulator",
-    "description": "NES emulator. Put .nes ROMs and a roms.txt in /sd/nes_roms (see the README). NTSC and PAL ROMs play at the right speed and pitch. USB gamepads work. The purple diamond opens the menu (volume and brightness and NTSC/PAL).",
-    "repository_url": "https://github.com/ranzbak/konsoolnes",
+    "description": "NES emulator. Pick a .nes ROM from the SD card or the internal storage in the file browser. NTSC and PAL ROMs play at the right speed and pitch. USB gamepads work. The purple diamond pauses the game and A switches between NTSC and PAL.",
+    "repository_url": "https://github.com/badgeteam/tanmatsu-nofrendo",
     "categories": [
         "games"
     ],
