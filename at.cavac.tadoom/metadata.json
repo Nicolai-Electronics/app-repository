@@ -4,7 +4,7 @@
     "categories": [
         "games"
     ],
-    "version": "0.7.0",
+    "version": "0.8.0",
     "icon": {
         "16x16": "icon16.png",
         "32x32": "icon32.png",
@@ -18,8 +18,8 @@
                 "tanmatsu"
             ],
             "external_only": true,
-            "revision": 3,
-            "bsp_version": 1,
+            "revision": 4,
+            "bsp_version": 2,
             "type": "appfs",
             "executable": "tanmatsu-tadoom.bin",
             "assets": [
