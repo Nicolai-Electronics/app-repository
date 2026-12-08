@@ -1,0 +1,500 @@
+{
+  "name": "Supaplex",
+  "description": "Supaplex (1991) on OpenSupaplex with music and sound. The freeware game data comes along - install to the SD card. Arrows and space to play. Arrows and the left and right space bars or a USB mouse for the menus.",
+  "repository_url": "https://github.com/annejan/tanmatsu-supaplex",
+  "categories": [
+    "games"
+  ],
+  "version": "0.2.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Dream Factory (Supaplex), Sergio Padrino (OpenSupaplex) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-only AND GPL-3.0-or-later AND MIT AND BSD-2-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "supaplex.bin",
+      "external_only": true,
+      "assets": [
+        {
+          "source_file": "data/BACK.DAT",
+          "target_file": "BACK.DAT"
+        },
+        {
+          "source_file": "data/CHARS6.DAT",
+          "target_file": "CHARS6.DAT"
+        },
+        {
+          "source_file": "data/CHARS8.DAT",
+          "target_file": "CHARS8.DAT"
+        },
+        {
+          "source_file": "data/CONTROLS.DAT",
+          "target_file": "CONTROLS.DAT"
+        },
+        {
+          "source_file": "data/DEMO0.BIN",
+          "target_file": "DEMO0.BIN"
+        },
+        {
+          "source_file": "data/DEMO1.BIN",
+          "target_file": "DEMO1.BIN"
+        },
+        {
+          "source_file": "data/DEMO2.BIN",
+          "target_file": "DEMO2.BIN"
+        },
+        {
+          "source_file": "data/DEMO3.BIN",
+          "target_file": "DEMO3.BIN"
+        },
+        {
+          "source_file": "data/DEMO4.BIN",
+          "target_file": "DEMO4.BIN"
+        },
+        {
+          "source_file": "data/DEMO5.BIN",
+          "target_file": "DEMO5.BIN"
+        },
+        {
+          "source_file": "data/DEMO6.BIN",
+          "target_file": "DEMO6.BIN"
+        },
+        {
+          "source_file": "data/DEMO7.BIN",
+          "target_file": "DEMO7.BIN"
+        },
+        {
+          "source_file": "data/DEMO8.BIN",
+          "target_file": "DEMO8.BIN"
+        },
+        {
+          "source_file": "data/DEMO9.BIN",
+          "target_file": "DEMO9.BIN"
+        },
+        {
+          "source_file": "data/FIXED.DAT",
+          "target_file": "FIXED.DAT"
+        },
+        {
+          "source_file": "data/GFX.DAT",
+          "target_file": "GFX.DAT"
+        },
+        {
+          "source_file": "data/LEVEL.L01",
+          "target_file": "LEVEL.L01"
+        },
+        {
+          "source_file": "data/LEVEL.L02",
+          "target_file": "LEVEL.L02"
+        },
+        {
+          "source_file": "data/LEVEL.L03",
+          "target_file": "LEVEL.L03"
+        },
+        {
+          "source_file": "data/LEVEL.L04",
+          "target_file": "LEVEL.L04"
+        },
+        {
+          "source_file": "data/LEVEL.L05",
+          "target_file": "LEVEL.L05"
+        },
+        {
+          "source_file": "data/LEVEL.L06",
+          "target_file": "LEVEL.L06"
+        },
+        {
+          "source_file": "data/LEVEL.L07",
+          "target_file": "LEVEL.L07"
+        },
+        {
+          "source_file": "data/LEVEL.L08",
+          "target_file": "LEVEL.L08"
+        },
+        {
+          "source_file": "data/LEVEL.L09",
+          "target_file": "LEVEL.L09"
+        },
+        {
+          "source_file": "data/LEVEL.L10",
+          "target_file": "LEVEL.L10"
+        },
+        {
+          "source_file": "data/LEVEL.L11",
+          "target_file": "LEVEL.L11"
+        },
+        {
+          "source_file": "data/LEVEL.L12",
+          "target_file": "LEVEL.L12"
+        },
+        {
+          "source_file": "data/LEVEL.L24",
+          "target_file": "LEVEL.L24"
+        },
+        {
+          "source_file": "data/LEVEL.L27",
+          "target_file": "LEVEL.L27"
+        },
+        {
+          "source_file": "data/LEVEL.L32",
+          "target_file": "LEVEL.L32"
+        },
+        {
+          "source_file": "data/LEVEL.L35",
+          "target_file": "LEVEL.L35"
+        },
+        {
+          "source_file": "data/LEVEL.L36",
+          "target_file": "LEVEL.L36"
+        },
+        {
+          "source_file": "data/LEVEL.L77",
+          "target_file": "LEVEL.L77"
+        },
+        {
+          "source_file": "data/LEVEL.L78",
+          "target_file": "LEVEL.L78"
+        },
+        {
+          "source_file": "data/LEVEL.L79",
+          "target_file": "LEVEL.L79"
+        },
+        {
+          "source_file": "data/LEVEL.L92",
+          "target_file": "LEVEL.L92"
+        },
+        {
+          "source_file": "data/LEVEL.L93",
+          "target_file": "LEVEL.L93"
+        },
+        {
+          "source_file": "data/LEVEL.L94",
+          "target_file": "LEVEL.L94"
+        },
+        {
+          "source_file": "data/LEVEL.L95",
+          "target_file": "LEVEL.L95"
+        },
+        {
+          "source_file": "data/LEVEL.L96",
+          "target_file": "LEVEL.L96"
+        },
+        {
+          "source_file": "data/LEVEL.L97",
+          "target_file": "LEVEL.L97"
+        },
+        {
+          "source_file": "data/LEVEL.L98",
+          "target_file": "LEVEL.L98"
+        },
+        {
+          "source_file": "data/LEVEL.LST",
+          "target_file": "LEVEL.LST"
+        },
+        {
+          "source_file": "data/LEVELS.D01",
+          "target_file": "LEVELS.D01"
+        },
+        {
+          "source_file": "data/LEVELS.D02",
+          "target_file": "LEVELS.D02"
+        },
+        {
+          "source_file": "data/LEVELS.D03",
+          "target_file": "LEVELS.D03"
+        },
+        {
+          "source_file": "data/LEVELS.D04",
+          "target_file": "LEVELS.D04"
+        },
+        {
+          "source_file": "data/LEVELS.D05",
+          "target_file": "LEVELS.D05"
+        },
+        {
+          "source_file": "data/LEVELS.D06",
+          "target_file": "LEVELS.D06"
+        },
+        {
+          "source_file": "data/LEVELS.D07",
+          "target_file": "LEVELS.D07"
+        },
+        {
+          "source_file": "data/LEVELS.D08",
+          "target_file": "LEVELS.D08"
+        },
+        {
+          "source_file": "data/LEVELS.D09",
+          "target_file": "LEVELS.D09"
+        },
+        {
+          "source_file": "data/LEVELS.D10",
+          "target_file": "LEVELS.D10"
+        },
+        {
+          "source_file": "data/LEVELS.D11",
+          "target_file": "LEVELS.D11"
+        },
+        {
+          "source_file": "data/LEVELS.D12",
+          "target_file": "LEVELS.D12"
+        },
+        {
+          "source_file": "data/LEVELS.D24",
+          "target_file": "LEVELS.D24"
+        },
+        {
+          "source_file": "data/LEVELS.D27",
+          "target_file": "LEVELS.D27"
+        },
+        {
+          "source_file": "data/LEVELS.D32",
+          "target_file": "LEVELS.D32"
+        },
+        {
+          "source_file": "data/LEVELS.D35",
+          "target_file": "LEVELS.D35"
+        },
+        {
+          "source_file": "data/LEVELS.D36",
+          "target_file": "LEVELS.D36"
+        },
+        {
+          "source_file": "data/LEVELS.D77",
+          "target_file": "LEVELS.D77"
+        },
+        {
+          "source_file": "data/LEVELS.D78",
+          "target_file": "LEVELS.D78"
+        },
+        {
+          "source_file": "data/LEVELS.D79",
+          "target_file": "LEVELS.D79"
+        },
+        {
+          "source_file": "data/LEVELS.D92",
+          "target_file": "LEVELS.D92"
+        },
+        {
+          "source_file": "data/LEVELS.D93",
+          "target_file": "LEVELS.D93"
+        },
+        {
+          "source_file": "data/LEVELS.D94",
+          "target_file": "LEVELS.D94"
+        },
+        {
+          "source_file": "data/LEVELS.D95",
+          "target_file": "LEVELS.D95"
+        },
+        {
+          "source_file": "data/LEVELS.D96",
+          "target_file": "LEVELS.D96"
+        },
+        {
+          "source_file": "data/LEVELS.D97",
+          "target_file": "LEVELS.D97"
+        },
+        {
+          "source_file": "data/LEVELS.D98",
+          "target_file": "LEVELS.D98"
+        },
+        {
+          "source_file": "data/LEVELS.DAT",
+          "target_file": "LEVELS.DAT"
+        },
+        {
+          "source_file": "data/MENU.DAT",
+          "target_file": "MENU.DAT"
+        },
+        {
+          "source_file": "data/MOVING.DAT",
+          "target_file": "MOVING.DAT"
+        },
+        {
+          "source_file": "data/PALETTES.DAT",
+          "target_file": "PALETTES.DAT"
+        },
+        {
+          "source_file": "data/PANEL.DAT",
+          "target_file": "PANEL.DAT"
+        },
+        {
+          "source_file": "data/TITLE.DAT",
+          "target_file": "TITLE.DAT"
+        },
+        {
+          "source_file": "data/TITLE1.DAT",
+          "target_file": "TITLE1.DAT"
+        },
+        {
+          "source_file": "data/TITLE2.DAT",
+          "target_file": "TITLE2.DAT"
+        },
+        {
+          "source_file": "data/audio/base-adlib.wav",
+          "target_file": "audio/base-adlib.wav"
+        },
+        {
+          "source_file": "data/audio/base-beep.wav",
+          "target_file": "audio/base-beep.wav"
+        },
+        {
+          "source_file": "data/audio/base-blaster.wav",
+          "target_file": "audio/base-blaster.wav"
+        },
+        {
+          "source_file": "data/audio/base-roland.wav",
+          "target_file": "audio/base-roland.wav"
+        },
+        {
+          "source_file": "data/audio/base-sample.wav",
+          "target_file": "audio/base-sample.wav"
+        },
+        {
+          "source_file": "data/audio/bug-adlib.wav",
+          "target_file": "audio/bug-adlib.wav"
+        },
+        {
+          "source_file": "data/audio/bug-beep.wav",
+          "target_file": "audio/bug-beep.wav"
+        },
+        {
+          "source_file": "data/audio/bug-blaster.wav",
+          "target_file": "audio/bug-blaster.wav"
+        },
+        {
+          "source_file": "data/audio/bug-roland.wav",
+          "target_file": "audio/bug-roland.wav"
+        },
+        {
+          "source_file": "data/audio/bug-sample.wav",
+          "target_file": "audio/bug-sample.wav"
+        },
+        {
+          "source_file": "data/audio/exit-adlib.wav",
+          "target_file": "audio/exit-adlib.wav"
+        },
+        {
+          "source_file": "data/audio/exit-beep.wav",
+          "target_file": "audio/exit-beep.wav"
+        },
+        {
+          "source_file": "data/audio/exit-blaster.wav",
+          "target_file": "audio/exit-blaster.wav"
+        },
+        {
+          "source_file": "data/audio/exit-roland.wav",
+          "target_file": "audio/exit-roland.wav"
+        },
+        {
+          "source_file": "data/audio/exit-sample.wav",
+          "target_file": "audio/exit-sample.wav"
+        },
+        {
+          "source_file": "data/audio/explosion-adlib.wav",
+          "target_file": "audio/explosion-adlib.wav"
+        },
+        {
+          "source_file": "data/audio/explosion-beep.wav",
+          "target_file": "audio/explosion-beep.wav"
+        },
+        {
+          "source_file": "data/audio/explosion-blaster.wav",
+          "target_file": "audio/explosion-blaster.wav"
+        },
+        {
+          "source_file": "data/audio/explosion-roland.wav",
+          "target_file": "audio/explosion-roland.wav"
+        },
+        {
+          "source_file": "data/audio/explosion-sample.wav",
+          "target_file": "audio/explosion-sample.wav"
+        },
+        {
+          "source_file": "data/audio/fall-adlib.wav",
+          "target_file": "audio/fall-adlib.wav"
+        },
+        {
+          "source_file": "data/audio/fall-beep.wav",
+          "target_file": "audio/fall-beep.wav"
+        },
+        {
+          "source_file": "data/audio/fall-blaster.wav",
+          "target_file": "audio/fall-blaster.wav"
+        },
+        {
+          "source_file": "data/audio/fall-roland.wav",
+          "target_file": "audio/fall-roland.wav"
+        },
+        {
+          "source_file": "data/audio/fall-sample.wav",
+          "target_file": "audio/fall-sample.wav"
+        },
+        {
+          "source_file": "data/audio/infotron-adlib.wav",
+          "target_file": "audio/infotron-adlib.wav"
+        },
+        {
+          "source_file": "data/audio/infotron-beep.wav",
+          "target_file": "audio/infotron-beep.wav"
+        },
+        {
+          "source_file": "data/audio/infotron-blaster.wav",
+          "target_file": "audio/infotron-blaster.wav"
+        },
+        {
+          "source_file": "data/audio/infotron-roland.wav",
+          "target_file": "audio/infotron-roland.wav"
+        },
+        {
+          "source_file": "data/audio/infotron-sample.wav",
+          "target_file": "audio/infotron-sample.wav"
+        },
+        {
+          "source_file": "data/audio/music-adlib.xm",
+          "target_file": "audio/music-adlib.xm"
+        },
+        {
+          "source_file": "data/audio/music-beep.xm",
+          "target_file": "audio/music-beep.xm"
+        },
+        {
+          "source_file": "data/audio/music-roland.xm",
+          "target_file": "audio/music-roland.xm"
+        },
+        {
+          "source_file": "data/audio/push-adlib.wav",
+          "target_file": "audio/push-adlib.wav"
+        },
+        {
+          "source_file": "data/audio/push-beep.wav",
+          "target_file": "audio/push-beep.wav"
+        },
+        {
+          "source_file": "data/audio/push-blaster.wav",
+          "target_file": "audio/push-blaster.wav"
+        },
+        {
+          "source_file": "data/audio/push-roland.wav",
+          "target_file": "audio/push-roland.wav"
+        },
+        {
+          "source_file": "data/audio/push-sample.wav",
+          "target_file": "audio/push-sample.wav"
+        }
+      ]
+    }
+  ]
+}
