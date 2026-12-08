@@ -22,6 +22,7 @@
       "type": "appfs",
       "executable": "linux-loader.bin",
       "revision": 39,
+      "bsp_version": 2,
       "external_only": true,
       "assets": [
         {
