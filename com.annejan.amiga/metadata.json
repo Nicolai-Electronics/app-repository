@@ -1,11 +1,11 @@
 {
   "name": "Amiga 500",
-  "description": "Amiga 500 emulator (esp32ami with the Musashi 68000 core). Bring your own Kickstart ROM and disk images - put kick.rom and your .adf files in /amiga on the SD card. Disks are read only. The power button opens the menu for disks and settings.",
+  "description": "Amiga 500 emulator (esp32ami with the Musashi 68000 core). Bring your own Kickstart ROM and disk images - put kick.rom and your .adf files in /amiga on the SD card. Disks are read only. The power button opens the menu for disks and states and settings.",
   "repository_url": "https://github.com/annejan/tanmatsu-amiga",
   "categories": [
     "games"
   ],
-  "version": "0.2.0",
+  "version": "0.3.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 2,
+      "revision": 3,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "amiga500.bin"
