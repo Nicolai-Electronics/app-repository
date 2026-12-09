@@ -1,11 +1,11 @@
 {
-  "name": "Amiga 500 Plus",
-  "description": "Amiga 500 Plus emulator (esp32ami with the Musashi 68000 core). Bring your own Kickstart ROM and disks - put kick.rom and .adf and .hdf files in /amiga on the SD card. Floppies are read only. Hard disks are written at once - keep a copy.",
+  "name": "Amiga emulator",
+  "description": "Amiga 500 and 1200 emulator (esp32ami with the Musashi 68000 and 68EC020 cores). Bring your own Kickstart ROM and disks - put .rom and .adf and .hdf files in /amiga on the SD card. Floppies are read only. Hard disks are written at once - keep a copy.",
   "repository_url": "https://github.com/annejan/tanmatsu-amiga",
   "categories": [
     "games"
   ],
-  "version": "0.5.0",
+  "version": "0.6.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 8,
+      "revision": 9,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "amiga500.bin"
