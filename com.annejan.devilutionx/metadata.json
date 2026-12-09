@@ -1,0 +1,30 @@
+{
+  "name": "Diablo",
+  "description": "Diablo (1996) and Hellfire on DevilutionX with music and sound. Bring your own data - DIABDAT.MPQ in /diablo on the SD card. The badge keys play it like a gamepad - a USB mouse works too.",
+  "repository_url": "https://github.com/annejan/tanmatsu-devilutionx",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Blizzard North (Diablo), the DevilutionX team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "LicenseRef-SUL-1.0 AND MIT AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-3.0-or-later AND LGPL-2.1-or-later AND Zlib AND bzip2-1.0.6 AND Unlicense AND Apache-2.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "devilutionx.bin",
+      "external_only": true
+    }
+  ]
+}
