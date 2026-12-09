@@ -1,0 +1,31 @@
+{
+  "name": "Fallout 2",
+  "description": "Fallout 2 (1998) on Fallout Community Edition with music and sound and the films. Bring your own data - the game folder in /fallout2 on the SD card. Played with the mouse - the badge keys make a pointer and a USB mouse works too.",
+  "repository_url": "https://github.com/annejan/tanmatsu-fallout",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Interplay (Fallout 2), Alexander Batalov and the Fallout CE contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "LicenseRef-SUL-1.0 AND MIT AND BSD-2-Clause AND Zlib AND Unlicense AND Apache-2.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "type": "script",
+      "interpreter": "com.annejan.fallout-ce",
+      "executable": "fallout2.game",
+      "assets": [
+        {"source_file": "fallout2.game", "target_file": "fallout2.game"}
+      ]
+    }
+  ]
+}
