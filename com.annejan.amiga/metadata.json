@@ -5,7 +5,7 @@
   "categories": [
     "games"
   ],
-  "version": "0.3.3",
+  "version": "0.4.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 6,
+      "revision": 7,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "amiga500.bin"
