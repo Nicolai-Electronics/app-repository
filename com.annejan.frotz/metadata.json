@@ -1,11 +1,11 @@
 {
   "name": "Frotz",
-  "description": "Play Infocom text adventures such as Zork I to III and Beyond Zork and other Z-machine stories. Put your story files in /frotz on the SD card.",
+  "description": "Play Infocom text adventures such as Zork I to III and Beyond Zork and Zork Zero with its pictures and other Z-machine stories with sound. Put your story files in /frotz on the SD card.",
   "repository_url": "https://github.com/annejan/tanmatsu-frotz",
   "categories": [
     "games"
   ],
-  "version": "0.1.0",
+  "version": "0.2.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 1,
+      "revision": 2,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "frotz.bin"

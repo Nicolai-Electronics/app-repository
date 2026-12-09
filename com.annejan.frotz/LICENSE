@@ -14,12 +14,20 @@ source file say which file is under which.
 2. The Tanmatsu front end (main, components/frotz/port, the build files
    and tools) is copyright (c) 2026 Anne Jan Brouwer, under the GNU General
    Public License, version 2 or later. Files shared with other Tanmatsu
-   ports say so in their SPDX header: sdlog is BSD-2-Clause, crashlog and
-   terminal_font are MIT.
+   ports say so in their SPDX header: sdlog and audio_out are
+   BSD-2-Clause, crashlog and terminal_font are MIT. The table of
+   Infocom's graphics font in components/frotz/port/tm_font3.c is Frotz's
+   own, and the picture decoder in components/frotz/port/tm_pictures.c is
+   from Frotz's X11 front end, copyright Daniel Schepler (both
+   GPL-2.0-or-later).
 
 3. The glyphs in components/frotz/port/terminal_font.c are from GNU
    Unifont, copyright Roman Czyborra, Paul Hardy and the Unifont
    contributors, under the SIL Open Font License 1.1.
+
+4. components/frotz/port/stb_vorbis.c, the Ogg Vorbis decoder, is by Sean
+   Barrett (https://github.com/nothings/stb), under the MIT licence or the
+   Unlicense, as you choose.
 
 The app is the GPL-2.0-or-later program as a whole. It does not contain
 any story files. Use your own copy of the games (Infocom's games are sold
@@ -366,3 +374,19 @@ This license becomes null and void if any of the above conditions are not met.
 DISCLAIMER
 
 THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+==============================================================================
+Unlicense
+==============================================================================
+
+This is free and unencumbered software released into the public domain.
+
+Anyone is free to copy, modify, publish, use, compile, sell, or distribute this software, either in source code form or as a compiled binary, for any purpose, commercial or non-commercial, and by any means.
+
+In jurisdictions that recognize copyright laws, the author or authors of this software dedicate any and all copyright interest in the software to the public domain. We make this dedication for the benefit of the public at large and to the detriment of our heirs and
+successors. We intend this dedication to be an overt act of relinquishment in perpetuity of all present and future rights to this software under copyright law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+For more information, please refer to <http://unlicense.org/>
