@@ -1,0 +1,29 @@
+{
+  "name": "Commander Keen",
+  "description": "Commander Keen 1 to 5 on Commander Genius with sound and music. Bring your own data - the game files of each episode in /keen/games/keen1 to keen5 on the SD card. Arrows walk - Ctrl jumps - Alt pogos - Space fires.",
+  "repository_url": "https://github.com/annejan/tanmatsu-keen",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "id Software (Commander Keen), the Commander Genius team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND MIT AND BSD-2-Clause AND Zlib AND Apache-2.0 AND W3C AND Unlicense",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "keen.bin",
+      "external_only": true
+    }
+  ]
+}
