@@ -1,0 +1,49 @@
+{
+    "name": "Comic Chat",
+    "description": "IRC as a comic strip like Microsoft Comic Chat or as plain IRC. Several channels at once and private queries. Works with The Lounge for a persistent connection.",
+    "repository_url": "https://github.com/sebastius/why2025-tanmatsu",
+    "categories": [
+        "communication"
+    ],
+    "version": "0.7.4",
+    "icon": {
+        "16x16": "icon16.png",
+        "32x32": "icon32.png",
+        "64x64": "icon64.png"
+    },
+    "author": "Sebastian",
+    "license_type": "MIT",
+    "license_file": "LICENSE",
+    "application": [
+        {
+            "targets": [
+                "why2025"
+            ],
+            "type": "appfs",
+            "revision": 15,
+            "bsp_version": 2,
+            "executable": "comicchat-why2025.bin",
+            "assets": [
+                {
+                    "source_file": "art.bin",
+                    "target_file": "art.bin"
+                }
+            ]
+        },
+        {
+            "targets": [
+                "tanmatsu"
+            ],
+            "type": "appfs",
+            "revision": 15,
+            "bsp_version": 2,
+            "executable": "comicchat-tanmatsu.bin",
+            "assets": [
+                {
+                    "source_file": "art.bin",
+                    "target_file": "art.bin"
+                }
+            ]
+        }
+    ]
+}
