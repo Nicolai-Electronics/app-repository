@@ -1,11 +1,11 @@
 {
   "name": "ScummVM",
-  "description": "Adventures on ScummVM. LucasArts SCUMM games up to Curse of Monkey Island - Humongous (Putt-Putt) - Sierra AGI and SCI - Discworld 1 and 2 - Simon the Sorcerer - Beneath a Steel Sky and more. Bring your own data in /scummvm on the SD card.",
+  "description": "Adventures on ScummVM. LucasArts SCUMM games up to Curse of Monkey Island - Humongous - Sierra AGI and SCI - Discworld 1 and 2 - Simon the Sorcerer - Zork Nemesis and Grand Inquisitor and more. Bring your own data in /scummvm on the SD card.",
   "repository_url": "https://github.com/annejan/tanmatsu-scummvm",
   "categories": [
     "games"
   ],
-  "version": "0.6.0",
+  "version": "0.7.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 6,
+      "revision": 7,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "scummvm.bin",
@@ -69,6 +69,10 @@
           "target_file": "engines/lure.plg"
         },
         {
+          "source_file": "engines/made.plg",
+          "target_file": "engines/made.plg"
+        },
+        {
           "source_file": "engines/parallaction.plg",
           "target_file": "engines/parallaction.plg"
         },
@@ -95,6 +99,10 @@
         {
           "source_file": "engines/tinsel.plg",
           "target_file": "engines/tinsel.plg"
+        },
+        {
+          "source_file": "engines/zvision.plg",
+          "target_file": "engines/zvision.plg"
         }
       ]
     }
