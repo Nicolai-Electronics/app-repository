@@ -1,10 +1,11 @@
 {
     "name": "Nofrendo NES emulator",
-    "description": "NES emulator for Tanmatsu",
+    "description": "NES emulator. Pick a .nes ROM from the SD card or the internal storage in the file browser. NTSC and PAL ROMs play at the right speed and pitch. USB gamepads work. The purple diamond pauses the game and A switches between NTSC and PAL.",
+    "repository_url": "https://github.com/badgeteam/tanmatsu-nofrendo",
     "categories": [
         "games"
     ],
-    "version": "0.0.2",
+    "version": "0.1.0",
     "icon": {
         "16x16": "icon16.png",
         "32x32": "icon32.png",
@@ -19,8 +20,8 @@
             ],
             "external_only": true,
             "type": "appfs",
-            "revision": 2,
-            "bsp_version": 1,
+            "revision": 3,
+            "bsp_version": 2,
             "executable": "nofrendo.bin",
             "assets": []
         }
