@@ -1,0 +1,29 @@
+{
+  "name": "Fallout engine",
+  "description": "Fallout Community Edition for Fallout and Fallout 2. Used by the Fallout and Fallout 2 apps - start those and not this one.",
+  "repository_url": "https://github.com/annejan/tanmatsu-fallout",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Alexander Batalov and the Fallout CE contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "LicenseRef-SUL-1.0 AND MIT AND BSD-2-Clause AND Zlib AND Unlicense AND Apache-2.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "fallout-ce.bin",
+      "external_only": true
+    }
+  ]
+}
