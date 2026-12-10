@@ -1,0 +1,37 @@
+{
+    "name": "Teletekst",
+    "description": "NOS Teletekst over WiFi. Type a page number and browse with the arrow keys. Follow links and use the four coloured fastext keys. All pages are cached on the SD card and fetched ahead.",
+    "repository_url": "https://github.com/sebastius/why2025-tanmatsu",
+    "categories": [
+        "communication"
+    ],
+    "version": "0.1.1",
+    "icon": {
+        "16x16": "icon16.png",
+        "32x32": "icon32.png",
+        "64x64": "icon64.png"
+    },
+    "author": "Sebastian",
+    "license_type": "MIT",
+    "license_file": "LICENSE",
+    "application": [
+        {
+            "targets": [
+                "why2025"
+            ],
+            "type": "appfs",
+            "revision": 2,
+            "bsp_version": 2,
+            "executable": "teletekst-why2025.bin"
+        },
+        {
+            "targets": [
+                "tanmatsu"
+            ],
+            "type": "appfs",
+            "revision": 2,
+            "bsp_version": 2,
+            "executable": "teletekst-tanmatsu.bin"
+        }
+    ]
+}
