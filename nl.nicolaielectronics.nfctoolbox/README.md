@@ -132,7 +132,7 @@ Note: this app was generated using Claude.
 
 ## Repository
 
-[Source code](https://github.com/renzenicolai/tanmatsu-nfc-toolbox)
+[Source code](https://github.com/Nicolai-Electronics/tanmatsu-nfc-toolbox)
 
 ## License
 

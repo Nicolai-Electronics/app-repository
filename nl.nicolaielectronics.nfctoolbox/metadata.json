@@ -1,7 +1,7 @@
 {
     "name": "NFC toolbox",
     "description": "Read and write NFC cards with an ACR122U or ACR1222L USB reader",
-    "repository_url": "https://github.com/renzenicolai/tanmatsu-nfc-toolbox",
+    "repository_url": "https://github.com/Nicolai-Electronics/tanmatsu-nfc-toolbox",
     "categories": [
         "hardware"
     ],
