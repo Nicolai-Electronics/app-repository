@@ -6,7 +6,7 @@
         "tools",
         "system"
     ],
-    "version": "0.1.1",
+    "version": "0.1.2",
     "icon": {
         "16x16": "icon16.png",
         "32x32": "icon32.png",
@@ -21,7 +21,7 @@
                 "why2025"
             ],
             "type": "appfs",
-            "revision": 2,
+            "revision": 3,
             "bsp_version": 2,
             "executable": "fetch-why2025.bin"
         },
@@ -30,7 +30,7 @@
                 "tanmatsu"
             ],
             "type": "appfs",
-            "revision": 2,
+            "revision": 3,
             "bsp_version": 2,
             "executable": "fetch-tanmatsu.bin"
         }
