@@ -1,0 +1,28 @@
+{
+    "name": "media.ccc.de",
+    "description": "Talks from media.ccc.de. Browse recent and popular talks or conferences and search. Skip in small and large steps. Choose subtitles and audio tracks. Download talks to the SD card to watch without WiFi.",
+    "repository_url": "https://github.com/sebastius/why2025-tanmatsu",
+    "categories": [
+        "multimedia"
+    ],
+    "version": "0.1.1",
+    "icon": {
+        "16x16": "icon16.png",
+        "32x32": "icon32.png",
+        "64x64": "icon64.png"
+    },
+    "author": "Sebastian",
+    "license_type": "MIT AND LGPL-2.1-or-later AND BSD-2-Clause",
+    "license_file": "LICENSE",
+    "application": [
+        {
+            "targets": [
+                "why2025"
+            ],
+            "type": "appfs",
+            "revision": 2,
+            "bsp_version": 2,
+            "executable": "mediaccc-why2025.bin"
+        }
+    ]
+}
