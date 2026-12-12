@@ -1,0 +1,28 @@
+{
+  "name": "Carmageddon",
+  "description": "Carmageddon (1997) on dethrace with sound and CD music. Bring your own data - the DATA and MUSIC folders of the Carmageddon Max Pack (Steam or GOG) in /carma on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-dethrace",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Stainless Software, dethrace-labs (dethrace) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND MIT AND LGPL-2.1-or-later AND BSD-3-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "dethrace.bin"
+    }
+  ]
+}
