@@ -1,0 +1,36 @@
+{
+  "name": "FPGA Peripheral demo",
+  "description": "Demonstrates the use of the FPGA RGB led used by a ESP32 MicroPython program. Uses FPGA bitstream spi_skeleton (https //github.com/badgeteam/mch2022-firmware-ice40/tree/master/projects/spi_skeleton) and then Python FPGAWB (https",
+  "categories": [
+    "hacking"
+  ],
+  "version": "4",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Henri Manson",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 4,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "fpga_led.py",
+          "target_file": "fpga_led.py"
+        },
+        {
+          "source_file": "spi_skeleton.bin",
+          "target_file": "spi_skeleton.bin"
+        }
+      ]
+    }
+  ]
+}

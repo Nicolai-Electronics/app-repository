@@ -1,0 +1,32 @@
+{
+  "name": "Flashlight",
+  "description": "Hey! who turned on the light He who stumbles around in darkness with a stick is blind. But he who... sticks out in darkness... is... fluorescent! Subscription based ofcourse! Now with spyware and micro-transactions. Made by batman from Tkkrlab",
+  "categories": [
+    "utility"
+  ],
+  "version": "15",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Batman",
+  "license_type": "LGPL-3.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 15,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "hardware.bin",
+          "target_file": "hardware.bin"
+        }
+      ]
+    }
+  ]
+}

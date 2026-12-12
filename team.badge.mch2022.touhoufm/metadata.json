@@ -1,0 +1,31 @@
+{
+  "name": "TouHou.FM",
+  "description": "Minimalist player for TouHou.FM s custom UDP stream. Code (https //git.touhou.fm/touhou.fm/client/mch2022-badge-app) ## Usage - HOME exit - JOY-UP higher volume - JOY-DOWN lower volume ## Known issues - If using a hotspot and the uplink dies probably you",
+  "categories": [
+    "utility"
+  ],
+  "version": "5",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Thyra",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 5,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

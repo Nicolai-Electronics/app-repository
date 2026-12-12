@@ -1,0 +1,27 @@
+{
+  "name": "blinkenlight",
+  "description": "Blinks your Badge s Neopixel LEDs - Up/Down Faster/Slower - A/B Next/Previous effect - Home Return to launcher Project https //github.com/alxndr42/mch2022-blinkenlight",
+  "categories": [
+    "graphics"
+  ],
+  "version": "6",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "alxndr",
+  "license_type": "GPL-3.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 6,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": []
+    }
+  ]
+}

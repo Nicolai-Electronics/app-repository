@@ -1,0 +1,48 @@
+{
+  "name": "BadgeMap",
+  "description": "An interactive map of MCH which can be browsed around. No SD-card needed!",
+  "categories": [
+    "event_related"
+  ],
+  "version": "35",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Pieter Vander Vennet",
+  "license_type": "GPL-2.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 35,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "buildings.json",
+          "target_file": "buildings.json"
+        },
+        {
+          "source_file": "fields.json",
+          "target_file": "fields.json"
+        },
+        {
+          "source_file": "roads.json",
+          "target_file": "roads.json"
+        },
+        {
+          "source_file": "villages.json",
+          "target_file": "villages.json"
+        },
+        {
+          "source_file": "water.json",
+          "target_file": "water.json"
+        }
+      ]
+    }
+  ]
+}

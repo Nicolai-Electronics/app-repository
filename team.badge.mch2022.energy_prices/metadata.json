@@ -1,0 +1,32 @@
+{
+  "name": "Energy Prices",
+  "description": "# Hourly day-ahead energy prices on the MCH2022 badge. Intended for use in the Netherlands. ## Usage On startup the current hour and the cheapest upcoming hour are highlighted. The large number on the top-right is how many hours ahead this is. The LED s",
+  "categories": [
+    "utility"
+  ],
+  "version": "22",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Peetz0r",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 22,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "timeserv.py",
+          "target_file": "timeserv.py"
+        }
+      ]
+    }
+  ]
+}

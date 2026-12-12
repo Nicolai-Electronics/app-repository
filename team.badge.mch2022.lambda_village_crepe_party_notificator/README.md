@@ -1,0 +1,1 @@
+When the Crepe party is ON at the Lambda Village, the badge will notify you that you can come get your Free Crepe :)

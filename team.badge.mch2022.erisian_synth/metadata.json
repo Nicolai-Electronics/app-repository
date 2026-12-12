@@ -1,0 +1,31 @@
+{
+  "name": "Erisian Synth",
+  "description": "A simple synthesizer. Use headphones or get close to the speaker. Press joystick to exit.",
+  "categories": [
+    "utility"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "bart",
+  "license_type": "GPL-2.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

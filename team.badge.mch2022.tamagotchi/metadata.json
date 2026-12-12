@@ -1,0 +1,172 @@
+{
+  "name": "Tamagotchi",
+  "description": "Tamagotchi game for the mch2022 badge",
+  "categories": [
+    "games"
+  ],
+  "version": "7",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Javier Espasa",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 7,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "burger.png",
+          "target_file": "burger.png"
+        },
+        {
+          "source_file": "clean.png",
+          "target_file": "clean.png"
+        },
+        {
+          "source_file": "fondo_why.png",
+          "target_file": "fondo_why.png"
+        },
+        {
+          "source_file": "frame_00_delay-1s.png",
+          "target_file": "frame_00_delay-1s.png"
+        },
+        {
+          "source_file": "frame_01_delay-1s.png",
+          "target_file": "frame_01_delay-1s.png"
+        },
+        {
+          "source_file": "frame_02_delay-1s.png",
+          "target_file": "frame_02_delay-1s.png"
+        },
+        {
+          "source_file": "frame_03_delay-1s.png",
+          "target_file": "frame_03_delay-1s.png"
+        },
+        {
+          "source_file": "frame_04_delay-1s.png",
+          "target_file": "frame_04_delay-1s.png"
+        },
+        {
+          "source_file": "frame_05_delay-1s.png",
+          "target_file": "frame_05_delay-1s.png"
+        },
+        {
+          "source_file": "frame_06_delay-1s.png",
+          "target_file": "frame_06_delay-1s.png"
+        },
+        {
+          "source_file": "frame_07_delay-1s.png",
+          "target_file": "frame_07_delay-1s.png"
+        },
+        {
+          "source_file": "frame_08_delay-1s.png",
+          "target_file": "frame_08_delay-1s.png"
+        },
+        {
+          "source_file": "frame_09_delay-1s.png",
+          "target_file": "frame_09_delay-1s.png"
+        },
+        {
+          "source_file": "frame_10_delay-1s.png",
+          "target_file": "frame_10_delay-1s.png"
+        },
+        {
+          "source_file": "frame_11_delay-1s.png",
+          "target_file": "frame_11_delay-1s.png"
+        },
+        {
+          "source_file": "frame_12_delay-1s.png",
+          "target_file": "frame_12_delay-1s.png"
+        },
+        {
+          "source_file": "frame_13_delay-1s.png",
+          "target_file": "frame_13_delay-1s.png"
+        },
+        {
+          "source_file": "frame_14_delay-1s.png",
+          "target_file": "frame_14_delay-1s.png"
+        },
+        {
+          "source_file": "frame_15_delay-1s.png",
+          "target_file": "frame_15_delay-1s.png"
+        },
+        {
+          "source_file": "frame_16_delay-1s.png",
+          "target_file": "frame_16_delay-1s.png"
+        },
+        {
+          "source_file": "frame_17_delay-1s.png",
+          "target_file": "frame_17_delay-1s.png"
+        },
+        {
+          "source_file": "frame_18_delay-1s.png",
+          "target_file": "frame_18_delay-1s.png"
+        },
+        {
+          "source_file": "frame_19_delay-1s.png",
+          "target_file": "frame_19_delay-1s.png"
+        },
+        {
+          "source_file": "frame_20_delay-1s.png",
+          "target_file": "frame_20_delay-1s.png"
+        },
+        {
+          "source_file": "frame_21_delay-1s.png",
+          "target_file": "frame_21_delay-1s.png"
+        },
+        {
+          "source_file": "frame_22_delay-1s.png",
+          "target_file": "frame_22_delay-1s.png"
+        },
+        {
+          "source_file": "frame_23_delay-1s.png",
+          "target_file": "frame_23_delay-1s.png"
+        },
+        {
+          "source_file": "frame_24_delay-1s.png",
+          "target_file": "frame_24_delay-1s.png"
+        },
+        {
+          "source_file": "frame_25_delay-1s.png",
+          "target_file": "frame_25_delay-1s.png"
+        },
+        {
+          "source_file": "frame_26_delay-1s.png",
+          "target_file": "frame_26_delay-1s.png"
+        },
+        {
+          "source_file": "frame_27_delay-1s.png",
+          "target_file": "frame_27_delay-1s.png"
+        },
+        {
+          "source_file": "frame_28_delay-1s.png",
+          "target_file": "frame_28_delay-1s.png"
+        },
+        {
+          "source_file": "frame_29_delay-1s.png",
+          "target_file": "frame_29_delay-1s.png"
+        },
+        {
+          "source_file": "frame_30_delay-1s.png",
+          "target_file": "frame_30_delay-1s.png"
+        },
+        {
+          "source_file": "heal.png",
+          "target_file": "heal.png"
+        },
+        {
+          "source_file": "options.png",
+          "target_file": "options.png"
+        }
+      ]
+    }
+  ]
+}

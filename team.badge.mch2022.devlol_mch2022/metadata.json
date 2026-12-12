@@ -1,0 +1,40 @@
+{
+  "name": "devlol_mch2022",
+  "description": "/dev/lol mch2022 logo",
+  "categories": [
+    "event_related"
+  ],
+  "version": "14",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "xeniter",
+  "license_type": "GPL-2.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 14,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "devlol-logo.png",
+          "target_file": "devlol-logo.png"
+        },
+        {
+          "source_file": "lol.mp3",
+          "target_file": "lol.mp3"
+        },
+        {
+          "source_file": "robert.mp3",
+          "target_file": "robert.mp3"
+        }
+      ]
+    }
+  ]
+}

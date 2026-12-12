@@ -1,0 +1,1 @@
+from Maze3D import Maze3D

@@ -1,0 +1,27 @@
+{
+  "name": "reading light",
+  "description": "I found the badge to be at the perfect height for a reading light when sitting in a chair in a dark environment so I wrote this app to use the badge as a fancy reading light",
+  "categories": [
+    "utility"
+  ],
+  "version": "2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "marnixah",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 2,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": []
+    }
+  ]
+}

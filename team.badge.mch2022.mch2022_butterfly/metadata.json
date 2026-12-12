@@ -1,0 +1,35 @@
+{
+  "name": "MCH2022 Butterfly",
+  "description": "An SAO made by tilde.industries as thanks for Badge.Team",
+  "categories": [
+    "hardware"
+  ],
+  "version": "7",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Guru-san",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 7,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "__init__.py",
+          "target_file": "__init__.py"
+        },
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

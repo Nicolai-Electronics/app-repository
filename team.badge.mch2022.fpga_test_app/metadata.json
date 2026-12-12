@@ -1,0 +1,31 @@
+{
+  "name": "FPGA test app",
+  "description": "Test app for FPGA",
+  "categories": [
+    "utility"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Renze Nicolai",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "ice40",
+      "executable": "bitstream.bin",
+      "assets": [
+        {
+          "source_file": "bitstream.bin",
+          "target_file": "bitstream.bin"
+        }
+      ]
+    }
+  ]
+}

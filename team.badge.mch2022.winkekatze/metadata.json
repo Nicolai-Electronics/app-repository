@@ -1,0 +1,48 @@
+{
+  "name": "Winkekatze",
+  "description": "NoWifiNoWinks",
+  "categories": [
+    "event_related"
+  ],
+  "version": "11",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "xeniter",
+  "license_type": "GPL-2.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 11,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "wink1.png",
+          "target_file": "wink1.png"
+        },
+        {
+          "source_file": "wink2.png",
+          "target_file": "wink2.png"
+        },
+        {
+          "source_file": "wink3.png",
+          "target_file": "wink3.png"
+        },
+        {
+          "source_file": "wink4.png",
+          "target_file": "wink4.png"
+        },
+        {
+          "source_file": "wink5.png",
+          "target_file": "wink5.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Badge Mouse",
+  "description": "Use your badge as a bluetooth mouse! Joystick to move A right click B left click. V3 * Decreased step size for more accuracy * Use owner name to get some-what unique device names.",
+  "categories": [
+    "utility"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "TJvV",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "__init__.py",
+          "target_file": "__init__.py"
+        },
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

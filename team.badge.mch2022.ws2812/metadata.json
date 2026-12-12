@@ -1,0 +1,35 @@
+{
+  "name": "ws2812",
+  "description": "ws2812 port from Matt @mattvenn ws2812 core to mch badge ws2812-core (https //github.com/mattvenn/ws2812-core) also from Piotr @esden icebreaker-examples (https //github.com/icebreaker-fpga/icebreaker-verilog-examples)",
+  "categories": [
+    "wearable"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Camilo",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "ice40",
+      "executable": "bitstream.bin",
+      "assets": [
+        {
+          "source_file": "__init__.py",
+          "target_file": "__init__.py"
+        },
+        {
+          "source_file": "bitstream.bin",
+          "target_file": "bitstream.bin"
+        }
+      ]
+    }
+  ]
+}

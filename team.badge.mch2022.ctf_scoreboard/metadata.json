@@ -1,0 +1,32 @@
+{
+  "name": "CTF Scoreboard",
+  "description": "See what teams are on top in the CTF scoreboard. Play the CTF on https //ctf.mch2022.org",
+  "categories": [
+    "utility"
+  ],
+  "version": "7",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Asby",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 7,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "ctf_scoreboard.egg-info/requires.txt",
+          "target_file": "ctf_scoreboard.egg-info/requires.txt"
+        }
+      ]
+    }
+  ]
+}

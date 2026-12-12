@@ -1,0 +1,31 @@
+{
+  "name": "make add-on blink!",
+  "description": "press select to switch modes press home to go home press any other button to switch leds and color in the initial mode just color after. THIS WORKS WITH THE SIMPLE SOAs NOT THE NEOPIXEL ONES!!!",
+  "categories": [
+    "wearable"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "kalium",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

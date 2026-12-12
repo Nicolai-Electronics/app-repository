@@ -1,0 +1,1 @@
+A simple synthesizer. Use headphones or get close to the speaker. Press joystick to exit.

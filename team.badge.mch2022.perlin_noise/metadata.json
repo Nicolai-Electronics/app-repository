@@ -1,0 +1,31 @@
+{
+  "name": "Perlin noise",
+  "description": "TinyGo demo draw Simplex noise on screen using a TinyGo program. Source https //github.com/aykevl/things/tree/master/mch2022-noise",
+  "categories": [
+    "graphics"
+  ],
+  "version": "6",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Ayke",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 6,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+A mat-gold render of Blender's "Suzanne", with FPGA-accelerated rasterization.

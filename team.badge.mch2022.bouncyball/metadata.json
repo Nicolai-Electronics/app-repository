@@ -1,0 +1,44 @@
+{
+  "name": "BouncyBall",
+  "description": "# Bouncy Ball! Simple game! Make the ball bounce around and land in the green goal! Tilt the badge to bounce the ball off the walls. Source https //bitbucket.org/tinkerer_/bouncyball/src Flippers will be added soon! Sound files from https",
+  "categories": [
+    "games"
+  ],
+  "version": "16",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Victor",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 16,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "bno055.py",
+          "target_file": "bno055.py"
+        },
+        {
+          "source_file": "bouncyball.egg-info/requires.txt",
+          "target_file": "bouncyball.egg-info/requires.txt"
+        },
+        {
+          "source_file": "sfx_footsteps.mp3",
+          "target_file": "sfx_footsteps.mp3"
+        },
+        {
+          "source_file": "sfx_powerup.mp3",
+          "target_file": "sfx_powerup.mp3"
+        }
+      ]
+    }
+  ]
+}

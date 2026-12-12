@@ -1,0 +1,36 @@
+{
+  "name": "Entropia Name Badge",
+  "description": "# Entropia name tag for the MCH2022 badge ! An MCH2022 Badge on a table displaying the user s name in the style of the entropia logo (pics/entropia_badge.jpeg) ## Changelog v2 Exit the app when the HOME button is pressed",
+  "categories": [
+    "wearable"
+  ],
+  "version": "5",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "madonius",
+  "license_type": "GPL-2.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 5,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "icon.py",
+          "target_file": "icon.py"
+        },
+        {
+          "source_file": "teebeutel.png",
+          "target_file": "teebeutel.png"
+        }
+      ]
+    }
+  ]
+}

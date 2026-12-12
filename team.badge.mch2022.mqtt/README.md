@@ -1,0 +1,1 @@
+a script to use mqtt on the badge for home assistent integration

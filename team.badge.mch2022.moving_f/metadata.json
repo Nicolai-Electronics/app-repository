@@ -1,0 +1,40 @@
+{
+  "name": "moving F",
+  "description": "Move with the joystick to control the F and colleckt the 0.",
+  "categories": [
+    "games"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Ferdinand",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "bliep.mp3",
+          "target_file": "bliep.mp3"
+        },
+        {
+          "source_file": "icon.py",
+          "target_file": "icon.py"
+        },
+        {
+          "source_file": "sound.mp3",
+          "target_file": "sound.mp3"
+        }
+      ]
+    }
+  ]
+}

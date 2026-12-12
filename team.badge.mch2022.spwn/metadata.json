@@ -1,0 +1,31 @@
+{
+  "name": "Spwn",
+  "description": "A game about genes. You get a blob emotions included. Cross with other blobs but beware! Inbreeding causes sickness!",
+  "categories": [
+    "games"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "RobotMan2412",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

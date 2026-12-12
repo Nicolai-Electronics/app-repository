@@ -1,0 +1,40 @@
+{
+  "name": "mch2048",
+  "description": "the classic 2048 game now on ur badge",
+  "categories": [
+    "games"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "hy.pn",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "blipSelect.wav",
+          "target_file": "blipSelect.wav"
+        },
+        {
+          "source_file": "hitHurt.wav",
+          "target_file": "hitHurt.wav"
+        },
+        {
+          "source_file": "laserShoot.wav",
+          "target_file": "laserShoot.wav"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Pressure Graph",
+  "description": "# mch2022-pressure-graph A simple micropython app that plots the pressure over time on the MCH2022 badge",
+  "categories": [
+    "hardware"
+  ],
+  "version": "12",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "marble",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 12,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "pressure_graph.egg-info/requires.txt",
+          "target_file": "pressure_graph.egg-info/requires.txt"
+        }
+      ]
+    }
+  ]
+}

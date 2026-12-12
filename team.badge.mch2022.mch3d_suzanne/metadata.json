@@ -1,0 +1,35 @@
+{
+  "name": "MCH3D - Suzanne",
+  "description": "A mat-gold render of Blender s Suzanne with FPGA-accelerated rasterization.",
+  "categories": [
+    "graphics"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "HeavyPixels",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "__init__.py",
+          "target_file": "__init__.py"
+        },
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

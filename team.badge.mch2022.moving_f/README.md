@@ -1,0 +1,1 @@
+Move with the joystick to control the F and colleckt the 0.

@@ -1,0 +1,32 @@
+{
+  "name": "Lambda VIllage Crepe Party Notificator",
+  "description": "When the Crepe party is ON at the Lambda Village the badge will notify you that you can come get your Free Crepe )",
+  "categories": [
+    "event_related"
+  ],
+  "version": "40",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "led",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 40,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "flag.md",
+          "target_file": "flag.md"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Dice",
+  "description": "Up to five random dice. Use left and right to choose the number of die and the A button to re-roll. Start to quit. With cheat mode! Port of sha2017 app.",
+  "categories": [
+    "games"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "leidentech",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "dice.png",
+          "target_file": "dice.png"
+        },
+        {
+          "source_file": "dice.py",
+          "target_file": "dice.py"
+        },
+        {
+          "source_file": "icon.py",
+          "target_file": "icon.py"
+        }
+      ]
+    }
+  ]
+}

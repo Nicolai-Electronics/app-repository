@@ -1,0 +1,1 @@
+This is an app that uses the Badge to provide a safe password and payment card storage.

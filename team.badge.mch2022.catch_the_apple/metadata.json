@@ -1,0 +1,36 @@
+{
+  "name": "Catch The Apple",
+  "description": "catch the apple Try to catch as many apples as you can! To leave the app press B or HOME",
+  "categories": [
+    "games"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "liora",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "apple.py",
+          "target_file": "apple.py"
+        },
+        {
+          "source_file": "basket.py",
+          "target_file": "basket.py"
+        }
+      ]
+    }
+  ]
+}

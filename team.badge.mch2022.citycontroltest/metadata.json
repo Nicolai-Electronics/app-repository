@@ -1,0 +1,308 @@
+{
+  "name": "CityControlTest",
+  "description": "CityControl is a SpaceTeam like shouting game. Help free the city from the rogue algorithm which has captured the city.",
+  "categories": [
+    "games"
+  ],
+  "version": "30",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Deloitte",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 30,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "District_1.png",
+          "target_file": "District_1.png"
+        },
+        {
+          "source_file": "District_2.png",
+          "target_file": "District_2.png"
+        },
+        {
+          "source_file": "District_2_off.png",
+          "target_file": "District_2_off.png"
+        },
+        {
+          "source_file": "District_3.png",
+          "target_file": "District_3.png"
+        },
+        {
+          "source_file": "District_3_off.png",
+          "target_file": "District_3_off.png"
+        },
+        {
+          "source_file": "District_4.png",
+          "target_file": "District_4.png"
+        },
+        {
+          "source_file": "District_4_off.png",
+          "target_file": "District_4_off.png"
+        },
+        {
+          "source_file": "Joystick_Dark_Off.png",
+          "target_file": "Joystick_Dark_Off.png"
+        },
+        {
+          "source_file": "Joystick_Dark_On.png",
+          "target_file": "Joystick_Dark_On.png"
+        },
+        {
+          "source_file": "Joystick_Light_Off.png",
+          "target_file": "Joystick_Light_Off.png"
+        },
+        {
+          "source_file": "Joystick_Light_On.png",
+          "target_file": "Joystick_Light_On.png"
+        },
+        {
+          "source_file": "ProgressBar_Arrow_Red.png",
+          "target_file": "ProgressBar_Arrow_Red.png"
+        },
+        {
+          "source_file": "RotaryControl_Dark_1.png",
+          "target_file": "RotaryControl_Dark_1.png"
+        },
+        {
+          "source_file": "RotaryControl_Dark_2.png",
+          "target_file": "RotaryControl_Dark_2.png"
+        },
+        {
+          "source_file": "RotaryControl_Dark_3.png",
+          "target_file": "RotaryControl_Dark_3.png"
+        },
+        {
+          "source_file": "RotaryControl_Dark_4.png",
+          "target_file": "RotaryControl_Dark_4.png"
+        },
+        {
+          "source_file": "RotaryControl_Dark_5.png",
+          "target_file": "RotaryControl_Dark_5.png"
+        },
+        {
+          "source_file": "RotaryControl_Light_1.png",
+          "target_file": "RotaryControl_Light_1.png"
+        },
+        {
+          "source_file": "RotaryControl_Light_2.png",
+          "target_file": "RotaryControl_Light_2.png"
+        },
+        {
+          "source_file": "RotaryControl_Light_3.png",
+          "target_file": "RotaryControl_Light_3.png"
+        },
+        {
+          "source_file": "RotaryControl_Light_4.png",
+          "target_file": "RotaryControl_Light_4.png"
+        },
+        {
+          "source_file": "RotaryControl_Light_5.png",
+          "target_file": "RotaryControl_Light_5.png"
+        },
+        {
+          "source_file": "SliderHandle_Dark.png",
+          "target_file": "SliderHandle_Dark.png"
+        },
+        {
+          "source_file": "SliderHandle_Light.png",
+          "target_file": "SliderHandle_Light.png"
+        },
+        {
+          "source_file": "backend.py",
+          "target_file": "backend.py"
+        },
+        {
+          "source_file": "background.png",
+          "target_file": "background.png"
+        },
+        {
+          "source_file": "custom_shapes.py",
+          "target_file": "custom_shapes.py"
+        },
+        {
+          "source_file": "game.py",
+          "target_file": "game.py"
+        },
+        {
+          "source_file": "intro00.png",
+          "target_file": "intro00.png"
+        },
+        {
+          "source_file": "intro01.png",
+          "target_file": "intro01.png"
+        },
+        {
+          "source_file": "intro02.png",
+          "target_file": "intro02.png"
+        },
+        {
+          "source_file": "intro03.png",
+          "target_file": "intro03.png"
+        },
+        {
+          "source_file": "intro04.png",
+          "target_file": "intro04.png"
+        },
+        {
+          "source_file": "intro05.png",
+          "target_file": "intro05.png"
+        },
+        {
+          "source_file": "intro06.png",
+          "target_file": "intro06.png"
+        },
+        {
+          "source_file": "intro07.png",
+          "target_file": "intro07.png"
+        },
+        {
+          "source_file": "intro08.png",
+          "target_file": "intro08.png"
+        },
+        {
+          "source_file": "intro09.png",
+          "target_file": "intro09.png"
+        },
+        {
+          "source_file": "intro10.png",
+          "target_file": "intro10.png"
+        },
+        {
+          "source_file": "intro11.png",
+          "target_file": "intro11.png"
+        },
+        {
+          "source_file": "intro12.png",
+          "target_file": "intro12.png"
+        },
+        {
+          "source_file": "intro13.png",
+          "target_file": "intro13.png"
+        },
+        {
+          "source_file": "intro14.png",
+          "target_file": "intro14.png"
+        },
+        {
+          "source_file": "intro15.png",
+          "target_file": "intro15.png"
+        },
+        {
+          "source_file": "intro16.png",
+          "target_file": "intro16.png"
+        },
+        {
+          "source_file": "intro17.png",
+          "target_file": "intro17.png"
+        },
+        {
+          "source_file": "intro18.png",
+          "target_file": "intro18.png"
+        },
+        {
+          "source_file": "intro19.png",
+          "target_file": "intro19.png"
+        },
+        {
+          "source_file": "intro20.png",
+          "target_file": "intro20.png"
+        },
+        {
+          "source_file": "intro21.png",
+          "target_file": "intro21.png"
+        },
+        {
+          "source_file": "intro22.png",
+          "target_file": "intro22.png"
+        },
+        {
+          "source_file": "intro23.png",
+          "target_file": "intro23.png"
+        },
+        {
+          "source_file": "intro24.png",
+          "target_file": "intro24.png"
+        },
+        {
+          "source_file": "intro25.png",
+          "target_file": "intro25.png"
+        },
+        {
+          "source_file": "intro26.png",
+          "target_file": "intro26.png"
+        },
+        {
+          "source_file": "intro27.png",
+          "target_file": "intro27.png"
+        },
+        {
+          "source_file": "intro28.png",
+          "target_file": "intro28.png"
+        },
+        {
+          "source_file": "intro29.png",
+          "target_file": "intro29.png"
+        },
+        {
+          "source_file": "intro30.png",
+          "target_file": "intro30.png"
+        },
+        {
+          "source_file": "lobby.py",
+          "target_file": "lobby.py"
+        },
+        {
+          "source_file": "logo.png",
+          "target_file": "logo.png"
+        },
+        {
+          "source_file": "main.py",
+          "target_file": "main.py"
+        },
+        {
+          "source_file": "secret.py",
+          "target_file": "secret.py"
+        },
+        {
+          "source_file": "static_pages.py",
+          "target_file": "static_pages.py"
+        },
+        {
+          "source_file": "uso_client.py",
+          "target_file": "uso_client.py"
+        },
+        {
+          "source_file": "uso_protocol.py",
+          "target_file": "uso_protocol.py"
+        },
+        {
+          "source_file": "uso_transport.py",
+          "target_file": "uso_transport.py"
+        },
+        {
+          "source_file": "utils.py",
+          "target_file": "utils.py"
+        },
+        {
+          "source_file": "uws_client.py",
+          "target_file": "uws_client.py"
+        },
+        {
+          "source_file": "uws_protocol.py",
+          "target_file": "uws_protocol.py"
+        }
+      ]
+    }
+  ]
+}

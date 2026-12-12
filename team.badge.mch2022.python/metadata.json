@@ -1,0 +1,31 @@
+{
+  "name": "Python",
+  "description": "BadgePython for MCH2022 badge Repository https //github.com/badgeteam/badgePython",
+  "categories": [
+    "utility"
+  ],
+  "version": "8",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Renze Nicolai",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 8,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

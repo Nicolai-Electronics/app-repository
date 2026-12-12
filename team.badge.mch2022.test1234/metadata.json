@@ -1,0 +1,35 @@
+{
+  "name": "test1234",
+  "description": "# Introduction Don t ask",
+  "categories": [
+    "silly"
+  ],
+  "version": "2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "henk",
+  "license_type": "LGPL-3.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 2,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "icon.py",
+          "target_file": "icon.py"
+        },
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

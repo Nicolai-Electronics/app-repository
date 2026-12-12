@@ -1,0 +1,31 @@
+{
+  "name": "Forth Pmod Lab",
+  "description": "Mecrisp-Ice Forth running on a stack processor in the FPGA of the MCH2022 badge for quick experiments with your creative ideas on the Pmod connector. Connect terminal with 115200 baud 8N1 LF to ttyACM1 More info in the README (https",
+  "categories": [
+    "hardware"
+  ],
+  "version": "2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Mecrisp",
+  "license_type": "BSD-3-Clause",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 2,
+      "type": "ice40",
+      "executable": "bitstream.bin",
+      "assets": [
+        {
+          "source_file": "bitstream.bin",
+          "target_file": "bitstream.bin"
+        }
+      ]
+    }
+  ]
+}

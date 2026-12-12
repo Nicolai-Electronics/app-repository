@@ -1,0 +1,1 @@
+An app to send the temperature to a domoticz server in the same domain.

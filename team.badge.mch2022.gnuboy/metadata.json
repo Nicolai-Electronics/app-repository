@@ -1,0 +1,31 @@
+{
+  "name": "GNUBOY",
+  "description": "GNUBOY Gameboy emulator Play Gameboy and Gameboy Color games on your badge License GPL v2.0 Repository https //github.com/badgeteam/mch2022-esp32-app-gnuboy",
+  "categories": [
+    "games"
+  ],
+  "version": "6",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Renze Nicolai",
+  "license_type": "GPL-2.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 6,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

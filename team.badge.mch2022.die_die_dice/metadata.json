@@ -1,0 +1,35 @@
+{
+  "name": "Die die dice!",
+  "description": "Your badge is a die now shake it to roll a new number! Use joystick up/down to change the type 1-20 supported.",
+  "categories": [
+    "games"
+  ],
+  "version": "2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "TJvV",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 2,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "icon.py",
+          "target_file": "icon.py"
+        },
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

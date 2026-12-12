@@ -1,0 +1,36 @@
+{
+  "name": "geraffel-badge",
+  "description": "A badge for Geraffel (TM) members",
+  "categories": [
+    "wearable"
+  ],
+  "version": "2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "rsmw",
+  "license_type": "Unlicense",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 2,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "geraffel.png",
+          "target_file": "geraffel.png"
+        },
+        {
+          "source_file": "icon.py",
+          "target_file": "icon.py"
+        }
+      ]
+    }
+  ]
+}

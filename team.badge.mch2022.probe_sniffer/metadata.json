@@ -1,0 +1,31 @@
+{
+  "name": "Probe Sniffer",
+  "description": "Listening to where your friends have connected has never been easier! This application makes the badge a WiFi probe request sniffer that spews out MAC-addresses of devices sending those requests and the SSID s where those devices want to connect to.",
+  "categories": [
+    "utility"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Halko",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

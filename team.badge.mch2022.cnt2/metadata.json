@@ -1,0 +1,27 @@
+{
+  "name": "CNT2",
+  "description": "# CNT Cooler Name Tag Lost my credentials for my old account so had to republish the package (password recovery has been broken for the past 2 days)",
+  "categories": [
+    "wearable"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "marnixah",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": []
+    }
+  ]
+}

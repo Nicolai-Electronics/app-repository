@@ -1,0 +1,1 @@
+simple filtered sawtooth synth with delay - press A and tilt the badge towards you - pitches snap to A minor pentatonic

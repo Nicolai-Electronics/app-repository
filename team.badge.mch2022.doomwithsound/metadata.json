@@ -1,0 +1,47 @@
+{
+  "name": "doomwithsound",
+  "description": "Original ice40_doom enhanced with sound effects",
+  "categories": [
+    "games"
+  ],
+  "version": "4",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Henri Manson",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 4,
+      "type": "ice40",
+      "executable": "bitstream.bin",
+      "assets": [
+        {
+          "source_file": "__init__.py",
+          "target_file": "__init__.py"
+        },
+        {
+          "source_file": "bitstream.bin",
+          "target_file": "bitstream.bin"
+        },
+        {
+          "source_file": "bluetooth_keyboard.py",
+          "target_file": "bluetooth_keyboard.py"
+        },
+        {
+          "source_file": "fpga_01c4546d.dat",
+          "target_file": "fpga_01c4546d.dat"
+        },
+        {
+          "source_file": "fpga_355beaa3.dat",
+          "target_file": "fpga_355beaa3.dat"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Swedish House Maffia",
+  "description": "van de Zweedse huis maffia",
+  "categories": [
+    "virus"
+  ],
+  "version": "8",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "nullr0ute",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 8,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "a1.png",
+          "target_file": "a1.png"
+        },
+        {
+          "source_file": "a2.mp3",
+          "target_file": "a2.mp3"
+        }
+      ]
+    }
+  ]
+}

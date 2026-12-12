@@ -1,0 +1,31 @@
+{
+  "name": "Badge voor Pim",
+  "description": "ik kon er niet bij zijn maar vind de badge wel tof",
+  "categories": [
+    "event_related"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "gompa",
+  "license_type": "Artistic-1.0-Perl",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

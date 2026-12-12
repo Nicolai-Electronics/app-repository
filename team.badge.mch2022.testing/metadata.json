@@ -1,0 +1,27 @@
+{
+  "name": "testing",
+  "description": "please fix my code now!",
+  "categories": [
+    "unusable"
+  ],
+  "version": "10",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "xeniter",
+  "license_type": "GPL-2.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 10,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": []
+    }
+  ]
+}

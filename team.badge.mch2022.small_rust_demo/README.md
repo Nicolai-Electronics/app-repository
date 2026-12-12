@@ -1,0 +1,1 @@
+Small program to show the use of rust on the badge. Sources at https://github.com/p2mate/mch2022-rust-app

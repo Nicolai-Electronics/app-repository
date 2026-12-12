@@ -1,0 +1,1 @@
+test to show laserpong scoreboard

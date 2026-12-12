@@ -1,0 +1,31 @@
+{
+  "name": "Hack Me If You Can",
+  "description": "This app is part of the MCH2022 CTF. Please see ctf.mch2022.org for more details. Find the vulnerability and exploit your own badge. You can obtain a flag by running your exploit against badges that have red LED s (hint the challenge author maybe ). The",
+  "categories": [
+    "hacking"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Computest",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

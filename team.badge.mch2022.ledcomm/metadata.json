@@ -1,0 +1,31 @@
+{
+  "name": "Ledcomm",
+  "description": "Use a LED as an optical terminal Anode Pmod pin 1 (P47) Cathode Pmod pin 2 (P48) /dev/ttyACM1 with 1200 baud 8N1.",
+  "categories": [
+    "hardware"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Mecrisp",
+  "license_type": "GPL-3.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "ice40",
+      "executable": "bitstream.bin",
+      "assets": [
+        {
+          "source_file": "bitstream.bin",
+          "target_file": "bitstream.bin"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "Gas Sensor Explorer",
+  "description": "The app displays temperature relative humidity pressure and gas sensor resistance. It also gives the possibbility to configure gas sensor heater set-point and time delay. The source code for the app is on GitHub (https",
+  "categories": [
+    "hardware"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Andrejs Bondarevs",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "__init__.py",
+          "target_file": "__init__.py"
+        },
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

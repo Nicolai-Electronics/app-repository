@@ -1,0 +1,31 @@
+{
+  "name": "bad apple",
+  "description": "# Bad Apple on the MCH Badge YOU NEED TO COPY A FILE ONTO A SD CARD MANUALLY AS IT IS TOO BIG TO UPLOAD HERE! GET IT FROM THE GIT REPO (https //github.com/bahorn/bad-apple-mch-badge/blob/master/assets/out.bin). As is required by the galatic laws this is",
+  "categories": [
+    "graphics"
+  ],
+  "version": "5",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "bah",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 5,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

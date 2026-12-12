@@ -1,0 +1,36 @@
+{
+  "name": "not a virus",
+  "description": "an adventure for all ages",
+  "categories": [
+    "virus"
+  ],
+  "version": "2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Garfield",
+  "license_type": "GPL-3.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 2,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "a1.png",
+          "target_file": "a1.png"
+        },
+        {
+          "source_file": "a2.mp3",
+          "target_file": "a2.mp3"
+        }
+      ]
+    }
+  ]
+}

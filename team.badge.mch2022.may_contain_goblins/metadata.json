@@ -1,0 +1,36 @@
+{
+  "name": "May Contain Goblins",
+  "description": "A graphical dungeon-crawler game for the SHA badge...! https //github.com/Mattsi-Jansky/Dungeons-of-MCH # Dungeons of MCH A game for the MCH2022 badge made in MicroPython. ## Credits * Graphics from https //0x72.itch.io/16x16-dungeon-tileset (Thanks Rob!)",
+  "categories": [
+    "games"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "mattsi",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "assets.py",
+          "target_file": "assets.py"
+        },
+        {
+          "source_file": "dungeonGenerator.py",
+          "target_file": "dungeonGenerator.py"
+        }
+      ]
+    }
+  ]
+}

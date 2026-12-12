@@ -1,0 +1,31 @@
+{
+  "name": "GnuBoy TROOPERS23",
+  "description": "GNUBOY Gameboy emulator Play Gameboy and Gameboy Color games on your badge Repository https //github.com/hnzlmnn/troopers23-esp32-app-gnuboy/tree/troopers23",
+  "categories": [
+    "games"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "hnzlmnn",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "troopers23"
+      ],
+      "revision": 1,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

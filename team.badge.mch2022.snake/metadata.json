@@ -1,0 +1,31 @@
+{
+  "name": "Snake",
+  "description": "A free interpretation of the classic snake game with ASCII art and a Ledcomm based two-player mode. Enjoy!",
+  "categories": [
+    "games"
+  ],
+  "version": "1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Mecrisp",
+  "license_type": "BSD-3-Clause",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 1,
+      "type": "ice40",
+      "executable": "bitstream.bin",
+      "assets": [
+        {
+          "source_file": "bitstream.bin",
+          "target_file": "bitstream.bin"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Forth All in one",
+  "description": "Allows multiple forth images in 1 app 0 load-forth loads Forth Pmod Lab 1 load-forth loads snake 2 load-forth loads SokoAce",
+  "categories": [
+    "games"
+  ],
+  "version": "6",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Henri Manson",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 6,
+      "type": "ice40",
+      "executable": "bitstream.bin",
+      "assets": [
+        {
+          "source_file": "__init__.py",
+          "target_file": "__init__.py"
+        },
+        {
+          "source_file": "bitstream.bin",
+          "target_file": "bitstream.bin"
+        },
+        {
+          "source_file": "fpga_dabbad00.dat",
+          "target_file": "fpga_dabbad00.dat"
+        },
+        {
+          "source_file": "fpga_dabbad01.dat",
+          "target_file": "fpga_dabbad01.dat"
+        },
+        {
+          "source_file": "fpga_dabbad02.dat",
+          "target_file": "fpga_dabbad02.dat"
+        },
+        {
+          "source_file": "fpga_dabbad03.dat",
+          "target_file": "fpga_dabbad03.dat"
+        },
+        {
+          "source_file": "fpga_dabbad20.dat",
+          "target_file": "fpga_dabbad20.dat"
+        },
+        {
+          "source_file": "icon.py",
+          "target_file": "icon.py"
+        }
+      ]
+    }
+  ]
+}

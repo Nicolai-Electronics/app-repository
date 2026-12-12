@@ -1,0 +1,36 @@
+{
+  "name": "balzak",
+  "description": "Mooie balzak voor om je nek",
+  "categories": [
+    "wearable"
+  ],
+  "version": "2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "balzak",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 2,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "audio.mp3",
+          "target_file": "audio.mp3"
+        },
+        {
+          "source_file": "balzak.png",
+          "target_file": "balzak.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "NotAPlumber",
+  "description": "This one is not a plumber Runs at around 60 FPS Now with Audio! Code is available on Github (https //github.com/hpvb/mch2022-esp32-app-sms/)",
+  "categories": [
+    "games"
+  ],
+  "version": "28",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "TMM",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 28,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

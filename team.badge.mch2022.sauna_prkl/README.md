@@ -1,0 +1,1 @@
+Temperature of sauna and notifications from Cold North PRKL village.

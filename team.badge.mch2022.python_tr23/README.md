@@ -1,0 +1,1 @@
+Python for the Troopers 2023 badge

@@ -1,0 +1,39 @@
+{
+  "name": "FPGA Morse 144MHz",
+  "description": "Use the badge to send Morse code on 144MHz. Use only as or under supervision of a HAM operator. Tune radio to 144MHz to listen.",
+  "categories": [
+    "hardware"
+  ],
+  "version": "4",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Pa3wle & Shellraiser",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 4,
+      "type": "ice40",
+      "executable": "bitstream.bin",
+      "assets": [
+        {
+          "source_file": "__init__.py",
+          "target_file": "__init__.py"
+        },
+        {
+          "source_file": "bitstream.bin",
+          "target_file": "bitstream.bin"
+        },
+        {
+          "source_file": "icon.py",
+          "target_file": "icon.py"
+        }
+      ]
+    }
+  ]
+}

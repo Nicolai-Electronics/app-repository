@@ -1,0 +1,27 @@
+{
+  "name": "mqtt",
+  "description": "a script to use mqtt on the badge for home assistent integration",
+  "categories": [
+    "uncategorised"
+  ],
+  "version": "4",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "hki",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 4,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": []
+    }
+  ]
+}

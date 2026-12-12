@@ -1,0 +1,31 @@
+{
+  "name": "small rust demo",
+  "description": "Small program to show the use of rust on the badge. Sources at https //github.com/p2mate/mch2022-rust-app",
+  "categories": [
+    "graphics"
+  ],
+  "version": "3",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "p2mate",
+  "license_type": "Apache-2.0",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 3,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}

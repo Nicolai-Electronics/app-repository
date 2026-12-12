@@ -1,0 +1,32 @@
+{
+  "name": "wledctl",
+  "description": "**Please note ** This has not been tested with an actual Badge yet. Connect your Badge to WLED turn it off and on again select presets. badge https //www.badge.team/docs/badges/mch2022/ wled https //kno.wled.ge/ ## Usage The menus can be navigated with Up",
+  "categories": [
+    "utility"
+  ],
+  "version": "5",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "alxndr",
+  "license_type": "GPL-3.0-or-later",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 5,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "wled.py",
+          "target_file": "wled.py"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "WJW",
+  "description": "Wander und Jassverein - wearable",
+  "categories": [
+    "wearable"
+  ],
+  "version": "13",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "chubb",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 13,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": [
+        {
+          "source_file": "restart.py",
+          "target_file": "restart.py"
+        }
+      ]
+    }
+  ]
+}

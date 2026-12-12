@@ -1,0 +1,27 @@
+{
+  "name": "Free Hugs",
+  "description": "Let people know if you are available for hugs! Shows your nickname too. Repo in https //github.com/hasanen/mch2022-freehugs/",
+  "categories": [
+    "event_related"
+  ],
+  "version": "2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "hasanen",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 2,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "vt01a",
+  "description": "A display TCP server which runs on port 4444 which emulates a VT01A graphical device used by Ken Thompson and Dennis Ritchie during their UNIX OS development",
+  "categories": [
+    "graphics"
+  ],
+  "version": "6",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Henri Manson",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 6,
+      "type": "script",
+      "interpreter": "team.badge.mch2022_python",
+      "executable": "__init__.py",
+      "assets": []
+    }
+  ]
+}

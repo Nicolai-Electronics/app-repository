@@ -1,0 +1,35 @@
+{
+  "name": "Die die dice! v3",
+  "description": "Note new entry because of hatchery account issues. Your badge is a die now shake it to roll a new number! Use joystick up/down to change the type 1 - UINT16_MAX supported. V3 - sky is the limit rather than d20 - larger steps by moving joystick left/right",
+  "categories": [
+    "games"
+  ],
+  "version": "2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "TJvV",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "mch2022"
+      ],
+      "revision": 2,
+      "type": "appfs",
+      "executable": "main.bin",
+      "assets": [
+        {
+          "source_file": "__init__.py",
+          "target_file": "__init__.py"
+        },
+        {
+          "source_file": "main.bin",
+          "target_file": "main.bin"
+        }
+      ]
+    }
+  ]
+}
