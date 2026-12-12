@@ -19,7 +19,7 @@
       ],
       "revision": 7,
       "type": "script",
-      "interpreter": "team.badge.mch2022_python",
+      "interpreter": "team.badge.mch2022.python",
       "executable": "__init__.py",
       "assets": []
     }
