@@ -1,6 +1,7 @@
 {
   "name": "Graceloader",
   "description": "Shared loader for Cavacs apps",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-graceloader",
   "categories": ["tools"],
   "version": "2.9.0",
   "icon": {

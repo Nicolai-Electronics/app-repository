@@ -1,6 +1,7 @@
 {
   "name": "TheCube GL",
   "description": "The Cube demo",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-thecube-grace",
   "categories": ["demo"],
   "version": "2.2.0",
   "icon": {

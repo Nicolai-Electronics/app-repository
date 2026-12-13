@@ -1,6 +1,7 @@
 {
     "name": "Key LED Indicator",
     "description": "Blinks LED 5 white for 100ms on every keypress",
+    "repository_url": "https://github.com/nullislandspace/tanmatsu-plugin-keyledindicator",
     "categories": [
         "tools"
     ],

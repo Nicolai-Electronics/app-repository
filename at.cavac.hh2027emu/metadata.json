@@ -1,6 +1,7 @@
 {
   "name": "HH2027emu",
   "description": "The HackerHotel 2027 badge Emulator",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-hh2027",
   "categories": ["tools"],
   "version": "0.2.0",
   "icon": {

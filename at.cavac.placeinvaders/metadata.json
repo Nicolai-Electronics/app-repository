@@ -1,6 +1,7 @@
 {
   "name": "Place Invaders GL",
   "description": "Shoot them Marsians!",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-placeinvaders-grace",
   "categories": ["games"],
   "version": "2.4.0",
   "icon": {

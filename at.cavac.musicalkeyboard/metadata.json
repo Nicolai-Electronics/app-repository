@@ -1,6 +1,7 @@
 {
   "name": "Musical Keyboard GL",
   "description": "Use the Tanmatsu as a 1 octave piano",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-musicalkeyboard-grace",
   "categories": ["fun"],
   "version": "2.3.0",
   "icon": {

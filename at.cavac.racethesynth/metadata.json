@@ -1,6 +1,7 @@
 {
   "name": "Race the Synth GL",
   "description": "Race the Sun but with more Synth",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-synthracer-grace",
   "categories": ["games"],
   "version": "1.1.0",
   "icon": {

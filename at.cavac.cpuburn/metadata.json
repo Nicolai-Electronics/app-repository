@@ -1,6 +1,7 @@
 {
   "name": "CPU Burn",
   "description": "CPU and power tests",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-cpuburn-grace",
   "categories": ["tools"],
   "version": "0.1.0",
   "icon": {

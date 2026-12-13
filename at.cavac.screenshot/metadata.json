@@ -1,6 +1,7 @@
 {
     "name": "Screenshot",
     "description": "Capture screenshots with LOGO-P and saves to SD Card",
+    "repository_url": "https://github.com/nullislandspace/tanmatsu-plugin-screenshot",
     "categories": [
         "tools"
     ],

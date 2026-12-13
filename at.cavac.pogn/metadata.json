@@ -1,6 +1,7 @@
 {
   "name": "POGN GL",
   "description": "Sort of but not really tennis",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-pogn-grace",
   "categories": ["games"],
   "version": "2.3.0",
   "icon": {

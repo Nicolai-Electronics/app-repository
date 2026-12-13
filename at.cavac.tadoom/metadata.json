@@ -1,6 +1,7 @@
 {
     "name": "TaDOOM",
     "description": "Tanmatsu DOOM",
+    "repository_url": "https://github.com/nullislandspace/tanmatsu-tadoom",
     "categories": [
         "games"
     ],

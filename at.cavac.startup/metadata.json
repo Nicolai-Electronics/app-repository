@@ -1,6 +1,7 @@
 {
     "name": "Startup Sound",
     "description": "Plays sound at startup",
+    "repository_url": "https://github.com/nullislandspace/tanmatsu-plugin-startup",
     "categories": [
         "multimedia"
     ],

@@ -1,6 +1,7 @@
 {
     "name": "Zotoropu",
     "description": "H.264/MJPEG video player",
+    "repository_url": "https://github.com/nullislandspace/tanmatsu-videoplayer",
     "categories": [
         "multimedia"
     ],
