@@ -6,7 +6,7 @@ This application is a functional C64 emulator that run on Tanmatsu.
 
 ### Accessing the menu 
 
-Press the 'purple diamond' button on the device at any time to open or close the menu.
+Press the 'purple diamond' button or the power button at any time to open or close the menu.
 
 ### Navigation
 
@@ -24,15 +24,27 @@ Since the menu structure is still being developed, I'm going to not document mor
 
 ## Games / Sofware
 
-### Loading prg files
+### Supported file formats
 
-At this time only the loading of **.PRG** files is supported.
+| Format   | Support                                                        |
+| -------- | -------------------------------------------------------------- |
+| **.PRG** | Loaded straight into memory.                                   |
+| **.T64** | Pick a program from the tape container.                        |
+| **.D64** | Mounted as drive 8, or on an emulated real 1541.               |
+| **.TAP** | Played on an emulated datasette, with ROM and turbo loaders.   |
+| **.CRT** | Most game cartridges (normal, Ocean, Magic Desk, EasyFlash...) |
 
-- To load .prg files, put them on in a directory named 'c64prg' SD card file system.
+### Loading files
 
-- By Opening the menu and select 'Load PRG', a .prg file can be selected and loaded.
+- Put your files in a directory named 'c64prg' on the SD card.
 
-- When the C64 screen shows again, type the command 'run' and press enter.
+- Open the menu, select 'Load file', and pick a file. A USB drive works the same
+  way through 'Load file from USB disk'.
+
+- A BASIC program starts by itself after loading. A .tap is played with LOAD
+  typed for you; the menu shows the tape position and has PLAY, STOP and rewind.
+
+- A .crt goes in the expansion port and the C64 resets into it.
 
 ### Joystick emulation
 
