@@ -1,6 +1,7 @@
 {
   "name": "Universal Paperclips GL",
   "description": "Universal Paperclips - EARLY ACCESS UNFINISHED",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-paperclips-grace",
   "categories": ["games"],
   "version": "0.3.0",
   "icon": {

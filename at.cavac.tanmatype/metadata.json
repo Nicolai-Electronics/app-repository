@@ -1,6 +1,7 @@
 {
     "name": "Tanmatype camera",
     "description": "Take photos and record H.264 videos to the SD card",
+    "repository_url": "https://github.com/nullislandspace/tanmatsu-camera",
     "categories": [
         "multimedia"
     ],

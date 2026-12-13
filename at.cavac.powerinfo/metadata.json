@@ -1,6 +1,7 @@
 {
     "name": "Power Info",
     "description": "Displays system voltage in status bar",
+    "repository_url": "https://github.com/nullislandspace/tanmatsu-plugin-powerinfo",
     "categories": [
         "tools"
     ],

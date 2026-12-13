@@ -1,6 +1,7 @@
 {
     "name": "Turret",
     "description": "Plays turret sounds when device is picked up or put down",
+    "repository_url": "https://github.com/nullislandspace/tanmatsu-plugin-turret",
     "categories": [
         "fun"
     ],

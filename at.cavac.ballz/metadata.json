@@ -1,6 +1,7 @@
 {
   "name": "Ballz GL",
   "description": "Ballz demo in RGB888",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-ballz-grace",
   "categories": ["demo"],
   "version": "2.3.0",
   "icon": {

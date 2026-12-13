@@ -1,6 +1,7 @@
 {
   "name": "SynthMiner",
   "description": "Mine build and survive in a block world",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-synthminer-grace",
   "categories": [
     "games"
   ],

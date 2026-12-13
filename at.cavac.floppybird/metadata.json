@@ -1,6 +1,7 @@
 {
   "name": "Floppy Bird GL",
   "description": "Fly a floppy through pipe gaps",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-floppybird-grace",
   "categories": ["games"],
   "version": "2.3.0",
   "icon": {
