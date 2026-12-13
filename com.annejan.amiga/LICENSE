@@ -10,7 +10,10 @@ Stenerud; esp32emu has it from Matt Evans' fork
 (https://github.com/evansm7/Musashi). esp32ami, esp32emu and Musashi are
 under the MIT licence. They are git submodules in external/. The build
 applies the changes in patches/ to copies of them; those changes are under
-the MIT licence too.
+the MIT licence too. Patch 48 also adds dms.c, the DMS decoders of xDMS
+1.3.2 by Andre Rodrigues de la Rocha, which are public domain: "xDMS is
+released as public domain software. You can spread it, modify it and use
+it in any way you like."
 
 The Tanmatsu port (components/port, main, tools, hosttest) is under the GNU
 General Public License, version 3 or any later version. So the app as a
