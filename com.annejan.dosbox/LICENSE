@@ -32,8 +32,9 @@ later version, which is below. Other parts have their own licences:
   tiny386 with its seabios/patch and seabios/config.
 - hda.img.z, a file that comes with the app: a disk image of FreeDOS 1.4
   Lite (https://www.freedos.org), made by tools/t386/mkfreedos.py. The
-  FreeDOS kernel and FreeCOM are under the GPL version 2 or later; its other
-  programs are under their own free licences.
+  FreeDOS kernel and FreeCOM are under the GPL version 2 or later, and the
+  mouse driver CTMOUSE (Cute Mouse 2.1b4) is under the GPL version 2; its
+  other programs are under their own free licences.
 - Build files, configuration, metadata and icons: CC0-1.0.
 - ESP-IDF, the badge.team BSP and the components that the ESP-IDF
   component manager fetches (see dependencies.lock): their own licences,

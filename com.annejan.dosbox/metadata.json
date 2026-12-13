@@ -5,21 +5,21 @@
   "categories": [
     "games"
   ],
-  "version": "0.1.0",
+  "version": "0.2.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
     "64x64": "icon64.png"
   },
   "author": "The DOSBox Team (DOSBox), Bernhard Schelling (DOSBox Pure), Chunhui He (tiny386), Yejun Yang (tab5-pc) - Tanmatsu port by Anne Jan Brouwer",
-  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND MIT AND Apache-2.0 AND (MIT OR Unlicense) AND LGPL-3.0-only",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause AND BSD-2-Clause AND MIT AND Apache-2.0 AND (MIT OR Unlicense) AND LGPL-3.0-only AND GPL-2.0-only",
   "license_file": "LICENSE",
   "application": [
     {
       "targets": [
         "tanmatsu"
       ],
-      "revision": 2,
+      "revision": 3,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "dosbox.bin",
