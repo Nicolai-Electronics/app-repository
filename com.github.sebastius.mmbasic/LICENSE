@@ -1,0 +1,47 @@
+MMBasic for the WHY2025 badge
+=============================
+
+This app is MMBasic for Linux (MMB4L, mmb4l/), with a badge layer around it.
+Each part keeps its own licence.
+
+1. The badge layer: main/, components/sdlshim/, components/mmb4l/
+   MIT License
+
+   Copyright (c) 2026 Sebastian
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+   components/sdlshim/include/SDL_scancode.h and SDL_keycode.h are from SDL 2
+   (Copyright (C) 1997-2025 Sam Lantinga), under the zlib licence written in them.
+
+2. MMBasic (mmb4l/): the MMBasic licence, LicenseRef-MMBasic
+
+   Copyright 2011-2026 Geoff Graham, Peter Mather and Thomas Hugo Williams.
+
+   The full text is mmb4l/LICENSE.MMBasic. In short: redistribution in source and
+   binary form is allowed when the copyright notice is kept, the name MMBasic is
+   used for the interpreter, the original copyright message is shown on the
+   console at start (this port does), and advertising material says:
+
+   This product includes software developed by Geoff Graham, Peter Mather and
+   Thomas Hugo Williams.
+
+3. Libraries inside mmb4l/src/third_party, each under the licence in its files:
+   cJSON (MIT), spbmp (MIT), uPNG and TooJpeg (zlib), dr_flac, dr_mp3 and dr_wav
+   (public domain or MIT-0), picojpeg and hxcmod (public domain).
