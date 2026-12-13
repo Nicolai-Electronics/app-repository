@@ -1,6 +1,6 @@
 {
     "type": "hook",
-    "api_version": 1,
+    "api_version": 3,
     "permissions": ["input", "display"],
     "autostart": false
 }
