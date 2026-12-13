@@ -1,10 +1,11 @@
 {
     "name": "Music Player",
     "description": "Background MP3 music player for files in /sd/music",
+    "repository_url": "https://github.com/nullislandspace/tanmatsu-plugin-musicplayer",
     "categories": [
         "multimedia"
     ],
-    "version": "2.0.0",
+    "version": "3.0.0",
     "icon": {
         "16x16": "icon16.png",
         "32x32": "icon32.png",
@@ -18,7 +19,7 @@
                 "tanmatsu"
             ],
             "external_only": true,
-            "revision": 2,
+            "revision": 3,
             "type": "plugin",
             "executable": "musicplayer.plugin",
             "assets": [

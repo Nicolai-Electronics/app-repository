@@ -1,6 +1,6 @@
 {
     "type": "service",
-    "api_version": 2,
+    "api_version": 3,
     "permissions": ["audio", "storage"],
     "autostart": false
 }

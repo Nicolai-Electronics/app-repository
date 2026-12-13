@@ -1,6 +1,6 @@
 {
     "type": "service",
-    "api_version": 1,
+    "api_version": 3,
     "permissions": ["power"],
     "autostart": false
 }
