@@ -1,11 +1,11 @@
 {
   "name": "Amiga emulator",
-  "description": "Amiga 500 and 1200 and CD32 emulator (esp32ami and Musashi). Bring your own Kickstart ROMs and disks - put .rom .adf .adz .dms .hdf and CD32 .cue/.iso files in /amiga on the SD card. Floppy writes are optional. Hard disks are written at once - keep a copy.",
+  "description": "Amiga 500 and 1200, CD32 and CDTV emulator (esp32ami and Musashi). Bring your own Kickstart ROMs and disks - put .rom .adf .adz .dms .hdf and CD32/CDTV .cue/.iso files in /amiga on the SD card. Floppy writes are optional. Hard disks are written at once - keep a copy.",
   "repository_url": "https://github.com/annejan/tanmatsu-amiga",
   "categories": [
     "games"
   ],
-  "version": "0.15.2",
+  "version": "0.16.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 21,
+      "revision": 22,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "amiga500.bin"
