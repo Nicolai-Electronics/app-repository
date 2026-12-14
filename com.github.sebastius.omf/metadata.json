@@ -1,0 +1,37 @@
+{
+    "name": "One Must Fall 2097",
+    "description": "The 1994 robot fighting game, freeware since 1999, on OpenOMF: one or two players on the keyboard, tournaments, all robots and arenas. Needs the game's freeware data in /sd/omf/resources - see the repository.",
+    "repository_url": "https://github.com/sebastius/why2025-tanmatsu/tree/main/apps/why-omf",
+    "categories": [
+        "games"
+    ],
+    "version": "0.1.0",
+    "icon": {
+        "16x16": "icon16.png",
+        "32x32": "icon32.png",
+        "64x64": "icon64.png"
+    },
+    "author": "Diversions Entertainment, OpenOMF contributors - badge port by Sebastian",
+    "license_type": "MIT AND Zlib",
+    "license_file": "LICENSE",
+    "application": [
+        {
+            "targets": [
+                "tanmatsu"
+            ],
+            "type": "appfs",
+            "revision": 1,
+            "bsp_version": 2,
+            "executable": "omf-tanmatsu.bin"
+        },
+        {
+            "targets": [
+                "why2025"
+            ],
+            "type": "appfs",
+            "revision": 1,
+            "bsp_version": 2,
+            "executable": "omf-why2025.bin"
+        }
+    ]
+}
