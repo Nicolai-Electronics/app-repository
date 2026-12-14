@@ -1,0 +1,29 @@
+{
+  "name": "Quake II",
+  "description": "Quake II (1997) with sound and CD music. Bring your own data - baseq2/pak0.pak to pak2.pak in /quake2 on the SD card. Music as music/track02.ogg to track11.ogg.",
+  "repository_url": "https://github.com/annejan/tanmatsu-quake2",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "id Software (Quake II), ozkl (quake2generic), alexkid77 (ESP32_QUAKE2) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-only AND GPL-2.0-or-later AND BSD-2-Clause AND MIT",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu",
+        "konsool"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "quake2.bin"
+    }
+  ]
+}
