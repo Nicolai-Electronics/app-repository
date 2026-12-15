@@ -1,0 +1,1639 @@
+{
+  "name": "Theme Hospital",
+  "description": "Build and run a hospital with CorsixTH - the open source engine for Theme Hospital (1997) - with music. The CorsixTH files come along - install to the SD card. Bring your own data - the original game files (GOG or CD) in /th/hospital on the SD card.",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Bullfrog - CorsixTH contributors - why-th by Sebastian - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "MIT AND BSD-3-Clause AND BSD-2-Clause AND FTL AND Apache-2.0 AND (Unlicense OR CC0-1.0)",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "themehospital.bin",
+      "external_only": true,
+      "assets": [
+        {
+          "source_file": "CorsixTH/Bitmap/aux_ui.dat",
+          "target_file": "CorsixTH/Bitmap/aux_ui.dat"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/aux_ui.spec",
+          "target_file": "CorsixTH/Bitmap/aux_ui.spec"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/aux_ui.tab",
+          "target_file": "CorsixTH/Bitmap/aux_ui.tab"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/bootstrap_font.bmp",
+          "target_file": "CorsixTH/Bitmap/bootstrap_font.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/bootstrap_font.dat",
+          "target_file": "CorsixTH/Bitmap/bootstrap_font.dat"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/bootstrap_font.pal",
+          "target_file": "CorsixTH/Bitmap/bootstrap_font.pal"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/bootstrap_font.tab",
+          "target_file": "CorsixTH/Bitmap/bootstrap_font.tab"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/build_room_dialog_close.bmp",
+          "target_file": "CorsixTH/Bitmap/build_room_dialog_close.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/example.spec",
+          "target_file": "CorsixTH/Bitmap/example.spec"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/flag_buildable.bmp",
+          "target_file": "CorsixTH/Bitmap/flag_buildable.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/flag_hospital.bmp",
+          "target_file": "CorsixTH/Bitmap/flag_hospital.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/flag_passable.bmp",
+          "target_file": "CorsixTH/Bitmap/flag_passable.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/flag_travel_east.bmp",
+          "target_file": "CorsixTH/Bitmap/flag_travel_east.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/flag_travel_north.bmp",
+          "target_file": "CorsixTH/Bitmap/flag_travel_north.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/flag_travel_south.bmp",
+          "target_file": "CorsixTH/Bitmap/flag_travel_south.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/flag_travel_west.bmp",
+          "target_file": "CorsixTH/Bitmap/flag_travel_west.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/fullscreen_border_bottom.bmp",
+          "target_file": "CorsixTH/Bitmap/fullscreen_border_bottom.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/fullscreen_border_bottomleft.bmp",
+          "target_file": "CorsixTH/Bitmap/fullscreen_border_bottomleft.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/fullscreen_border_bottomright.bmp",
+          "target_file": "CorsixTH/Bitmap/fullscreen_border_bottomright.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/fullscreen_border_left.bmp",
+          "target_file": "CorsixTH/Bitmap/fullscreen_border_left.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/fullscreen_border_right.bmp",
+          "target_file": "CorsixTH/Bitmap/fullscreen_border_right.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/fullscreen_border_top.bmp",
+          "target_file": "CorsixTH/Bitmap/fullscreen_border_top.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/fullscreen_border_topleft.bmp",
+          "target_file": "CorsixTH/Bitmap/fullscreen_border_topleft.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/fullscreen_border_topright.bmp",
+          "target_file": "CorsixTH/Bitmap/fullscreen_border_topright.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/lib_bmp.lua",
+          "target_file": "CorsixTH/Bitmap/lib_bmp.lua"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/lib_spritesheet.lua",
+          "target_file": "CorsixTH/Bitmap/lib_spritesheet.lua"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/lose.pl8",
+          "target_file": "CorsixTH/Bitmap/lose.pl8"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/machine_dialog_bar.bmp",
+          "target_file": "CorsixTH/Bitmap/machine_dialog_bar.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/machine_dialog_strength.bmp",
+          "target_file": "CorsixTH/Bitmap/machine_dialog_strength.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/machine_dialog_used.bmp",
+          "target_file": "CorsixTH/Bitmap/machine_dialog_used.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mainmenu1080.bmp",
+          "target_file": "CorsixTH/Bitmap/mainmenu1080.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mainmenu1080.dat",
+          "target_file": "CorsixTH/Bitmap/mainmenu1080.dat"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mainmenu1080.pal",
+          "target_file": "CorsixTH/Bitmap/mainmenu1080.pal"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mainmenu480.bmp",
+          "target_file": "CorsixTH/Bitmap/mainmenu480.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mainmenu480.dat",
+          "target_file": "CorsixTH/Bitmap/mainmenu480.dat"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mainmenu480.pal",
+          "target_file": "CorsixTH/Bitmap/mainmenu480.pal"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mainmenu720.bmp",
+          "target_file": "CorsixTH/Bitmap/mainmenu720.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mainmenu720.dat",
+          "target_file": "CorsixTH/Bitmap/mainmenu720.dat"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mainmenu720.pal",
+          "target_file": "CorsixTH/Bitmap/mainmenu720.pal"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/map_cell_outline.bmp",
+          "target_file": "CorsixTH/Bitmap/map_cell_outline.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/map_cell_outline_east.bmp",
+          "target_file": "CorsixTH/Bitmap/map_cell_outline_east.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/map_cell_outline_north.bmp",
+          "target_file": "CorsixTH/Bitmap/map_cell_outline_north.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/map_cell_outline_south.bmp",
+          "target_file": "CorsixTH/Bitmap/map_cell_outline_south.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/map_cell_outline_west.bmp",
+          "target_file": "CorsixTH/Bitmap/map_cell_outline_west.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mkbootstrap.lua",
+          "target_file": "CorsixTH/Bitmap/mkbootstrap.lua"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mkfont.lua",
+          "target_file": "CorsixTH/Bitmap/mkfont.lua"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mkraw.lua",
+          "target_file": "CorsixTH/Bitmap/mkraw.lua"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/mksheet.lua",
+          "target_file": "CorsixTH/Bitmap/mksheet.lua"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/readme.txt",
+          "target_file": "CorsixTH/Bitmap/readme.txt"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/toolbar_machinemenu_idle.bmp",
+          "target_file": "CorsixTH/Bitmap/toolbar_machinemenu_idle.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/toolbar_machinemenu_pressed.bmp",
+          "target_file": "CorsixTH/Bitmap/toolbar_machinemenu_pressed.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/tree_collapsed.bmp",
+          "target_file": "CorsixTH/Bitmap/tree_collapsed.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/tree_ctrl.dat",
+          "target_file": "CorsixTH/Bitmap/tree_ctrl.dat"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/tree_ctrl.pal",
+          "target_file": "CorsixTH/Bitmap/tree_ctrl.pal"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/tree_ctrl.spec",
+          "target_file": "CorsixTH/Bitmap/tree_ctrl.spec"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/tree_ctrl.tab",
+          "target_file": "CorsixTH/Bitmap/tree_ctrl.tab"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/tree_expanded.bmp",
+          "target_file": "CorsixTH/Bitmap/tree_expanded.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/tree_leaf.bmp",
+          "target_file": "CorsixTH/Bitmap/tree_leaf.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/tree_level.bmp",
+          "target_file": "CorsixTH/Bitmap/tree_level.bmp"
+        },
+        {
+          "source_file": "CorsixTH/Bitmap/winlevel.pl8",
+          "target_file": "CorsixTH/Bitmap/winlevel.pl8"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/ChrizmanTV.campaign",
+          "target_file": "CorsixTH/Campaigns/ChrizmanTV.campaign"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Coffalot.map",
+          "target_file": "CorsixTH/Campaigns/Coffalot.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Dethsdaw.map",
+          "target_file": "CorsixTH/Campaigns/Dethsdaw.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Four_Corners.map",
+          "target_file": "CorsixTH/Campaigns/Four Corners.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Greyham_Gardens.map",
+          "target_file": "CorsixTH/Campaigns/Greyham Gardens.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Holby.map",
+          "target_file": "CorsixTH/Campaigns/Holby.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Hoppalong.map",
+          "target_file": "CorsixTH/Campaigns/Hoppalong.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Royal_Hospital.map",
+          "target_file": "CorsixTH/Campaigns/Royal Hospital.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Snuffit_Sands.map",
+          "target_file": "CorsixTH/Campaigns/Snuffit Sands.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Tufflook.map",
+          "target_file": "CorsixTH/Campaigns/Tufflook.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Upper_Pukington.map",
+          "target_file": "CorsixTH/Campaigns/Upper Pukington.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Wishinwell.map",
+          "target_file": "CorsixTH/Campaigns/Wishinwell.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/Writhe.map",
+          "target_file": "CorsixTH/Campaigns/Writhe.map"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/coffalot.level",
+          "target_file": "CorsixTH/Campaigns/coffalot.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/dethsdaw.level",
+          "target_file": "CorsixTH/Campaigns/dethsdaw.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/example.campaign",
+          "target_file": "CorsixTH/Campaigns/example.campaign"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/fourcorners.level",
+          "target_file": "CorsixTH/Campaigns/fourcorners.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/greyhamgardens.level",
+          "target_file": "CorsixTH/Campaigns/greyhamgardens.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/holby.level",
+          "target_file": "CorsixTH/Campaigns/holby.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/hoppalong.level",
+          "target_file": "CorsixTH/Campaigns/hoppalong.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/royalhospital.level",
+          "target_file": "CorsixTH/Campaigns/royalhospital.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/snuffitsands.level",
+          "target_file": "CorsixTH/Campaigns/snuffitsands.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/tufflook.level",
+          "target_file": "CorsixTH/Campaigns/tufflook.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/upperpukington.level",
+          "target_file": "CorsixTH/Campaigns/upperpukington.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/wishinwell.level",
+          "target_file": "CorsixTH/Campaigns/wishinwell.level"
+        },
+        {
+          "source_file": "CorsixTH/Campaigns/writhe.level",
+          "target_file": "CorsixTH/Campaigns/writhe.level"
+        },
+        {
+          "source_file": "CorsixTH/CorsixTH.lua",
+          "target_file": "CorsixTH/CorsixTH.lua"
+        },
+        {
+          "source_file": "CorsixTH/Graphics/file_mapping.txt",
+          "target_file": "CorsixTH/Graphics/file_mapping.txt"
+        },
+        {
+          "source_file": "CorsixTH/Levels/Example.map",
+          "target_file": "CorsixTH/Levels/Example.map"
+        },
+        {
+          "source_file": "CorsixTH/Levels/avatar.level",
+          "target_file": "CorsixTH/Levels/avatar.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/avatar.map",
+          "target_file": "CorsixTH/Levels/avatar.map"
+        },
+        {
+          "source_file": "CorsixTH/Levels/confined_v5.level",
+          "target_file": "CorsixTH/Levels/confined_v5.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/confined_v5.map",
+          "target_file": "CorsixTH/Levels/confined_v5.map"
+        },
+        {
+          "source_file": "CorsixTH/Levels/demo.level",
+          "target_file": "CorsixTH/Levels/demo.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/example.level",
+          "target_file": "CorsixTH/Levels/example.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/finisham.level",
+          "target_file": "CorsixTH/Levels/finisham.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/finisham.map",
+          "target_file": "CorsixTH/Levels/finisham.map"
+        },
+        {
+          "source_file": "CorsixTH/Levels/original05.level",
+          "target_file": "CorsixTH/Levels/original05.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/original07.level",
+          "target_file": "CorsixTH/Levels/original07.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/original08.level",
+          "target_file": "CorsixTH/Levels/original08.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/original11.level",
+          "target_file": "CorsixTH/Levels/original11.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/original12.level",
+          "target_file": "CorsixTH/Levels/original12.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/st.peter_s.level",
+          "target_file": "CorsixTH/Levels/st.peter's.level"
+        },
+        {
+          "source_file": "CorsixTH/Levels/st.peter_s.map",
+          "target_file": "CorsixTH/Levels/st.peter's.map"
+        },
+        {
+          "source_file": "CorsixTH/Lua/announcer.lua",
+          "target_file": "CorsixTH/Lua/announcer.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/api_version.lua",
+          "target_file": "CorsixTH/Lua/api_version.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/app.lua",
+          "target_file": "CorsixTH/Lua/app.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/audio.lua",
+          "target_file": "CorsixTH/Lua/audio.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/base_config.lua",
+          "target_file": "CorsixTH/Lua/base_config.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/calls_dispatcher.lua",
+          "target_file": "CorsixTH/Lua/calls_dispatcher.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/cheats.lua",
+          "target_file": "CorsixTH/Lua/cheats.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/class.lua",
+          "target_file": "CorsixTH/Lua/class.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/config_finder.lua",
+          "target_file": "CorsixTH/Lua/config_finder.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/date.lua",
+          "target_file": "CorsixTH/Lua/date.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/debug_script.lua",
+          "target_file": "CorsixTH/Lua/debug_script.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diagnosis/diag_blood_machine.lua",
+          "target_file": "CorsixTH/Lua/diagnosis/diag_blood_machine.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diagnosis/diag_cardiogram.lua",
+          "target_file": "CorsixTH/Lua/diagnosis/diag_cardiogram.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diagnosis/diag_general_diag.lua",
+          "target_file": "CorsixTH/Lua/diagnosis/diag_general_diag.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diagnosis/diag_gp.lua",
+          "target_file": "CorsixTH/Lua/diagnosis/diag_gp.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diagnosis/diag_psych.lua",
+          "target_file": "CorsixTH/Lua/diagnosis/diag_psych.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diagnosis/diag_scanner.lua",
+          "target_file": "CorsixTH/Lua/diagnosis/diag_scanner.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diagnosis/diag_ultrascan.lua",
+          "target_file": "CorsixTH/Lua/diagnosis/diag_ultrascan.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diagnosis/diag_ward.lua",
+          "target_file": "CorsixTH/Lua/diagnosis/diag_ward.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diagnosis/diag_x_ray.lua",
+          "target_file": "CorsixTH/Lua/diagnosis/diag_x_ray.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/adviser.lua",
+          "target_file": "CorsixTH/Lua/dialogs/adviser.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/bottom_panel.lua",
+          "target_file": "CorsixTH/Lua/dialogs/bottom_panel.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/build_room.lua",
+          "target_file": "CorsixTH/Lua/dialogs/build_room.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/confirm_dialog.lua",
+          "target_file": "CorsixTH/Lua/dialogs/confirm_dialog.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/edit_room.lua",
+          "target_file": "CorsixTH/Lua/dialogs/edit_room.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/annual_report.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/annual_report.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/bank_manager.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/bank_manager.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/drug_casebook.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/drug_casebook.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/fax.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/fax.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/graphs.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/graphs.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/hospital_policy.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/hospital_policy.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/progress_report.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/progress_report.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/research_policy.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/research_policy.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/staff_management.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/staff_management.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/fullscreen/town_map.lua",
+          "target_file": "CorsixTH/Lua/dialogs/fullscreen/town_map.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/furnish_corridor.lua",
+          "target_file": "CorsixTH/Lua/dialogs/furnish_corridor.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/hire_staff.lua",
+          "target_file": "CorsixTH/Lua/dialogs/hire_staff.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/information.lua",
+          "target_file": "CorsixTH/Lua/dialogs/information.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/jukebox.lua",
+          "target_file": "CorsixTH/Lua/dialogs/jukebox.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/machine_dialog.lua",
+          "target_file": "CorsixTH/Lua/dialogs/machine_dialog.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/menu.lua",
+          "target_file": "CorsixTH/Lua/dialogs/menu.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/message.lua",
+          "target_file": "CorsixTH/Lua/dialogs/message.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/patient.lua",
+          "target_file": "CorsixTH/Lua/dialogs/patient.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/place_objects.lua",
+          "target_file": "CorsixTH/Lua/dialogs/place_objects.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/place_staff.lua",
+          "target_file": "CorsixTH/Lua/dialogs/place_staff.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/queue_dialog.lua",
+          "target_file": "CorsixTH/Lua/dialogs/queue_dialog.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizable.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizable.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/adviser_history.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/adviser_history.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/calls_dispatcher.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/cheats_dialog.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/cheats_dialog.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/customise.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/customise.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/directory_browser.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/directory_browser.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/dropdown.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/dropdown.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/file_browser.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/file_browser.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/choose_font.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/choose_soundfont.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/choose_soundfont.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/load_game.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/load_game.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/load_map.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/load_map.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/save_game.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/save_game.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/save_map.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/file_browsers/save_map.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/folder_settings.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/folder_settings.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/hotkey_assign.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/hotkey_assign.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/lua_console.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/lua_console.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/machine_menu.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/machine_menu.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/main_menu.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/main_menu.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/map_editor.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/map_editor.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/menu_list_dialog.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/menu_list_dialog.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/menu_list_dialogs/custom_campaign.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/menu_list_dialogs/custom_campaign.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/menu_list_dialogs/custom_game.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/menu_list_dialogs/custom_game.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/menu_list_dialogs/make_debug_patient.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/menu_list_dialogs/make_debug_patient.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/new_game.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/new_game.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/options.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/options.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/sound_setting.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/sound_setting.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/tip_of_the_day.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/tip_of_the_day.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/resizables/update.lua",
+          "target_file": "CorsixTH/Lua/dialogs/resizables/update.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/staff_dialog.lua",
+          "target_file": "CorsixTH/Lua/dialogs/staff_dialog.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/staff_rise.lua",
+          "target_file": "CorsixTH/Lua/dialogs/staff_rise.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/subtitles.lua",
+          "target_file": "CorsixTH/Lua/dialogs/subtitles.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/tree_ctrl.lua",
+          "target_file": "CorsixTH/Lua/dialogs/tree_ctrl.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/dialogs/watch.lua",
+          "target_file": "CorsixTH/Lua/dialogs/watch.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/alien_dna.lua",
+          "target_file": "CorsixTH/Lua/diseases/alien_dna.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/baldness.lua",
+          "target_file": "CorsixTH/Lua/diseases/baldness.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/bloaty_head.lua",
+          "target_file": "CorsixTH/Lua/diseases/bloaty_head.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/broken_heart.lua",
+          "target_file": "CorsixTH/Lua/diseases/broken_heart.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/broken_wind.lua",
+          "target_file": "CorsixTH/Lua/diseases/broken_wind.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/chronic_nosehair.lua",
+          "target_file": "CorsixTH/Lua/diseases/chronic_nosehair.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/corrugated_ankles.lua",
+          "target_file": "CorsixTH/Lua/diseases/corrugated_ankles.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/discrete_itching.lua",
+          "target_file": "CorsixTH/Lua/diseases/discrete_itching.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/fake_blood.lua",
+          "target_file": "CorsixTH/Lua/diseases/fake_blood.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/fractured_bones.lua",
+          "target_file": "CorsixTH/Lua/diseases/fractured_bones.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/gastric_ejections.lua",
+          "target_file": "CorsixTH/Lua/diseases/gastric_ejections.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/golf_stones.lua",
+          "target_file": "CorsixTH/Lua/diseases/golf_stones.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/gut_rot.lua",
+          "target_file": "CorsixTH/Lua/diseases/gut_rot.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/hairyitis.lua",
+          "target_file": "CorsixTH/Lua/diseases/hairyitis.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/heaped_piles.lua",
+          "target_file": "CorsixTH/Lua/diseases/heaped_piles.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/infectious_laughter.lua",
+          "target_file": "CorsixTH/Lua/diseases/infectious_laughter.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/invisibility.lua",
+          "target_file": "CorsixTH/Lua/diseases/invisibility.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/iron_lungs.lua",
+          "target_file": "CorsixTH/Lua/diseases/iron_lungs.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/jellyitis.lua",
+          "target_file": "CorsixTH/Lua/diseases/jellyitis.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/kidney_beans.lua",
+          "target_file": "CorsixTH/Lua/diseases/kidney_beans.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/king_complex.lua",
+          "target_file": "CorsixTH/Lua/diseases/king_complex.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/pregnant.lua",
+          "target_file": "CorsixTH/Lua/diseases/pregnant.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/ruptured_nodules.lua",
+          "target_file": "CorsixTH/Lua/diseases/ruptured_nodules.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/serious_radiation.lua",
+          "target_file": "CorsixTH/Lua/diseases/serious_radiation.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/slack_tongue.lua",
+          "target_file": "CorsixTH/Lua/diseases/slack_tongue.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/sleeping_illness.lua",
+          "target_file": "CorsixTH/Lua/diseases/sleeping_illness.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/spare_ribs.lua",
+          "target_file": "CorsixTH/Lua/diseases/spare_ribs.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/sweaty_palms.lua",
+          "target_file": "CorsixTH/Lua/diseases/sweaty_palms.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/the_squits.lua",
+          "target_file": "CorsixTH/Lua/diseases/the_squits.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/third_degree_sideburns.lua",
+          "target_file": "CorsixTH/Lua/diseases/third_degree_sideburns.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/transparency.lua",
+          "target_file": "CorsixTH/Lua/diseases/transparency.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/tv_personalities.lua",
+          "target_file": "CorsixTH/Lua/diseases/tv_personalities.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/uncommon_cold.lua",
+          "target_file": "CorsixTH/Lua/diseases/uncommon_cold.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/diseases/unexpected_swelling.lua",
+          "target_file": "CorsixTH/Lua/diseases/unexpected_swelling.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/earthquake.lua",
+          "target_file": "CorsixTH/Lua/earthquake.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/endconditions.lua",
+          "target_file": "CorsixTH/Lua/endconditions.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoid.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoid.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoids/grim_reaper.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoids/grim_reaper.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoids/inspector.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoids/inspector.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoids/patient.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoids/patient.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoids/staff.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoids/staff.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoids/staff/doctor.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoids/staff/doctor.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoids/staff/handyman.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoids/staff/handyman.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoids/staff/nurse.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoids/staff/nurse.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoids/staff/receptionist.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoids/staff/receptionist.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/humanoids/vip.lua",
+          "target_file": "CorsixTH/Lua/entities/humanoids/vip.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/machine.lua",
+          "target_file": "CorsixTH/Lua/entities/machine.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entities/object.lua",
+          "target_file": "CorsixTH/Lua/entities/object.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entity.lua",
+          "target_file": "CorsixTH/Lua/entity.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/entity_map.lua",
+          "target_file": "CorsixTH/Lua/entity_map.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/epidemic.lua",
+          "target_file": "CorsixTH/Lua/epidemic.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/filesystem.lua",
+          "target_file": "CorsixTH/Lua/filesystem.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/game_ui.lua",
+          "target_file": "CorsixTH/Lua/game_ui.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/graphics.lua",
+          "target_file": "CorsixTH/Lua/graphics.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/hospital.lua",
+          "target_file": "CorsixTH/Lua/hospital.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/hospitals/ai_hospital.lua",
+          "target_file": "CorsixTH/Lua/hospitals/ai_hospital.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/hospitals/player_hospital.lua",
+          "target_file": "CorsixTH/Lua/hospitals/player_hospital.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_action.lua",
+          "target_file": "CorsixTH/Lua/humanoid_action.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/answer_call.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/answer_call.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/call_checkpoint.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/call_checkpoint.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/check_watch.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/check_watch.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/die.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/die.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/falling.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/falling.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/get_up.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/get_up.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/idle.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/idle.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/idle_spawn.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/idle_spawn.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/knock_door.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/knock_door.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/meander.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/meander.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/multi_use_object.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/multi_use_object.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/on_ground.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/on_ground.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/pee.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/pee.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/pickup.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/pickup.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/queue.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/queue.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/seek_reception.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/seek_reception.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/seek_room.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/seek_room.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/seek_staffroom.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/seek_staffroom.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/seek_toilets.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/seek_toilets.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/shake_fist.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/shake_fist.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/spawn.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/spawn.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/staff_reception.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/staff_reception.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/sweep_floor.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/sweep_floor.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/tap_foot.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/tap_foot.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/use_object.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/use_object.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/use_screen.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/use_screen.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/use_staffroom.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/use_staffroom.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/vaccinate.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/vaccinate.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/vip_go_to_next_room.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/vip_go_to_next_room.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/vomit.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/vomit.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/walk.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/walk.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/humanoid_actions/yawn.lua",
+          "target_file": "CorsixTH/Lua/humanoid_actions/yawn.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/brazilian_portuguese.lua",
+          "target_file": "CorsixTH/Lua/languages/brazilian_portuguese.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/czech.lua",
+          "target_file": "CorsixTH/Lua/languages/czech.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/danish.lua",
+          "target_file": "CorsixTH/Lua/languages/danish.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/developer.lua",
+          "target_file": "CorsixTH/Lua/languages/developer.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/dutch.lua",
+          "target_file": "CorsixTH/Lua/languages/dutch.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/english.lua",
+          "target_file": "CorsixTH/Lua/languages/english.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/finnish.lua",
+          "target_file": "CorsixTH/Lua/languages/finnish.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/french.lua",
+          "target_file": "CorsixTH/Lua/languages/french.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/german.lua",
+          "target_file": "CorsixTH/Lua/languages/german.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/greek.lua",
+          "target_file": "CorsixTH/Lua/languages/greek.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/hungarian.lua",
+          "target_file": "CorsixTH/Lua/languages/hungarian.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/iberic_portuguese.lua",
+          "target_file": "CorsixTH/Lua/languages/iberic_portuguese.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/italian.lua",
+          "target_file": "CorsixTH/Lua/languages/italian.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/japanese.lua",
+          "target_file": "CorsixTH/Lua/languages/japanese.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/korean.lua",
+          "target_file": "CorsixTH/Lua/languages/korean.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/norwegian.lua",
+          "target_file": "CorsixTH/Lua/languages/norwegian.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/original_strings.lua",
+          "target_file": "CorsixTH/Lua/languages/original_strings.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/polish.lua",
+          "target_file": "CorsixTH/Lua/languages/polish.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/russian.lua",
+          "target_file": "CorsixTH/Lua/languages/russian.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/simplified_chinese.lua",
+          "target_file": "CorsixTH/Lua/languages/simplified_chinese.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/spanish.lua",
+          "target_file": "CorsixTH/Lua/languages/spanish.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/swedish.lua",
+          "target_file": "CorsixTH/Lua/languages/swedish.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/traditional_chinese.lua",
+          "target_file": "CorsixTH/Lua/languages/traditional_chinese.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/languages/ukrainian.lua",
+          "target_file": "CorsixTH/Lua/languages/ukrainian.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/map.lua",
+          "target_file": "CorsixTH/Lua/map.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/movie_player.lua",
+          "target_file": "CorsixTH/Lua/movie_player.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/analyser.lua",
+          "target_file": "CorsixTH/Lua/objects/analyser.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/autopsy.lua",
+          "target_file": "CorsixTH/Lua/objects/autopsy.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/bed.lua",
+          "target_file": "CorsixTH/Lua/objects/bed.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/bench.lua",
+          "target_file": "CorsixTH/Lua/objects/bench.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/bin.lua",
+          "target_file": "CorsixTH/Lua/objects/bin.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/bookcase.lua",
+          "target_file": "CorsixTH/Lua/objects/bookcase.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/cabinet.lua",
+          "target_file": "CorsixTH/Lua/objects/cabinet.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/chair.lua",
+          "target_file": "CorsixTH/Lua/objects/chair.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/comfortable_chair.lua",
+          "target_file": "CorsixTH/Lua/objects/comfortable_chair.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/computer.lua",
+          "target_file": "CorsixTH/Lua/objects/computer.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/console.lua",
+          "target_file": "CorsixTH/Lua/objects/console.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/couch.lua",
+          "target_file": "CorsixTH/Lua/objects/couch.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/crash_trolley.lua",
+          "target_file": "CorsixTH/Lua/objects/crash_trolley.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/desk.lua",
+          "target_file": "CorsixTH/Lua/objects/desk.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/door.lua",
+          "target_file": "CorsixTH/Lua/objects/door.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/doors/entrance_left_door.lua",
+          "target_file": "CorsixTH/Lua/objects/doors/entrance_left_door.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/doors/entrance_right_door.lua",
+          "target_file": "CorsixTH/Lua/objects/doors/entrance_right_door.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/doors/swing_door_left.lua",
+          "target_file": "CorsixTH/Lua/objects/doors/swing_door_left.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/doors/swing_door_right.lua",
+          "target_file": "CorsixTH/Lua/objects/doors/swing_door_right.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/drinks_machine.lua",
+          "target_file": "CorsixTH/Lua/objects/drinks_machine.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/fire_extinguisher.lua",
+          "target_file": "CorsixTH/Lua/objects/fire_extinguisher.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/gates_to_hell.lua",
+          "target_file": "CorsixTH/Lua/objects/gates_to_hell.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/helicopter.lua",
+          "target_file": "CorsixTH/Lua/objects/helicopter.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/lecture_chair.lua",
+          "target_file": "CorsixTH/Lua/objects/lecture_chair.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/litter.lua",
+          "target_file": "CorsixTH/Lua/objects/litter.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/loo.lua",
+          "target_file": "CorsixTH/Lua/objects/loo.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/blood_machine.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/blood_machine.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/cardio.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/cardio.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/cast_remover.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/cast_remover.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/dna_fixer.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/dna_fixer.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/electrolyser.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/electrolyser.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/hair_restorer.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/hair_restorer.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/inflator.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/inflator.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/jelly_moulder.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/jelly_moulder.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/operating_table.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/operating_table.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/operating_table_b.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/operating_table_b.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/scanner.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/scanner.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/shower.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/shower.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/slicer.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/slicer.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/ultrascanner.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/ultrascanner.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/machines/x_ray.lua",
+          "target_file": "CorsixTH/Lua/objects/machines/x_ray.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/op_sink1.lua",
+          "target_file": "CorsixTH/Lua/objects/op_sink1.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/op_sink2.lua",
+          "target_file": "CorsixTH/Lua/objects/op_sink2.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/pharmacy_cabinet.lua",
+          "target_file": "CorsixTH/Lua/objects/pharmacy_cabinet.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/plant.lua",
+          "target_file": "CorsixTH/Lua/objects/plant.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/pool_table.lua",
+          "target_file": "CorsixTH/Lua/objects/pool_table.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/projector.lua",
+          "target_file": "CorsixTH/Lua/objects/projector.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/radiation_shield.lua",
+          "target_file": "CorsixTH/Lua/objects/radiation_shield.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/radiation_shield_b.lua",
+          "target_file": "CorsixTH/Lua/objects/radiation_shield_b.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/radiator.lua",
+          "target_file": "CorsixTH/Lua/objects/radiator.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/rathole.lua",
+          "target_file": "CorsixTH/Lua/objects/rathole.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/reception_desk.lua",
+          "target_file": "CorsixTH/Lua/objects/reception_desk.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/screen.lua",
+          "target_file": "CorsixTH/Lua/objects/screen.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/sink.lua",
+          "target_file": "CorsixTH/Lua/objects/sink.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/skeleton.lua",
+          "target_file": "CorsixTH/Lua/objects/skeleton.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/sofa.lua",
+          "target_file": "CorsixTH/Lua/objects/sofa.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/surgeon_screen.lua",
+          "target_file": "CorsixTH/Lua/objects/surgeon_screen.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/tv.lua",
+          "target_file": "CorsixTH/Lua/objects/tv.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/video_game.lua",
+          "target_file": "CorsixTH/Lua/objects/video_game.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/objects/x_ray_viewer.lua",
+          "target_file": "CorsixTH/Lua/objects/x_ray_viewer.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/persistance.lua",
+          "target_file": "CorsixTH/Lua/persistance.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/queue.lua",
+          "target_file": "CorsixTH/Lua/queue.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/research_department.lua",
+          "target_file": "CorsixTH/Lua/research_department.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/room.lua",
+          "target_file": "CorsixTH/Lua/room.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/blood_machine_room.lua",
+          "target_file": "CorsixTH/Lua/rooms/blood_machine_room.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/cardiogram.lua",
+          "target_file": "CorsixTH/Lua/rooms/cardiogram.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/decontamination.lua",
+          "target_file": "CorsixTH/Lua/rooms/decontamination.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/dna_fixer.lua",
+          "target_file": "CorsixTH/Lua/rooms/dna_fixer.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/electrolysis.lua",
+          "target_file": "CorsixTH/Lua/rooms/electrolysis.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/fracture_clinic.lua",
+          "target_file": "CorsixTH/Lua/rooms/fracture_clinic.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/general_diag.lua",
+          "target_file": "CorsixTH/Lua/rooms/general_diag.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/gp.lua",
+          "target_file": "CorsixTH/Lua/rooms/gp.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/hair_restoration.lua",
+          "target_file": "CorsixTH/Lua/rooms/hair_restoration.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/inflation.lua",
+          "target_file": "CorsixTH/Lua/rooms/inflation.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/jelly_vat.lua",
+          "target_file": "CorsixTH/Lua/rooms/jelly_vat.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/operating_theatre.lua",
+          "target_file": "CorsixTH/Lua/rooms/operating_theatre.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/pharmacy.lua",
+          "target_file": "CorsixTH/Lua/rooms/pharmacy.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/psych.lua",
+          "target_file": "CorsixTH/Lua/rooms/psych.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/research.lua",
+          "target_file": "CorsixTH/Lua/rooms/research.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/scanner_room.lua",
+          "target_file": "CorsixTH/Lua/rooms/scanner_room.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/slack_tongue.lua",
+          "target_file": "CorsixTH/Lua/rooms/slack_tongue.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/staff_room.lua",
+          "target_file": "CorsixTH/Lua/rooms/staff_room.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/toilets.lua",
+          "target_file": "CorsixTH/Lua/rooms/toilets.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/training.lua",
+          "target_file": "CorsixTH/Lua/rooms/training.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/ultrascan.lua",
+          "target_file": "CorsixTH/Lua/rooms/ultrascan.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/ward.lua",
+          "target_file": "CorsixTH/Lua/rooms/ward.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/rooms/x_ray_room.lua",
+          "target_file": "CorsixTH/Lua/rooms/x_ray_room.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/sprite_viewer.lua",
+          "target_file": "CorsixTH/Lua/sprite_viewer.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/staff_profile.lua",
+          "target_file": "CorsixTH/Lua/staff_profile.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/strict.lua",
+          "target_file": "CorsixTH/Lua/strict.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/string_extensions.lua",
+          "target_file": "CorsixTH/Lua/string_extensions.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/strings.lua",
+          "target_file": "CorsixTH/Lua/strings.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/ui.lua",
+          "target_file": "CorsixTH/Lua/ui.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/utility.lua",
+          "target_file": "CorsixTH/Lua/utility.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/walls/blue.lua",
+          "target_file": "CorsixTH/Lua/walls/blue.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/walls/external.lua",
+          "target_file": "CorsixTH/Lua/walls/external.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/walls/green.lua",
+          "target_file": "CorsixTH/Lua/walls/green.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/walls/white.lua",
+          "target_file": "CorsixTH/Lua/walls/white.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/walls/yellow.lua",
+          "target_file": "CorsixTH/Lua/walls/yellow.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/window.lua",
+          "target_file": "CorsixTH/Lua/window.lua"
+        },
+        {
+          "source_file": "CorsixTH/Lua/world.lua",
+          "target_file": "CorsixTH/Lua/world.lua"
+        }
+      ]
+    }
+  ],
+  "repository_url": "https://github.com/annejan/tanmatsu-themehospital",
+  "license_file": "LICENSE"
+}
