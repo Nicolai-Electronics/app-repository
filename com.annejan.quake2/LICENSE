@@ -7,7 +7,10 @@ as quake2generic (https://github.com/ozkl/quake2generic).
 
 The engine (components/quake2/esp32-quake2) is copyright (c) 1997-2001 Id
 Software, Inc., and is under the GNU General Public License, version 2 or
-any later version. ESP32_QUAKE2's own changes are under the GNU General
+any later version. So is the game code of the mission packs
+(components/quake2_xatrix/xatrix and components/quake2_rogue/rogue), which
+is Yamagi Quake II's: copyright Id Software, Inc., ZeniMax Media Inc. and
+the Yamagi Quake II contributors. ESP32_QUAKE2's own changes are under the GNU General
 Public License, version 2. The Tanmatsu port is under the GNU General Public
 License, version 2 or any later version. So the app as a whole is under the
 GNU General Public License, version 2, which is below.
