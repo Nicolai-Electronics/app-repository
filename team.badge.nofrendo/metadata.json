@@ -12,7 +12,7 @@
         "64x64": "icon64.png"
     },
     "author": "Badge.Team",
-    "license_type": "GPLv2",
+    "license_type": "GPL-2.0-only",
     "application": [
         {
             "targets": [

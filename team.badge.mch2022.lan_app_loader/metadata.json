@@ -11,7 +11,8 @@
     "64x64": "icon64.png"
   },
   "author": "FTGRL",
-  "license_type": "proprietary",
+  "license_type": "LicenseRef-proprietary",
+  "license_file": "LICENSE",
   "application": [
     {
       "targets": [
