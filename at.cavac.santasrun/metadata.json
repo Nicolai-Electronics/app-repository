@@ -1,0 +1,90 @@
+{
+  "name": "Santas Run",
+  "description": "Santa on his yearly delivery run",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-santasrun-grace",
+  "categories": [
+    "fun"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Rene cavac Schickbauer",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 2,
+      "type": "script",
+      "interpreter": "at.cavac.graceloader",
+      "executable": "app.so",
+      "assets": [
+        {
+          "source_file": "app.so",
+          "target_file": "app.so"
+        },
+        {
+          "source_file": "assets/flocke1.png",
+          "target_file": "assets/flocke1.png"
+        },
+        {
+          "source_file": "assets/flocke2.png",
+          "target_file": "assets/flocke2.png"
+        },
+        {
+          "source_file": "assets/flocke3.png",
+          "target_file": "assets/flocke3.png"
+        },
+        {
+          "source_file": "assets/flocke4.png",
+          "target_file": "assets/flocke4.png"
+        },
+        {
+          "source_file": "assets/flocke5.png",
+          "target_file": "assets/flocke5.png"
+        },
+        {
+          "source_file": "assets/santa_all.png",
+          "target_file": "assets/santa_all.png"
+        },
+        {
+          "source_file": "assets/snowman.mp3",
+          "target_file": "assets/snowman.mp3"
+        },
+        {
+          "source_file": "assets/tree1.png",
+          "target_file": "assets/tree1.png"
+        },
+        {
+          "source_file": "assets/tree2.png",
+          "target_file": "assets/tree2.png"
+        },
+        {
+          "source_file": "assets/tree3.png",
+          "target_file": "assets/tree3.png"
+        },
+        {
+          "source_file": "assets/tree4.png",
+          "target_file": "assets/tree4.png"
+        },
+        {
+          "source_file": "assets/tree5.png",
+          "target_file": "assets/tree5.png"
+        },
+        {
+          "source_file": "assets/tree6.png",
+          "target_file": "assets/tree6.png"
+        },
+        {
+          "source_file": "assets/yellow.png",
+          "target_file": "assets/yellow.png"
+        }
+      ],
+      "external_only": true
+    }
+  ]
+}
