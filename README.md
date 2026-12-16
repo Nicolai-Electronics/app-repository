@@ -19,8 +19,8 @@ The metadata file should contain an object with information about your app.
  - `version`: version number of your app, change to trigger an update of your app on devices which have it installed
  - `icon`: an object containing string entries for each available icon size. We recommend at least providing `16x16`, `32x32` and `64x64` icons in `png` format.
  - `author`: your (company) name
- - `license_type`: the [SPDX identifier](https://spdx.org/licenses/) for the license of your app or `proprietary` for other licence terms, specified in the license file provided
- - `license_file`: the filename of a file containing the full license text of your app (optional)
+ - `license_type`: the [SPDX identifier](https://spdx.org/licenses/) for the license of your app or `LicenseRef-...` / `LicenseRef-proprietary` for other licence terms, specified in the license file provided
+ - `license_file`: the filename of a file containing the full license text of your app (optional, required if using `LicenseRef-`)
  - `application`: an array of objects describing which target devices your app supports and how your app should be installed onto each target device
 
 Each object in the application array must contain the following entries:

@@ -11,7 +11,7 @@
         "64x64": "icon64.png"
     },
     "author": "Ranzbak",
-    "license_type": "GPLv3 or later",
+    "license_type": "GPL-3.0-or-later",
     "application": [
         {
             "targets": [
