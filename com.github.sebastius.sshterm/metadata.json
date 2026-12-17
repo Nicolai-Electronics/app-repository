@@ -1,19 +1,19 @@
 {
     "name": "SSH Terminal",
-    "description": "SSH client with Ed25519 keys made on the badge and an address book. xterm-256color terminal with themes and fonts. Reaches hosts over Tailscale too.",
+    "description": "SSH client with an address book and keys made on the badge or imported. xterm-256color terminal with themes and fonts. Tailscale and WireGuard. Jump hosts. Several sessions. SFTP file browser. Snippets. Wake-on-LAN. Serial terminal on the WHY2025 badge.",
     "repository_url": "https://github.com/sebastius/why2025-tanmatsu",
     "categories": [
         "communication",
         "tools"
     ],
-    "version": "1.0.4",
+    "version": "1.1.0",
     "icon": {
         "16x16": "icon16.png",
         "32x32": "icon32.png",
         "64x64": "icon64.png"
     },
     "author": "Sebastian",
-    "license_type": "MIT AND LGPL-2.1-only AND BSD-2-Clause AND BSD-3-Clause",
+    "license_type": "MIT AND LGPL-2.1-only AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0",
     "license_file": "LICENSE",
     "application": [
         {
@@ -21,7 +21,7 @@
                 "why2025"
             ],
             "type": "appfs",
-            "revision": 5,
+            "revision": 6,
             "bsp_version": 2,
             "executable": "sshterm-why2025.bin"
         },
@@ -30,7 +30,7 @@
                 "tanmatsu"
             ],
             "type": "appfs",
-            "revision": 5,
+            "revision": 6,
             "bsp_version": 2,
             "executable": "sshterm-tanmatsu.bin"
         }
