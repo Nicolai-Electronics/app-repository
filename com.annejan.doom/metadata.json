@@ -1,0 +1,43 @@
+{
+  "name": "Doom",
+  "description": "Doom - Doom II - Final Doom - Heretic and Hexen on Crispy Doom with sound and OPL music. Pick the game at the start. Bring your own data - IWADs in /doom /heretic and /hexen on the SD card. The shareware doom1.wad and Freedoom work too.",
+  "repository_url": "https://github.com/annejan/tanmatsu-doom",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "id Software (Doom), Raven Software (Heretic and Hexen), Simon Howard (Chocolate Doom), Fabian Greffrath (Crispy Doom) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND Apache-2.0 AND CC0-1.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "doom.bin",
+      "external_only": true,
+      "assets": [
+        {
+          "source_file": "doom.plg",
+          "target_file": "doom.plg"
+        },
+        {
+          "source_file": "heretic.plg",
+          "target_file": "heretic.plg"
+        },
+        {
+          "source_file": "hexen.plg",
+          "target_file": "hexen.plg"
+        }
+      ]
+    }
+  ]
+}
