@@ -1,0 +1,28 @@
+{
+  "name": "OpenDUNE",
+  "description": "Dune II (1992) on the OpenDUNE engine with sound effects. Play with a USB mouse. Bring your own data - copy the PAK files of Dune II version 1.07 to /opendune on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-OpenDUNE",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.2",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Westwood Studios / Electronic Arts - OpenDUNE contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-only AND BSD-3-Clause AND MIT AND BSD-2-Clause AND Apache-2.0 AND CC0-1.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 3,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "opendune.bin"
+    }
+  ]
+}
