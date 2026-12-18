@@ -1,0 +1,30 @@
+{
+    "name": "Serial terminal",
+    "description": "USB-A serial terminal for FTDI PL2303 CH34x and CDC-ACM adapters",
+    "categories": [
+        "communication",
+        "hardware"
+    ],
+    "version": "2.0.0",
+    "author": "PsychiC",
+    "license_type": "MIT",
+    "license_file": "LICENSE",
+    "icon": {
+        "16x16": "icon16.png",
+        "32x32": "icon32.png",
+        "64x64": "icon64.png"
+    },
+    "application": [
+        {
+            "targets": [
+                "tanmatsu"
+            ],
+            "revision": 13,
+            "bsp_version": 2,
+            "type": "appfs",
+            "executable": "application.bin",
+            "assets": []
+        }
+    ]
+}
+
