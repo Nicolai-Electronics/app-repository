@@ -1,9 +1,9 @@
 {
   "name": "Unreal",
-  "description": "Unreal (1998) on SurrealEngine with sound and music. Bring your own data - the Maps Music Sounds System and Textures folders of Unreal Gold in /unreal on the SD card. Installs to the SD card.",
+  "description": "Unreal (1998) and Unreal Tournament (1999) on SurrealEngine with sound and music. Bring your own data - the Maps Music Sounds System and Textures folders of Unreal Gold in /unreal or of Unreal Tournament in /ut on the SD card. Installs to the SD card.",
   "repository_url": "https://github.com/annejan/tanmatsu-unreal",
   "categories": ["games"],
-  "version": "0.1.0",
+  "version": "0.2.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -15,7 +15,7 @@
   "application": [
     {
       "targets": ["tanmatsu"],
-      "revision": 1,
+      "revision": 2,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "unreal.bin",
