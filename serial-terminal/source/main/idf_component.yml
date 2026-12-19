@@ -1,0 +1,10 @@
+## IDF Component Manager manifest for the serial terminal app.
+## Purpose: pin the board support package, graphics library and USB serial drivers.
+## Relation: main/CMakeLists.txt requires these components by name.
+dependencies:
+  idf: ">=6.0.2"
+  badgeteam/badge-bsp: "=2.0.2"
+  robotman2412/pax-gfx: "=2.2.2"
+  espressif/usb_host_cdc_acm: "=2.4.1"
+  espressif/usb_host_ftdi_vcp: "=2.1.1"
+  espressif/usb_host_ch34x_vcp: "=2.2.1"
