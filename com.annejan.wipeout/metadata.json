@@ -1,0 +1,28 @@
+{
+  "name": "wipEout",
+  "description": "wipEout from 1995 on the wipEout Rewrite by phoboslab - about 35 fps. Bring your own data - the wipeout folder on the SD card made from your own PlayStation disc. The README says how. Keyboard or USB gamepad. Free of charge and not for commercial use.",
+  "repository_url": "https://github.com/annejan/tanmatsu-wipeout-rewrite",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Psygnosis, phoboslab (wipEout Rewrite) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "LicenseRef-wipeout-rewrite-no-licence AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "wipeout.bin"
+    }
+  ]
+}
