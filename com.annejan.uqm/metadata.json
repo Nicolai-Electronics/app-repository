@@ -1,0 +1,28 @@
+{
+  "name": "The Ur-Quan Masters",
+  "description": "Star Control II as The Ur-Quan Masters - explore - talk - fight. Bring the free content file uqm-0.8.0-content.uqm from sc2.sourceforge.net in /uqm/packages on the SD card. Optional 3DO music and voices go in /uqm/addons.",
+  "repository_url": "https://github.com/annejan/tanmatsu-sc2",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Toys for Bob, the UQM team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later AND Zlib AND libpng-2.0 AND BSD-3-Clause AND BSD-2-Clause AND MIT",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "uqm.bin"
+    }
+  ]
+}
