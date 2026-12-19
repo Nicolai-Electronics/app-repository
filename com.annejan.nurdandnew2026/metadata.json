@@ -1,0 +1,52 @@
+{
+  "name": "NURD AND NEW 2026",
+  "description": "The invitation to NURD AND NEW 2026 - the new years week of NURDspace in Wageningen (28 December - 3 January). A 3D story with a song and fireworks. Install to the SD card. Press keys at the end!",
+  "repository_url": "https://github.com/annejan/nurd-and-new-2026",
+  "categories": [
+    "demo",
+    "event_related"
+  ],
+  "version": "2.2.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Anne Jan Brouwer",
+  "license_type": "MIT AND CC0-1.0 AND OFL-1.1",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 5,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "nurdnew.bin",
+      "external_only": true,
+      "assets": [
+        {
+          "source_file": "logo.ov",
+          "target_file": "logo.ov"
+        },
+        {
+          "source_file": "title.ov",
+          "target_file": "title.ov"
+        },
+        {
+          "source_file": "crew.bin",
+          "target_file": "crew.bin"
+        },
+        {
+          "source_file": "music.wav",
+          "target_file": "music.wav"
+        },
+        {
+          "source_file": "set.bin",
+          "target_file": "set.bin"
+        }
+      ]
+    }
+  ]
+}
