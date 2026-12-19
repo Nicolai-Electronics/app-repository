@@ -1,0 +1,28 @@
+{
+  "name": "GTA III (OpenRW)",
+  "description": "Grand Theft Auto III on the open OpenRW engine with a software renderer. Bring your own data - the contents of your GTA III folder (Steam) in /gta3 on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-gta",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "OpenRW team (OpenRW) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND Zlib AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND CC0-1.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "openrw.bin"
+    }
+  ]
+}
