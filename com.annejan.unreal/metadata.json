@@ -1,0 +1,25 @@
+{
+  "name": "Unreal",
+  "description": "Unreal (1998) and Unreal Tournament (1999) on SurrealEngine with sound and music. Bring your own data - the Maps Music Sounds System and Textures folders of Unreal Gold in /unreal or of Unreal Tournament in /ut on the SD card. Installs to the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-unreal",
+  "categories": ["games"],
+  "version": "0.2.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Epic MegaGames - SurrealEngine by Magnus Norddahl and contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND Zlib AND MIT AND BSD-2-Clause AND BSD-3-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": ["tanmatsu"],
+      "revision": 2,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "unreal.bin",
+      "external_only": true
+    }
+  ]
+}
