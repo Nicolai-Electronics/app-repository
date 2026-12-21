@@ -1,12 +1,12 @@
 {
   "name": "NURD AND NEW 2026",
-  "description": "The invitation to NURD AND NEW 2026 - the new years week of NURDspace in Wageningen (28 December - 3 January). A 3D story with a song and fireworks. Install to the SD card. Press keys at the end!",
+  "description": "The invitation to NURD AND NEW 2026 - the new years week of NURDspace in Wageningen (28 December - 3 January). A 3D story with a song and fireworks. Press keys at the end! C is carbid. On New Years Eve start it after 23.30 for the real midnight.",
   "repository_url": "https://github.com/annejan/nurd-and-new-2026",
   "categories": [
     "demo",
     "event_related"
   ],
-  "version": "2.2.0",
+  "version": "3.0.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -20,7 +20,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 5,
+      "revision": 6,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "nurdnew.bin",
