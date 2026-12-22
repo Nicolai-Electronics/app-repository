@@ -1,0 +1,28 @@
+{
+  "name": "Fold and Shatter",
+  "description": "A 48 second demo part. A city folds into a tube and breaks like glass and falls as sand. Then it shows how fast each part ran.",
+  "repository_url": "https://github.com/annejan/fold-and-shatter",
+  "categories": [
+    "demo"
+  ],
+  "version": "1.0.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Anne Jan Brouwer",
+  "license_type": "MIT AND BSD-2-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "foldandshatter.bin"
+    }
+  ]
+}
