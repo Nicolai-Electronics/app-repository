@@ -1,0 +1,28 @@
+{
+  "name": "Heroes of Might and Magic II",
+  "description": "Heroes of Might and Magic II on the fheroes2 engine. Bring your own data - the DATA and MAPS and MUSIC folders of the game (GOG Gold works) in /fheroes2 on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-homm2",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "fheroes2 team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-or-later AND LGPL-2.1-or-later AND Zlib AND MIT AND BSD-2-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "fheroes2.bin"
+    }
+  ]
+}
