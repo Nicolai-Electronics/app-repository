@@ -1,0 +1,28 @@
+{
+  "name": "Ink",
+  "description": "A 60 second demo. Coloured ink in a tray of water moves with the music. The badge computes the water and the ink and the music while it plays. Then it shows how fast each part ran. F2 plays it again at a smaller size and faster.",
+  "repository_url": "https://github.com/annejan/tanmatsu-ink",
+  "categories": [
+    "demo"
+  ],
+  "version": "1.0.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Anne Jan Brouwer",
+  "license_type": "MIT AND BSD-2-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "ink.bin"
+    }
+  ]
+}
