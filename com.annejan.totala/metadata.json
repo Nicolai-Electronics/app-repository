@@ -1,0 +1,28 @@
+{
+  "name": "Total Annihilation",
+  "description": "Total Annihilation (1997) from the Byte Tactics decompilation. Bring your own game - copy the .hpi .ufo .ccx and .gp3 files of your paid copy to the folder totala on the SD card. A USB mouse is the best way to play. Early version.",
+  "repository_url": "https://github.com/annejan/tanmatsu-bytetactics",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Cavedog Entertainment, Byte Tactics (decompilation) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "LicenseRef-TotalAnnihilation-Derived AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND Apache-2.0 AND CC0-1.0 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "totala.bin"
+    }
+  ]
+}
