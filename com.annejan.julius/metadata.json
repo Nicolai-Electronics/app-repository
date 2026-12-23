@@ -1,0 +1,28 @@
+{
+  "name": "Caesar III",
+  "description": "Caesar III (1998) on Julius - build and govern a Roman city. Bring your own data - the files of an installed Caesar III (GOG or Steam) in /caesar3 on the SD card. A USB mouse helps.",
+  "repository_url": "https://github.com/annejan/tanmatsu-julius",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Impressions Games, Bianca van Schaik (Julius) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "AGPL-3.0-only AND GPL-3.0-or-later AND MIT AND BSD-2-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "julius.bin"
+    }
+  ]
+}
