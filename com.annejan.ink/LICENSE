@@ -1,9 +1,12 @@
-Ink is under the MIT License. The port kit's sound and SD log components, which are part of
+Ink is under the MIT License, and so is the port kit's code for USB pads, mice and keyboards (the copyright
+lines below that name others are for that code). The port kit's sound and SD log components, which are part of
 the binary, are under the BSD 2-Clause License. Both texts follow.
 
 MIT License
 
 Copyright (c) 2026 Anne Jan Brouwer
+Copyright (c) 2024-2025 chegewara
+Copyright (c) 2025 Badge.Team
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
 associated documentation files (the "Software"), to deal in the Software without restriction, including
