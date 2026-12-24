@@ -1,0 +1,28 @@
+{
+  "name": "Total Annihilation Kingdoms",
+  "description": "Skirmish battles of Total Annihilation Kingdoms (1999) on the OpenKingdoms engine. Bring your own data - copy the .hpi files and the Maps folder of your copy (GOG) to /kingdoms/app on the SD card. A USB mouse works best.",
+  "repository_url": "https://github.com/annejan/tanmatsu-openkingdoms",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Cavedog Entertainment, OpenKingdoms contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-only AND MIT AND Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause AND Zlib",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "kingdoms.bin"
+    }
+  ]
+}
