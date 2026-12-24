@@ -1,0 +1,28 @@
+{
+  "name": "Decay",
+  "description": "A demoscene demo. A school programme from 1987 teaches THE LEAF until something in the ground starts to talk back. A love story in three minutes. No GPU and no data files - all of it is grown on the badge by code. F opens a petri dish.",
+  "repository_url": "https://github.com/annejan/tanmatsu-decay",
+  "categories": [
+    "demo"
+  ],
+  "version": "1.0.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Anne Jan Brouwer",
+  "license_type": "MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "decay.bin"
+    }
+  ]
+}
