@@ -1,0 +1,28 @@
+{
+  "name": "Prince of Persia",
+  "description": "Prince of Persia (1989) on the SDLPoP engine. Bring your own data - copy all .DAT files of the DOS version to /pop/data on the SD card. Tested with version 1.4. With music and sound effects - quicksave - replays.",
+  "repository_url": "https://github.com/annejan/tanmatsu-pop",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "SDLPoP team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND LGPL-2.1-or-later AND Zlib AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "pop.bin"
+    }
+  ]
+}
