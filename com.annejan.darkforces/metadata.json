@@ -1,0 +1,28 @@
+{
+  "name": "Dark Forces",
+  "description": "Star Wars Dark Forces from 1995 on The Force Engine. Bring your own data - DARK.GOB and SOUNDS.GOB and SPRITES.GOB and TEXTURES.GOB and the LFD folder (GOG or Steam) in /darkforces on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-darkforces",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "luciusDXL and contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "darkforces.bin"
+    }
+  ]
+}
