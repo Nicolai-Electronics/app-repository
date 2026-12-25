@@ -15,7 +15,7 @@ This repository and the app built from it are not open source as a whole.
    are under LICENSES/CC0-1.0.txt.
 
 3. components/esp_driver_ppa is Espressif's driver for the PPA from ESP-IDF, with
-   one function more and one repair: Apache-2.0 (LICENSES/Apache-2.0.txt).
+   one function more: Apache-2.0 (LICENSES/Apache-2.0.txt).
 
 4. The submodules have their own licence files. In byte-tactics and
    byte-tactics-moddable the MIT licence covers the parts that their LICENSE
