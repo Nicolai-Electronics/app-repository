@@ -1,0 +1,28 @@
+{
+  "name": "Syndicate",
+  "description": "Syndicate (1993) on the FreeSynd engine. Bring your own data - the files of the DATA folder of Syndicate or Syndicate Plus (the GOG release works) in /freesynd/data on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-syndicate",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "FreeSynd team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT AND Apache-2.0 AND BSD-3-Clause AND BSD-2-Clause AND BSL-1.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "freesynd.bin"
+    }
+  ]
+}
