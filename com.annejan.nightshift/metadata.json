@@ -1,0 +1,28 @@
+{
+  "name": "Night Shift",
+  "description": "A demoscene demo of two minutes. The two large cores sleep and the small low-power core has the night shift - it plays all of the music. With a house as a drum machine and a music box and a tunnel of quilts and sheep to count. F1 plays it again.",
+  "repository_url": "https://github.com/annejan/tanmatsu-night-shift",
+  "categories": [
+    "demo"
+  ],
+  "version": "1.0.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Anne Jan Brouwer",
+  "license_type": "MIT AND BSD-2-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "nightshift.bin"
+    }
+  ]
+}
