@@ -1,0 +1,30 @@
+What is in this folder, its licence, and where its source is.
+
+The source archives named below are attached to the releases of this port:
+https://github.com/annejan/tanmatsu-openttd/releases
+
+openttd.plg, data/openttdd.grf, data/openttdw.grf, data/opntitle.dat, data/no_sound.obs,
+gm/no_music.obm, lang/english.lng, ai/compat_0.7.nut, ai/compat_1.0.nut
+    OpenTTD 1.0.5, GNU General Public License version 2. openttd.plg is the game's engine, built
+    for the Tanmatsu. Source: https://github.com/annejan/tanmatsu-openttd (the port, with OpenTTD
+    as a git submodule at the tag 1.0.5 of https://github.com/OpenTTD/OpenTTD). The licence texts
+    of everything in the engine and the app are in the app's LICENSE file.
+
+data/opengfx/
+    OpenGFX 0.4.7, unchanged, GNU General Public License version 2 (data/opengfx/license.txt).
+    Source: opengfx-0.4.7-source.tar.xz, with the release of this port on GitHub and at
+    https://cdn.openttd.org/opengfx-releases/0.4.7/
+
+data/opensfx/
+    OpenSFX 1.0.3, changed (data/opensfx/CHANGED.txt): Creative Commons Attribution-ShareAlike 3.0
+    Unported, with some sounds also under the GNU General Public License version 2 or later and
+    the Common Development and Distribution License 1.1. data/opensfx/readme.txt names the author
+    and the licence of every sound; data/opensfx/license.txt has the texts. Source:
+    opensfx-1.0.3-source.tar.xz, with the release of this port on GitHub and at
+    https://cdn.openttd.org/opensfx-releases/1.0.3/ ; the change is made by tools/make-sfx.py of
+    the port's repository.
+
+gm/openmsx/
+    OpenMSX 0.4.2, unchanged, GNU General Public License version 2 (gm/openmsx/license.txt;
+    gm/openmsx/readme.txt names the author of every song). Source: openmsx-0.4.2-source.tar.xz,
+    with the release of this port on GitHub and at https://cdn.openttd.org/openmsx-releases/0.4.2/
