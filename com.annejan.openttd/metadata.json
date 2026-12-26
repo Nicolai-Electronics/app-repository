@@ -1,0 +1,263 @@
+{
+  "name": "OpenTTD",
+  "description": "OpenTTD 1.0.5 - the free transport game after Transport Tycoon Deluxe - with the free sets OpenGFX and OpenSFX and OpenMSX for graphics and sound and music. Install and play - nothing to copy. Keyboard or USB mouse. Saved games stay in /sd/openttd.",
+  "repository_url": "https://github.com/annejan/tanmatsu-openttd",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "OpenTTD team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1 AND MIT AND Zlib AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND CC0-1.0 AND Unlicense AND CC-BY-SA-3.0 AND CDDL-1.1",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "openttd.bin",
+      "external_only": true,
+      "assets": [
+        {
+          "source_file": "SOURCES.txt",
+          "target_file": "SOURCES.txt"
+        },
+        {
+          "source_file": "ai/compat_0.7.nut",
+          "target_file": "ai/compat_0.7.nut"
+        },
+        {
+          "source_file": "ai/compat_1.0.nut",
+          "target_file": "ai/compat_1.0.nut"
+        },
+        {
+          "source_file": "data/no_sound.obs",
+          "target_file": "data/no_sound.obs"
+        },
+        {
+          "source_file": "data/opengfx/license.txt",
+          "target_file": "data/opengfx/license.txt"
+        },
+        {
+          "source_file": "data/opengfx/ogfx1_base.grf",
+          "target_file": "data/opengfx/ogfx1_base.grf"
+        },
+        {
+          "source_file": "data/opengfx/ogfxc_arctic.grf",
+          "target_file": "data/opengfx/ogfxc_arctic.grf"
+        },
+        {
+          "source_file": "data/opengfx/ogfxe_extra.grf",
+          "target_file": "data/opengfx/ogfxe_extra.grf"
+        },
+        {
+          "source_file": "data/opengfx/ogfxh_tropical.grf",
+          "target_file": "data/opengfx/ogfxh_tropical.grf"
+        },
+        {
+          "source_file": "data/opengfx/ogfxi_logos.grf",
+          "target_file": "data/opengfx/ogfxi_logos.grf"
+        },
+        {
+          "source_file": "data/opengfx/ogfxt_toyland.grf",
+          "target_file": "data/opengfx/ogfxt_toyland.grf"
+        },
+        {
+          "source_file": "data/opengfx/opengfx.obg",
+          "target_file": "data/opengfx/opengfx.obg"
+        },
+        {
+          "source_file": "data/opengfx/readme.txt",
+          "target_file": "data/opengfx/readme.txt"
+        },
+        {
+          "source_file": "data/opensfx/CHANGED.txt",
+          "target_file": "data/opensfx/CHANGED.txt"
+        },
+        {
+          "source_file": "data/opensfx/license.txt",
+          "target_file": "data/opensfx/license.txt"
+        },
+        {
+          "source_file": "data/opensfx/opensfx.cat",
+          "target_file": "data/opensfx/opensfx.cat"
+        },
+        {
+          "source_file": "data/opensfx/opensfx.obs",
+          "target_file": "data/opensfx/opensfx.obs"
+        },
+        {
+          "source_file": "data/opensfx/readme.txt",
+          "target_file": "data/opensfx/readme.txt"
+        },
+        {
+          "source_file": "data/openttdd.grf",
+          "target_file": "data/openttdd.grf"
+        },
+        {
+          "source_file": "data/openttdw.grf",
+          "target_file": "data/openttdw.grf"
+        },
+        {
+          "source_file": "data/opntitle.dat",
+          "target_file": "data/opntitle.dat"
+        },
+        {
+          "source_file": "gm/no_music.obm",
+          "target_file": "gm/no_music.obm"
+        },
+        {
+          "source_file": "gm/openmsx/5432gone_redfarn.mid",
+          "target_file": "gm/openmsx/5432gone_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/be_sharp_bw_redfarn.mid",
+          "target_file": "gm/openmsx/be_sharp_bw_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/boogi_marabi_redfarn.mid",
+          "target_file": "gm/openmsx/boogi_marabi_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/busy_schedule.mid",
+          "target_file": "gm/openmsx/busy_schedule.mid"
+        },
+        {
+          "source_file": "gm/openmsx/careless_perc_redfarn.mid",
+          "target_file": "gm/openmsx/careless_perc_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/chemistry_lab.mid",
+          "target_file": "gm/openmsx/chemistry_lab.mid"
+        },
+        {
+          "source_file": "gm/openmsx/chuggachugga.mid",
+          "target_file": "gm/openmsx/chuggachugga.mid"
+        },
+        {
+          "source_file": "gm/openmsx/city_blues_redfarn.mid",
+          "target_file": "gm/openmsx/city_blues_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/coconut_run2.mid",
+          "target_file": "gm/openmsx/coconut_run2.mid"
+        },
+        {
+          "source_file": "gm/openmsx/flying_scotsman.mid",
+          "target_file": "gm/openmsx/flying_scotsman.mid"
+        },
+        {
+          "source_file": "gm/openmsx/harp_harmony.mid",
+          "target_file": "gm/openmsx/harp_harmony.mid"
+        },
+        {
+          "source_file": "gm/openmsx/keep_on_rolling.mid",
+          "target_file": "gm/openmsx/keep_on_rolling.mid"
+        },
+        {
+          "source_file": "gm/openmsx/license.txt",
+          "target_file": "gm/openmsx/license.txt"
+        },
+        {
+          "source_file": "gm/openmsx/linns_basket.mid",
+          "target_file": "gm/openmsx/linns_basket.mid"
+        },
+        {
+          "source_file": "gm/openmsx/midnight_snow_run.mid",
+          "target_file": "gm/openmsx/midnight_snow_run.mid"
+        },
+        {
+          "source_file": "gm/openmsx/mighty_giant_run.mid",
+          "target_file": "gm/openmsx/mighty_giant_run.mid"
+        },
+        {
+          "source_file": "gm/openmsx/modern_motion.mid",
+          "target_file": "gm/openmsx/modern_motion.mid"
+        },
+        {
+          "source_file": "gm/openmsx/moo_redfarn.mid",
+          "target_file": "gm/openmsx/moo_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/mosey_along_redfarn.mid",
+          "target_file": "gm/openmsx/mosey_along_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/no_work_song_redfarn.mid",
+          "target_file": "gm/openmsx/no_work_song_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/openmsx.obm",
+          "target_file": "gm/openmsx/openmsx.obm"
+        },
+        {
+          "source_file": "gm/openmsx/readme.txt",
+          "target_file": "gm/openmsx/readme.txt"
+        },
+        {
+          "source_file": "gm/openmsx/relax_song.mid",
+          "target_file": "gm/openmsx/relax_song.mid"
+        },
+        {
+          "source_file": "gm/openmsx/run_for_your_life.mid",
+          "target_file": "gm/openmsx/run_for_your_life.mid"
+        },
+        {
+          "source_file": "gm/openmsx/say_what_redfarn.mid",
+          "target_file": "gm/openmsx/say_what_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/slow_neasy_redfarn.mid",
+          "target_file": "gm/openmsx/slow_neasy_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/the_fast_route.mid",
+          "target_file": "gm/openmsx/the_fast_route.mid"
+        },
+        {
+          "source_file": "gm/openmsx/the_hobo_redfarn.mid",
+          "target_file": "gm/openmsx/the_hobo_redfarn.mid"
+        },
+        {
+          "source_file": "gm/openmsx/train_filled_with_cash.mid",
+          "target_file": "gm/openmsx/train_filled_with_cash.mid"
+        },
+        {
+          "source_file": "gm/openmsx/ttsong_iii_imuh3.mid",
+          "target_file": "gm/openmsx/ttsong_iii_imuh3.mid"
+        },
+        {
+          "source_file": "gm/openmsx/ttsong_iv_imuh3.mid",
+          "target_file": "gm/openmsx/ttsong_iv_imuh3.mid"
+        },
+        {
+          "source_file": "gm/openmsx/tttheme2.mid",
+          "target_file": "gm/openmsx/tttheme2.mid"
+        },
+        {
+          "source_file": "gm/openmsx/ultimate_run.mid",
+          "target_file": "gm/openmsx/ultimate_run.mid"
+        },
+        {
+          "source_file": "gm/openmsx/wood_whistles.mid",
+          "target_file": "gm/openmsx/wood_whistles.mid"
+        },
+        {
+          "source_file": "lang/english.lng",
+          "target_file": "lang/english.lng"
+        },
+        {
+          "source_file": "openttd.plg",
+          "target_file": "openttd.plg"
+        }
+      ]
+    }
+  ]
+}

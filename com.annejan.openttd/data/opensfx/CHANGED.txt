@@ -1,0 +1,5 @@
+This folder is a changed copy of OpenSFX 1.0.3 (https://cdn.openttd.org/opensfx-releases/1.0.3/).
+Changed for the Tanmatsu port of OpenTTD: every sound is at 11025 Hz and 8 bits, in place of
+44100 Hz and 16 bits, and opensfx.obs has the checksum of the changed opensfx.cat. Nothing else.
+The licences of OpenSFX apply to this copy as they do to the original: license.txt and readme.txt.
+The tool that made it: tools/make-sfx.py of the port's repository.
