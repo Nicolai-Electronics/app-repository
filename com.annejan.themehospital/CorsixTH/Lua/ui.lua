@@ -520,10 +520,19 @@ end
 --!
 --! The menu size closest to, but no larger than the height of the currently
 --! set game window is selected. If no image fits that criteria the smallest
---! available image is used.
+--! available image is used. An install may leave the larger images out (a
+--! device with a small screen): an image that is not there is not selected.
 function UI:setMenuBackground()
   local screen_h = self.app.config.height
   local bg_size_idx = 1
+  local bitmap_dir = self.app:getBitmapDir()
+  local function available(bg_size)
+    local file = io.open(bitmap_dir .. "mainmenu" .. bg_size[2] .. ".dat", "rb")
+    if file then
+      file:close()
+    end
+    return file ~= nil
+  end
 
   -- Available mainmenu*.bmp sizes
   local menu_bg_sizes = {
@@ -533,7 +542,7 @@ function UI:setMenuBackground()
   }
 
   for i, bg_size in ipairs(menu_bg_sizes) do
-    if screen_h >= bg_size[2] then
+    if screen_h >= bg_size[2] and (i == 1 or available(bg_size)) then
       bg_size_idx = i
     else
       break

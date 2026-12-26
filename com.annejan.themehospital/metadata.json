@@ -17,7 +17,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 1,
+      "revision": 2,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "themehospital.bin",
@@ -28,136 +28,20 @@
           "target_file": "CorsixTH/Bitmap/aux_ui.dat"
         },
         {
-          "source_file": "CorsixTH/Bitmap/aux_ui.spec",
-          "target_file": "CorsixTH/Bitmap/aux_ui.spec"
-        },
-        {
           "source_file": "CorsixTH/Bitmap/aux_ui.tab",
           "target_file": "CorsixTH/Bitmap/aux_ui.tab"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/bootstrap_font.bmp",
-          "target_file": "CorsixTH/Bitmap/bootstrap_font.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/bootstrap_font.dat",
-          "target_file": "CorsixTH/Bitmap/bootstrap_font.dat"
         },
         {
           "source_file": "CorsixTH/Bitmap/bootstrap_font.pal",
           "target_file": "CorsixTH/Bitmap/bootstrap_font.pal"
         },
         {
-          "source_file": "CorsixTH/Bitmap/bootstrap_font.tab",
-          "target_file": "CorsixTH/Bitmap/bootstrap_font.tab"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/build_room_dialog_close.bmp",
-          "target_file": "CorsixTH/Bitmap/build_room_dialog_close.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/example.spec",
-          "target_file": "CorsixTH/Bitmap/example.spec"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/flag_buildable.bmp",
-          "target_file": "CorsixTH/Bitmap/flag_buildable.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/flag_hospital.bmp",
-          "target_file": "CorsixTH/Bitmap/flag_hospital.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/flag_passable.bmp",
-          "target_file": "CorsixTH/Bitmap/flag_passable.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/flag_travel_east.bmp",
-          "target_file": "CorsixTH/Bitmap/flag_travel_east.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/flag_travel_north.bmp",
-          "target_file": "CorsixTH/Bitmap/flag_travel_north.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/flag_travel_south.bmp",
-          "target_file": "CorsixTH/Bitmap/flag_travel_south.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/flag_travel_west.bmp",
-          "target_file": "CorsixTH/Bitmap/flag_travel_west.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/fullscreen_border_bottom.bmp",
-          "target_file": "CorsixTH/Bitmap/fullscreen_border_bottom.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/fullscreen_border_bottomleft.bmp",
-          "target_file": "CorsixTH/Bitmap/fullscreen_border_bottomleft.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/fullscreen_border_bottomright.bmp",
-          "target_file": "CorsixTH/Bitmap/fullscreen_border_bottomright.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/fullscreen_border_left.bmp",
-          "target_file": "CorsixTH/Bitmap/fullscreen_border_left.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/fullscreen_border_right.bmp",
-          "target_file": "CorsixTH/Bitmap/fullscreen_border_right.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/fullscreen_border_top.bmp",
-          "target_file": "CorsixTH/Bitmap/fullscreen_border_top.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/fullscreen_border_topleft.bmp",
-          "target_file": "CorsixTH/Bitmap/fullscreen_border_topleft.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/fullscreen_border_topright.bmp",
-          "target_file": "CorsixTH/Bitmap/fullscreen_border_topright.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/lib_bmp.lua",
-          "target_file": "CorsixTH/Bitmap/lib_bmp.lua"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/lib_spritesheet.lua",
-          "target_file": "CorsixTH/Bitmap/lib_spritesheet.lua"
-        },
-        {
           "source_file": "CorsixTH/Bitmap/lose.pl8",
           "target_file": "CorsixTH/Bitmap/lose.pl8"
         },
         {
-          "source_file": "CorsixTH/Bitmap/machine_dialog_bar.bmp",
-          "target_file": "CorsixTH/Bitmap/machine_dialog_bar.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/machine_dialog_strength.bmp",
-          "target_file": "CorsixTH/Bitmap/machine_dialog_strength.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/machine_dialog_used.bmp",
-          "target_file": "CorsixTH/Bitmap/machine_dialog_used.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/mainmenu1080.bmp",
-          "target_file": "CorsixTH/Bitmap/mainmenu1080.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/mainmenu1080.dat",
-          "target_file": "CorsixTH/Bitmap/mainmenu1080.dat"
-        },
-        {
           "source_file": "CorsixTH/Bitmap/mainmenu1080.pal",
           "target_file": "CorsixTH/Bitmap/mainmenu1080.pal"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/mainmenu480.bmp",
-          "target_file": "CorsixTH/Bitmap/mainmenu480.bmp"
         },
         {
           "source_file": "CorsixTH/Bitmap/mainmenu480.dat",
@@ -168,68 +52,8 @@
           "target_file": "CorsixTH/Bitmap/mainmenu480.pal"
         },
         {
-          "source_file": "CorsixTH/Bitmap/mainmenu720.bmp",
-          "target_file": "CorsixTH/Bitmap/mainmenu720.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/mainmenu720.dat",
-          "target_file": "CorsixTH/Bitmap/mainmenu720.dat"
-        },
-        {
           "source_file": "CorsixTH/Bitmap/mainmenu720.pal",
           "target_file": "CorsixTH/Bitmap/mainmenu720.pal"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/map_cell_outline.bmp",
-          "target_file": "CorsixTH/Bitmap/map_cell_outline.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/map_cell_outline_east.bmp",
-          "target_file": "CorsixTH/Bitmap/map_cell_outline_east.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/map_cell_outline_north.bmp",
-          "target_file": "CorsixTH/Bitmap/map_cell_outline_north.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/map_cell_outline_south.bmp",
-          "target_file": "CorsixTH/Bitmap/map_cell_outline_south.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/map_cell_outline_west.bmp",
-          "target_file": "CorsixTH/Bitmap/map_cell_outline_west.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/mkbootstrap.lua",
-          "target_file": "CorsixTH/Bitmap/mkbootstrap.lua"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/mkfont.lua",
-          "target_file": "CorsixTH/Bitmap/mkfont.lua"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/mkraw.lua",
-          "target_file": "CorsixTH/Bitmap/mkraw.lua"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/mksheet.lua",
-          "target_file": "CorsixTH/Bitmap/mksheet.lua"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/readme.txt",
-          "target_file": "CorsixTH/Bitmap/readme.txt"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/toolbar_machinemenu_idle.bmp",
-          "target_file": "CorsixTH/Bitmap/toolbar_machinemenu_idle.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/toolbar_machinemenu_pressed.bmp",
-          "target_file": "CorsixTH/Bitmap/toolbar_machinemenu_pressed.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/tree_collapsed.bmp",
-          "target_file": "CorsixTH/Bitmap/tree_collapsed.bmp"
         },
         {
           "source_file": "CorsixTH/Bitmap/tree_ctrl.dat",
@@ -240,24 +64,8 @@
           "target_file": "CorsixTH/Bitmap/tree_ctrl.pal"
         },
         {
-          "source_file": "CorsixTH/Bitmap/tree_ctrl.spec",
-          "target_file": "CorsixTH/Bitmap/tree_ctrl.spec"
-        },
-        {
           "source_file": "CorsixTH/Bitmap/tree_ctrl.tab",
           "target_file": "CorsixTH/Bitmap/tree_ctrl.tab"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/tree_expanded.bmp",
-          "target_file": "CorsixTH/Bitmap/tree_expanded.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/tree_leaf.bmp",
-          "target_file": "CorsixTH/Bitmap/tree_leaf.bmp"
-        },
-        {
-          "source_file": "CorsixTH/Bitmap/tree_level.bmp",
-          "target_file": "CorsixTH/Bitmap/tree_level.bmp"
         },
         {
           "source_file": "CorsixTH/Bitmap/winlevel.pl8",
