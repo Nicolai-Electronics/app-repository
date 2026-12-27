@@ -14,7 +14,7 @@
   "application": [
     {
       "targets": ["tanmatsu"],
-      "revision": 3,
+      "revision": 4,
       "type": "script",
       "interpreter": "at.cavac.graceloader",
       "executable": "app.so",

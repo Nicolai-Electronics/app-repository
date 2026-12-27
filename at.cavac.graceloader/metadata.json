@@ -3,7 +3,7 @@
   "description": "Shared loader for Cavacs apps",
   "repository_url": "https://github.com/nullislandspace/tanmatsu-graceloader",
   "categories": ["tools"],
-  "version": "2.9.0",
+  "version": "2.9.2",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -14,7 +14,7 @@
   "application": [
     {
       "targets": ["tanmatsu"],
-      "revision": 21,
+      "revision": 23,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "application.bin",
