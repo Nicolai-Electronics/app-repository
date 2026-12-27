@@ -1,0 +1,20 @@
+jiskan16-2004-1 / jiskan16-2000-2: JIS X 0213 16x16 bitmap fonts
+Toshiyuki Imamura & HANATAKA Shinya
+Copyright: Public Domain Software (the BDF files say COPYRIGHT "Public Domain")
+
+The archive has no license file. The license is stated on the upstream page
+(http://www12.ocn.ne.jp/~imamura/jisx0213.html, a copy of which is jisx0213.html in
+xfonts-jisx0213_0+20040511.orig.tar.gz; EUC-JP there, UTF-8 here):
+
+本ページにて公開しているフォントは個々の説明にも記してあるようにPublic Domainであり、作者として
+本ページにて一次配布を行っているに過ぎません。したがって、特別な許諾を得ることなく、商用・非商用
+問わず無制限に利用することができます。稀に、商用利用のための文書による利用許諾の問い合わせを受け
+ることがありますが、別途対応することはありません。Public Domainの主旨をご理解下さるようお願い致します。
+
+In English: the fonts published on this page are Public Domain, as each description also says;
+the authors only distribute them first. They may therefore be used without restriction,
+commercially or non-commercially, without asking for permission.
+
+The page also says that the fonts are based on jiskan16 and on the Tachibana (橘) font k14:
+また、本フォントはその由来となったjiskan16や橘フォントk14をベースにしているので、東風フォント開発で
+問題となっているいわゆるパクリの問題に抵触することはありません。

@@ -1,0 +1,43 @@
+IA-32 CPU core (i386c/) of Neko Project 21/W
+=============================================
+
+(Added by the Tanmatsu port.) The licenses of the IA-32 CPU core are given by the upstream files
+LICENSE-I386C.TXT (all of i386c/, including cpucore.c and cpumem.c, except the folders below),
+LICENSE-I386C-FPU.TXT (i386c/ia32/instructions/fpu) and LICENSE-I386C-SIMD.TXT (the MMX/SSE
+folders) in this folder, converted to UTF-8. All of them are the 2-clause BSD license below, with
+these copyright holders:
+
+  Copyright (c) 2002-2004, 2012 NONAKA Kimihiro
+  Copyright (c) 2018-2025 SimK
+  Copyright (c) 2024 Gocaine Project
+  All rights reserved.
+
+Notes for this port: fpemul_softfloat.c (SoftFloat 2) is listed in LICENSE-I386C-FPU.TXT but not
+included; fpemul_softfloat3 is the C++ file fpemul_softfloat3.cpp. The DOSBox-derived FPU emulators
+(fpemul_dosbox.c, fpemul_dosbox2.c, GPL) are not part of this port. The SSE, SSE2, SSE3, SSSE3,
+SSE4 and SSE4a files are compiled, but only their stubs are used (USE_SSE* are not defined).
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions
+are met:
+1. Redistributions of source code must retain the above copyright
+   notice, this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+The x87 FPU of this build is emulated with Berkeley SoftFloat Release 3e
+(i386c/ia32/instructions/fpu/softfloat3/, 3-clause BSD license, see COPYING.txt
+in that folder). The DOSBox-derived FPU emulators of Neko Project 21/W, which are
+under the GPL, are not part of this build.
