@@ -1,0 +1,35 @@
+{
+  "name": "Glest",
+  "description": "Harvest - build - and fight up to three computer players. The 3D strategy game Glest 3.2.2 with scenarios and tutorials. Data included (56 MB) - install to the SD card. Arrows move the pointer - left and right space are its buttons. USB mouse and gamepad.",
+  "repository_url": "https://github.com/annejan/tanmatsu-glest",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "The Glest Team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-or-later AND CC-BY-SA-3.0 AND MIT AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "glest.bin",
+      "external_only": true,
+      "assets": [
+        {
+          "source_file": "glest.zip",
+          "target_file": "glest.zip"
+        }
+      ]
+    }
+  ]
+}
