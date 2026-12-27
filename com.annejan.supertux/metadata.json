@@ -1,0 +1,35 @@
+{
+  "name": "SuperTux",
+  "description": "Run and jump with Tux through 26 levels of Antarctica and two bonus islands. SuperTux 0.1.3 with its music. The game data comes along - install to the SD card. Arrows - space to jump - Ctrl to run and shoot. USB gamepad and mouse.",
+  "repository_url": "https://github.com/annejan/tanmatsu-supertux",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "The SuperTux Team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "supertux.bin",
+      "external_only": true,
+      "assets": [
+        {
+          "source_file": "supertux.zip",
+          "target_file": "supertux.zip"
+        }
+      ]
+    }
+  ]
+}
