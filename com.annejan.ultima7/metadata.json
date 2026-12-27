@@ -1,0 +1,28 @@
+{
+  "name": "Ultima VII",
+  "description": "Ultima VII - The Black Gate and Serpent Isle - on the Exult engine. Bring your own game (its STATIC folder - GOG works) and three files of Exult 1.12.1 on the SD card in /ultima7. The project page says how.",
+  "repository_url": "https://github.com/annejan/tanmatsu-ultima7",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "The Exult Team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-or-later AND Zlib AND MIT AND BSD-2-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "ultima7.bin"
+    }
+  ]
+}
