@@ -18,6 +18,7 @@ The following keys are used:
 | Up/Down        | Move up and down the menus. |
 | Enter          | Activate a menu item        |
 | ESC            | Go back one menu up         |
+| Fn+F2          | Press the KCS Power Cartridge's button |
 
 
 Since the menu structure is still being developed, I'm going to not document more details at this time.
@@ -45,6 +46,10 @@ Since the menu structure is still being developed, I'm going to not document mor
   typed for you; the menu shows the tape position and has PLAY, STOP and rewind.
 
 - A .crt goes in the expansion port and the C64 resets into it.
+
+- With a KCS Power Cartridge in the port, 'Freeze' in the menu or Fn+F2 stops the
+  running program and shows the cartridge's menu. CONTINUE goes on with it.
+  Backups to disk or tape do not work.
 
 ### Joystick emulation
 
