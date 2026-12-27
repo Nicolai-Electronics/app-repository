@@ -1,0 +1,37 @@
+What is in this folder, its licence, and where its source is
+============================================================
+
+The game's data: courses, pictures, fonts, sounds, music and scripts of Tux
+Racer 0.61 (2001), from
+    https://archive.debian.org/debian/pool/main/t/tuxracer-data/
+    tuxracer-data_0.61.orig.tar.gz (the authors' own archive, unchanged)
+    tuxracer-data_0.61-1.diff.gz   (Debian's packaging, with the licence)
+
+Licence: GNU General Public License, version 2 or (at your option) any later
+version. What says so is the file debian/copyright of Debian's package
+"tuxracer-data" 0.61-1 of 25 February 2001, whose only content is this data.
+The archive of the authors has no licence text of its own: its README and
+music/readme name none, and the web pages that came with the program speak of
+the source code only. The text of the licence is in the LICENSE file of the
+app, and in LICENSE.txt of the zip.
+
+Changed for this port, 2026, by tools/data/prepare_data.py of the port:
+- pictures of the ground, the sky and the trees are smaller (128 x 128 at
+  most, the front of the sky 256 x 256, the reflection 64 x 64), and all
+  pictures are packed again; the maps of the courses keep every value;
+- the sounds are 22050 Hz mono, not 44100 Hz stereo.
+The music, the fonts' tables and the scripts are unchanged.
+
+The authors:
+- Tux Racer is by Jasmin F. Patry and Sunspire Studios: Patrick Gilhuly, Eric
+  Hall, Rick Knowles, Vincent Ma, Jasmin Patry, Mark Riddell. Copyright (c)
+  1999-2001 Jasmin F. Patry.
+- Music (music/*.it): Joseph Toscano.
+- Some of the penguin's sounds: James Barnard.
+- Courses in courses/contrib: Ingo Ruhnke (ice_canyon, nebula,
+  ingos_speedway), Julien Canet (jools_big_mountain, downhill_fear), Bill
+  Scherer (penguins_cant_fly), "Steve, Mathieu, Jerome (Flat 6.3, Leeds
+  2000)" (sentinel_towers), David Fries (twin_paths).
+
+"Tux Racer" is a trademark of Jasmin F. Patry. This is an unofficial port: it
+is not made or endorsed by Jasmin F. Patry or Sunspire Studios.
