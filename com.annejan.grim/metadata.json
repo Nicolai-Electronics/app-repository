@@ -1,0 +1,34 @@
+{
+  "name": "Grim Fandango",
+  "description": "Grim Fandango on ScummVM with its software renderer. Bring your own data - the files of Grim Fandango Remastered in /grim on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-grim",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "The ScummVM Team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "grim.bin",
+      "assets": [
+        {
+          "source_file": "engines/grim.plg",
+          "target_file": "engines/grim.plg"
+        }
+      ]
+    }
+  ]
+}
