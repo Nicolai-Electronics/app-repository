@@ -1,6 +1,7 @@
 {
     "name": "Serial terminal",
     "description": "USB-A serial terminal for FTDI PL2303 CH34x and CDC-ACM adapters",
+    "repository_url": "https://github.com/PsychiC-NL/tanmatsu-serial-terminal",
     "categories": [
         "communication",
         "hardware"
@@ -27,4 +28,3 @@
         }
     ]
 }
-
