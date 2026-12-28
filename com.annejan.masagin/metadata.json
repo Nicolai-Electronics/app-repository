@@ -1,0 +1,29 @@
+{
+  "name": "Masagin",
+  "description": "The demo by Neuro and Farbrausch from 2008. An invitation to NVScene in sixteen short scenes with its own music. This is the player only. You make the files of the show on a PC and copy them to the SD card. The repository has the steps.",
+  "repository_url": "https://github.com/annejan/tanmatsu-masagin",
+  "categories": [
+    "demo"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Neuro and Farbrausch (Masagin), Leonard Ritter (Linux port) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "MIT for the player only - the show belongs to its authors and has no licence",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "masagin.bin",
+      "external_only": true
+    }
+  ]
+}
