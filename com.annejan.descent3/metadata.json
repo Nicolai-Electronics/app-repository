@@ -1,0 +1,39 @@
+{
+  "name": "Descent 3",
+  "description": "Descent 3 (1999) on its open source engine drawn in software with sound and music. Keyboard - USB mouse - USB gamepad. Single player. Installs to the SD card. Bring your own data - d3.hog ppics.hog extra*.hog and missions in /descent3 - see the README.",
+  "repository_url": "https://github.com/annejan/tanmatsu-descent3",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Outrage Entertainment - Descent Developers - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND ISC AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND Apache-2.0 AND (Unlicense OR CC0-1.0) AND GPL-3.0-or-later WITH GCC-exception-3.1",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "descent3.bin",
+      "assets": [
+        {
+          "source_file": "d3.plg",
+          "target_file": "d3.plg"
+        },
+        {
+          "source_file": "d3-tanmatsu.hog",
+          "target_file": "d3-tanmatsu.hog"
+        }
+      ],
+      "external_only": true
+    }
+  ]
+}
