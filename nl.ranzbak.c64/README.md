@@ -15,7 +15,9 @@ The following keys are used:
 | Key            | Description                 |
 | -------------- | --------------------------- |
 | Purple diamond | Show or hide menu           |
-| Up/Down        | Move up and down the menus. |
+| Up/Down        | Move up and down the menus. Hold to go on, faster after a second. |
+| Left/Right     | One screen up or down       |
+| A-Z, 0-9       | In a list: to the next name that starts with it |
 | Enter          | Activate a menu item        |
 | ESC            | Go back one menu up         |
 | Fn+F2          | Press the KCS Power Cartridge's button |
