@@ -1,0 +1,28 @@
+{
+  "name": "Little Big Adventure 2",
+  "description": "The second adventure of Twinsen (1997) with its music and voices and films on the whole screen. Bring your own data - the files of the Steam version in the folder lba2 on the SD card - the README has the list. Keyboard or USB gamepad.",
+  "repository_url": "https://github.com/annejan/tanmatsu-lba2",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Adeline Software - LBA2 Classic Community - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-only AND LGPL-2.1-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1 AND OFL-1.1 AND MIT AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND CC0-1.0 AND Unlicense",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "lba2.bin"
+    }
+  ]
+}
