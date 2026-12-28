@@ -42,17 +42,18 @@ part keeps its own licence. All of them allow this combination.
    submodule) are by Sean Barrett, under the MIT licence or the Unlicense,
    as the user chooses. This app uses them under the MIT licence.
 
-4. The Tanmatsu port (main, components/commandergenius/port, the build
-   files and tools) is copyright (c) 2026 Anne Jan Brouwer. The SPDX header
-   of each file gives its licence:
+4. The Tanmatsu port (main, components/commandergenius/port,
+   components/picolibc_put_fix, the build files and tools) is copyright (c)
+   2026 Anne Jan Brouwer. The SPDX header of each file gives its licence:
    - GPL-3.0-or-later: the files written for Commander Genius only (the
      SDL 2 renderer, events, threads, mixer, image and font layers, the
      file look-up, the SD card read cache, the profiler, the component's
      CMakeLists.txt and linker.lf, and tools/profile_*.py).
    - MIT: the platform layer that is shared with the author's other
      Tanmatsu ports (display, panel refresh, crash log, keen_tanmatsu.*,
-     main/main.c), the build files without an SPDX header, and the other
-     tools.
+     main/main.c), the repair for the C library
+     (components/picolibc_put_fix), the build files without an SPDX header,
+     and the other tools.
    - BSD-2-Clause: audio_out.* and sdlog.*.
    - Zlib: port/SDL_config_tanmatsu.h and the SDL_mixer, SDL_image and
      SDL_ttf headers in components/commandergenius/shim, written for this
