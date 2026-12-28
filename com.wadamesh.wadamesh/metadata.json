@@ -5,7 +5,7 @@
         "hardware",
         "tools"
     ],
-    "version": "1.0.114",
+    "version": "1.0.115",
     "icon": {
         "16x16": "icon16.png",
         "32x32": "icon32.png",
@@ -20,7 +20,7 @@
                 "tanmatsu",
                 "konsool"
             ],
-            "revision": 114,
+            "revision": 115,
             "bsp_version": 2,
             "type": "appfs",
             "executable": "wadamesh.bin",
