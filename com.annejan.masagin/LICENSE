@@ -1,0 +1,56 @@
+Masagin on the Tanmatsu
+=======================
+
+Masagin, the demo, is by Neuro and Farbrausch (2008). Leonard Ritter ported it
+to Linux and Vulkan in 2026: https://github.com/paniq/masagin.
+
+1. The show belongs to its authors: the shapes, the script and the music, in
+   the files loader.dat, masagin.dat and masagin.ogg, the pictures of it, and
+   the app's icons, which are cut out of one. The source that they were made from
+   carries no licence. Nothing here gives a licence for them.
+   The three files are not in this repository and not in its releases;
+   tools/fetch.sh makes them from that source.
+
+2. The player and the renderer in this repository are new, written for the
+   badge, and hold none of the original's source files. They are under the MIT
+   licence below, as is tpk_crashlog, tpk_sdlog and tpk_heartbeat of
+   tanmatsu-port-kit (https://github.com/annejan/tanmatsu-port-kit).
+
+3. stb_vorbis by Sean Barrett is in the public domain. The letters of the error
+   screen are unscii-16 by Viznut (http://viznut.fi/unscii/), in the public
+   domain (CC0-1.0).
+
+4. The badge's support package (badgeteam/badge-bsp and the components that it
+   needs, fetched by the build) is under the MIT licence: copyright (c) 2025
+   Nicolai Electronics, badge-bsp also (c) 2024 Orange-Murker. Among them,
+   under other licences: Espressif's components for the display panel,
+   copyright (c) Espressif Systems (Shanghai) CO LTD, under Apache-2.0; bmi270,
+   copyright (c) 2025 Nicolai Electronics and (c) 2023 Bosch Sensortec GmbH,
+   under the BSD 3-Clause licence.
+
+5. ESP-IDF v6.0.2 (Espressif Systems) is under the Apache License 2.0, with
+   parts under MIT (FreeRTOS), BSD licences (the C library) and ISC. The
+   compiler's runtime library (libgcc) is under GPL-3.0-or-later with the GCC
+   Runtime Library Exception 3.1. The texts are with ESP-IDF:
+   https://github.com/espressif/esp-idf/tree/v6.0.2 and in each component.
+
+This port is not made or endorsed by Neuro or Farbrausch.
+
+MIT License
+
+Copyright (c) 2026 Anne Jan Brouwer
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial
+portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
