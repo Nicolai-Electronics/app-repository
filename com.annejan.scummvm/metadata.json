@@ -1,11 +1,11 @@
 {
   "name": "ScummVM",
-  "description": "Adventures on ScummVM. LucasArts SCUMM games up to Curse of Monkey Island - Humongous - Sierra AGI and SCI - Discworld 1 and 2 - Simon the Sorcerer - Zork Nemesis and Grand Inquisitor and more. Bring your own data in /scummvm on the SD card.",
+  "description": "Adventures and RPGs on ScummVM. LucasArts and Humongous - Sierra AGI to SCI32 - Discworld - Simon - Zork - Eye of the Beholder - Ultima IV and VIII - Another World - Little Big Adventure and more. Bring your own data in /scummvm on the SD card.",
   "repository_url": "https://github.com/annejan/tanmatsu-scummvm",
   "categories": [
     "games"
   ],
-  "version": "0.7.2",
+  "version": "0.8.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 9,
+      "revision": 10,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "scummvm.bin",
@@ -31,6 +31,10 @@
         {
           "source_file": "engines/agos.plg",
           "target_file": "engines/agos.plg"
+        },
+        {
+          "source_file": "engines/awe.plg",
+          "target_file": "engines/awe.plg"
         },
         {
           "source_file": "engines/cge.plg",
@@ -65,6 +69,10 @@
           "target_file": "engines/hugo.plg"
         },
         {
+          "source_file": "engines/kyra.plg",
+          "target_file": "engines/kyra.plg"
+        },
+        {
           "source_file": "engines/lure.plg",
           "target_file": "engines/lure.plg"
         },
@@ -79,6 +87,10 @@
         {
           "source_file": "engines/queen.plg",
           "target_file": "engines/queen.plg"
+        },
+        {
+          "source_file": "engines/saga.plg",
+          "target_file": "engines/saga.plg"
         },
         {
           "source_file": "engines/sci.plg",
@@ -99,6 +111,14 @@
         {
           "source_file": "engines/tinsel.plg",
           "target_file": "engines/tinsel.plg"
+        },
+        {
+          "source_file": "engines/twine.plg",
+          "target_file": "engines/twine.plg"
+        },
+        {
+          "source_file": "engines/ultima.plg",
+          "target_file": "engines/ultima.plg"
         },
         {
           "source_file": "engines/zvision.plg",
