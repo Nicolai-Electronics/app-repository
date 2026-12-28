@@ -2,7 +2,8 @@ Pinball for Tanmatsu
 ====================
 
 This app runs the table programs of the DOS games Pinball Fantasies (Digital
-Illusions, 21st Century Entertainment, 1994) and Pinball Dreams Deluxe. It
+Illusions, 21st Century Entertainment, 1994), Pinball Dreams Deluxe and Epic
+Pinball (Epic MegaGames, 1993). It
 needs the files of the original games, which are not part of this app. The parts have these
 licences. LICENSES/ has every licence text; REUSE.toml and the SPDX header of
 each source file say which file is under which.
@@ -31,13 +32,17 @@ version 3 only. Each part keeps its own licence.
    Anne Jan Brouwer. The SPDX header of each of its files gives the
    licence: MIT, BSD-2-Clause, or Unlicense OR CC0-1.0.
 
-4. The rest (main, host, components/pinball, the build files and tools) is
+4. libxmp (components/libxmp/libxmp, a git submodule) plays the music of Epic
+   Pinball. Copyright (C) 1996-2026 Claudio Matsuoka and Hipolito Carraro Jr,
+   under the MIT licence. Only its .PSM loader is built.
+
+5. The rest (main, host, components/pinball, the build files and tools) is
    copyright (c) 2026 Anne Jan Brouwer. The SPDX header of each file gives
    its licence: GPL-3.0-or-later, GPL-2.0-or-later, MIT or CC0-1.0. The
    icons are original art, under the MIT licence. The font
    (components/pinball/port/font8x8.h) is in the public domain.
 
-5. The app binary also has these libraries in it. They are not in this
+6. The app binary also has these libraries in it. They are not in this
    repository: the build gets them from ESP-IDF and from the component
    registry (dependencies.lock has the versions).
    - ESP-IDF v6.0.2 and the Espressif components for USB and the display
@@ -53,9 +58,10 @@ version 3 only. Each part keeps its own licence.
    - bmi270: copyright (c) 2025 Nicolai Electronics and (c) 2023 Bosch
      Sensortec GmbH, under the BSD 3-Clause licence.
 
-Pinball Fantasies and Pinball Dreams are trademarks of their owners. This port is not made, endorsed
-or supported by the owners of the games or by the authors of Fake86, pbf-table
-or Pinball Fantasies Encore.
+Pinball Fantasies, Pinball Dreams and Epic Pinball are trademarks of their
+owners. This port is not made, endorsed or supported by the owners of the
+games or by the authors of Fake86, pbf-table, Pinball Fantasies Encore or
+libxmp.
 
 
 ==============================================================================
