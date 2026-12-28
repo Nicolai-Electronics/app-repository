@@ -1,17 +1,17 @@
 {
-  "name": "Pinball Fantasies and Dreams",
-  "description": "The tables of Pinball Fantasies and Pinball Dreams Deluxe. Scrolling view or the whole table with the badge upright. Keyboard or USB gamepad. Bring your own data - put game.gog of the GOG release in /pinball on the SD card.",
+  "name": "Pinball Fantasies - Dreams - Epic",
+  "description": "The tables of Pinball Fantasies and Pinball Dreams and Epic Pinball. Scrolling view or the whole table with the badge upright. Keyboard or USB gamepad. Bring your own data - put the files of the GOG releases in /pinball on the SD card. See the README.",
   "repository_url": "https://github.com/annejan/tanmatsu-pinball",
   "categories": [
     "games"
   ],
-  "version": "0.1.0",
+  "version": "0.2.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
     "64x64": "icon64.png"
   },
-  "author": "Digital Illusions - 21st Century Entertainment - Fake86 by Mike Chambers - Pinball Fantasies Encore by Pedro Catalao - Tanmatsu port by Anne Jan Brouwer",
+  "author": "Digital Illusions - 21st Century Entertainment - Epic MegaGames - Fake86 by Mike Chambers - Pinball Fantasies Encore by Pedro Catalao - libxmp by Claudio Matsuoka and Hipolito Carraro Jr - Tanmatsu port by Anne Jan Brouwer",
   "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND MIT AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause",
   "license_file": "LICENSE",
   "application": [
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 1,
+      "revision": 2,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "pinball.bin"
