@@ -4,12 +4,16 @@ Masagin on the Tanmatsu
 Masagin, the demo, is by Neuro and Farbrausch (2008). Leonard Ritter ported it
 to Linux and Vulkan in 2026: https://github.com/paniq/masagin.
 
-1. The show belongs to its authors: the shapes, the script and the music, in
-   the files loader.dat, masagin.dat and masagin.ogg, the pictures of it, and
-   the app's icons, which are cut out of one. The source that they were made from
-   carries no licence. Nothing here gives a licence for them.
-   The three files are not in this repository and not in its releases;
-   tools/fetch.sh makes them from that source.
+1. The show is the work of its authors: the shapes, the script and the music,
+   in the files loader.dat, masagin.dat and masagin.ogg, the pictures of it, and
+   the app's icons, which are cut out of one. It is not under the MIT licence
+   below. It is released here as public domain with the okay of creators of
+   the show, with credit and links. Please keep those with it:
+   Masagin by Neuro and Farbrausch, 2008: paniq, chaos, kb, faith, pittip, cp,
+   tournesol. https://www.pouet.net/prod.php?which=50131
+   https://github.com/paniq/masagin
+   The three files are in the releases and not in this repository;
+   tools/fetch.sh makes the same files from Leonard Ritter's repository.
 
 2. The player and the renderer in this repository are new, written for the
    badge, and hold none of the original's source files. They are under the MIT
