@@ -3,7 +3,8 @@ Pinball for Tanmatsu
 
 This app runs the table programs of the DOS games Pinball Fantasies (Digital
 Illusions, 21st Century Entertainment, 1994), Pinball Dreams Deluxe and Epic
-Pinball (Epic MegaGames, 1993). It
+Pinball (Epic MegaGames, 1993), and the tables of Pinball Illusions (Digital
+Illusions, 21st Century Entertainment, 1995) as native code. It
 needs the files of the original games, which are not part of this app. The parts have these
 licences. LICENSES/ has every licence text; REUSE.toml and the SPDX header of
 each source file say which file is under which.
@@ -36,13 +37,21 @@ version 3 only. Each part keeps its own licence.
    Pinball. Copyright (C) 1996-2026 Claudio Matsuoka and Hipolito Carraro Jr,
    under the MIT licence. Only its .PSM loader is built.
 
-5. The rest (main, host, components/pinball, the build files and tools) is
+5. The tables of Pinball Illusions (components/illusions) are a translation
+   to C++ of pinball-illusions-native
+   (https://github.com/voobrazimoe/pinball-illusions-native, 66ea378),
+   copyright (c) 2026 voobrazimoe, under the MIT licence. tools/go2cpp makes
+   the files in gen; engine.cpp and sound.cpp have parts of it too. The
+   reader of the game's archive (components/pinball/port/pb_archive.c, and in
+   tools/extract_game.py) is after a tool of the same project.
+
+6. The rest (main, host, components/pinball, the build files and tools) is
    copyright (c) 2026 Anne Jan Brouwer. The SPDX header of each file gives
    its licence: GPL-3.0-or-later, GPL-2.0-or-later, MIT or CC0-1.0. The
    icons are original art, under the MIT licence. The font
    (components/pinball/port/font8x8.h) is in the public domain.
 
-6. The app binary also has these libraries in it. They are not in this
+7. The app binary also has these libraries in it. They are not in this
    repository: the build gets them from ESP-IDF and from the component
    registry (dependencies.lock has the versions).
    - ESP-IDF v6.0.2 and the Espressif components for USB and the display
@@ -58,10 +67,10 @@ version 3 only. Each part keeps its own licence.
    - bmi270: copyright (c) 2025 Nicolai Electronics and (c) 2023 Bosch
      Sensortec GmbH, under the BSD 3-Clause licence.
 
-Pinball Fantasies, Pinball Dreams and Epic Pinball are trademarks of their
-owners. This port is not made, endorsed or supported by the owners of the
-games or by the authors of Fake86, pbf-table, Pinball Fantasies Encore or
-libxmp.
+Pinball Fantasies, Pinball Dreams, Pinball Illusions and Epic Pinball are
+trademarks of their owners. This port is not made, endorsed or supported by the owners of the
+games or by the authors of Fake86, pbf-table, Pinball Fantasies Encore,
+pinball-illusions-native or libxmp.
 
 
 ==============================================================================
