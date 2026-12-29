@@ -1,0 +1,28 @@
+{
+  "name": "Outlaws",
+  "description": "The western shooter by LucasArts from 1997 with a new engine. Bring your own data - make the folder /outlaws for the SD card from your copy of the game with the script in the repository. Tested with the Steam Remaster. The films are not in it yet.",
+  "repository_url": "https://github.com/annejan/tanmatsu-outlaws",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "LucasArts - engine and Tanmatsu port by Anne Jan Brouwer with parts of The Force Engine and OutlawsVR",
+  "license_type": "GPL-2.0-only AND GPL-2.0-or-later AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND OFL-1.1 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "outlaws.bin"
+    }
+  ]
+}
