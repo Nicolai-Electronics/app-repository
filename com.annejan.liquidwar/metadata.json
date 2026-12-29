@@ -1,0 +1,35 @@
+{
+  "name": "Liquid War",
+  "description": "The free game of 1998 with a new kind of fight - your army flows like a liquid to your cursor. Up to six players on one badge - two on the keyboard and the rest with USB gamepads and mice. Computer players fill the free places. 150 maps.",
+  "repository_url": "https://github.com/annejan/tanmatsu-liquidwar",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Thomas Colcombet and Christian Mauduit - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-or-later AND MIT AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND OFL-1.1",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "liquidwar.bin",
+      "external_only": true,
+      "assets": [
+        {
+          "source_file": "liquidwar.dat",
+          "target_file": "liquidwar.dat"
+        }
+      ]
+    }
+  ]
+}
