@@ -10,9 +10,10 @@ You need your own copy of the game, *Forsaken Remastered* from
 
 ## State
 
-Version 0.1.0: single player, all 32 missions of Forsaken Remastered, with sound, music and saved games. What was tested, and how:
+Version 0.1.1: single player, all 32 missions of Forsaken Remastered, with sound, music and saved games. What was tested, and how:
 
-- **Nobody has played this version by hand.** Earlier builds were, by the badge's owner on 28 December 2026: the menus with keys and gamepad,
+- **Nobody has played this version by hand.** It is 0.1.0 with one repair, in the load of a mission. On a PC, 20 seconds of each mission without a player ended
+  in the same state with both. The tests on the badge below are of 0.1.0. Builds before 0.1.0 were played by hand, by the badge's owner on 28 December 2026: the menus with keys and gamepad,
   about two minutes in Volcano and, with build 9032019, 71 seconds in Bio-Lab, with a USB gamepad and with sound: "very playable".
 - **By script on the badge, 29 December 2026** (build 4ba67e5, the same game with a log): 30 of the 32 missions. All 30 started, saved, loaded that save,
   showed all their rooms and left. No crash, no late refresh of the panel in 46,121, no gap in the music, never less than 6.6 MB of memory free.
@@ -56,8 +57,8 @@ Volcano is from build 9032019, the others are from 4ba67e5. In the rooms the 30 
 - The four missions with "64" in their names end three seconds after the last enemy. That rule was inferred from the files.
 - No multiplayer, no bots, no films.
 - The game was played with one kind of USB gamepad (Google Stadia). A USB mouse was tried on the PC only, with made-up input.
-- **Loading a saved game is slow in three missions:** 13 seconds in Ramqan's Lair, 10.5 in Old Power Station and 8.5 in Tolchok Foundry, and 1.6 to 5.7 in the
-  others. Starting these three takes as much longer. The picture stands still for that time.
+- **Loading a saved game takes 1.6 to 5.7 seconds**, with a picture that stands still. In 0.1.0 it was 13 seconds in Ramqan's Lair, 10.5 in Old Power Station and
+  8.5 in Tolchok Foundry. 0.1.1 repairs the cause: 2.5, 3.1 and 2.2 seconds.
 - The gamma setting shows from the next mission on.
 - A saved game of another version of the engine is refused; its line says "too old to load".
 
@@ -132,6 +133,7 @@ cd tanmatsu-forsaken
 tools/get_engine.sh          # ForsakenX at the commit that patches/engine.patch is for, to work/engine
 make build                   # build/tanmatsu/application.bin, writes /sd/forsaken/forsaken-log.txt
 make build RELEASE=1         # build/tanmatsu-release/application.bin, no log
+make build TEST=1            # build/tanmatsu-test/application.bin, for scripts: writes only in /sd/forsaken/test
 make badgelink install run   # over badgelink; never over a serial port
 ```
 
