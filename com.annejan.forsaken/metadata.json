@@ -1,0 +1,28 @@
+{
+  "name": "Forsaken",
+  "description": "Forsaken (1998) - the shooter on hoverbikes that fly in every direction - on the ForsakenX engine. 32 missions with sound and music. Keyboard or USB gamepad. Bring your own data - made from the GOG version with a tool in the README - in /forsaken.",
+  "repository_url": "https://github.com/annejan/tanmatsu-forsaken",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Probe Entertainment - ForsakenX - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-or-later WITH GCC-exception-3.1 AND MIT AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND ISC AND Zlib AND CC0-1.0 AND Unlicense",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "forsaken.bin"
+    }
+  ]
+}
