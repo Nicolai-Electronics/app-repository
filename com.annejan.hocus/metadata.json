@@ -1,0 +1,28 @@
+{
+  "name": "Hocus Pocus",
+  "description": "The Apogee platform game of 1994 on the Lattice engine with AdLib music. Keyboard or USB gamepad. Bring your own data - buy the game on Steam and put HOCUS.EXE and HOCUS.DAT in /hocus on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-hocus",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Moonlite Software - Apogee - Lattice by PaulloDEC - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "MIT AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "hocus.bin"
+    }
+  ]
+}
