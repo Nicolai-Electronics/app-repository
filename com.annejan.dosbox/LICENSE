@@ -45,7 +45,10 @@ later version, which is below. Other parts have their own licences:
 - Build files, configuration, metadata and icons: CC0-1.0.
 - ESP-IDF, the badge.team BSP and the components that the ESP-IDF
   component manager fetches (see dependencies.lock): their own licences,
-  mostly Apache-2.0 and MIT.
+  mostly Apache-2.0 and MIT. One of them is the motion sensor's driver
+  bmi270, which the BSP puts into every app: Copyright (c) 2025 Nicolai
+  Electronics and Copyright (c) 2023 Bosch Sensortec GmbH. All rights
+  reserved. It is under the BSD 3-Clause licence (BSD-3-Clause).
 
 Each file says which licence it has, or REUSE.toml does. LICENSES/ has the
 texts; metadata/LICENSE, the copy that goes with the app, has them all
