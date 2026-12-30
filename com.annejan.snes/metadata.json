@@ -5,21 +5,21 @@
   "categories": [
     "games"
   ],
-  "version": "0.3.0",
+  "version": "0.3.1",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
     "64x64": "icon64.png"
   },
   "author": "Gary Henderson and the Snes9x team (Snes9x), dking and the ndssfc authors (ndssfc), Frank Hoedemakers (pico-snesPlus), John Park and Adafruit (Retro_Metro) - Tanmatsu port by Anne Jan Brouwer",
-  "license_type": "LicenseRef-Snes9x AND GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND BSD-2-Clause AND Apache-2.0 AND OFL-1.1 AND (Unlicense OR CC0-1.0)",
+  "license_type": "LicenseRef-Snes9x AND GPL-2.0-or-later AND GPL-3.0-or-later AND MIT AND BSD-2-Clause AND Apache-2.0 AND OFL-1.1 AND BSD-3-Clause AND (Unlicense OR CC0-1.0)",
   "license_file": "LICENSE",
   "application": [
     {
       "targets": [
         "tanmatsu"
       ],
-      "revision": 4,
+      "revision": 5,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "snes.bin"
