@@ -1,0 +1,28 @@
+{
+  "name": "Blake Stone",
+  "description": "Blake Stone - Aliens of Gold and Planet Strike - the two shooters by JAM and Apogee from 1993 and 1994. Bring your own data - copy the BS6 files to /blakestone/aog and the VSI files to /blakestone/ps on the SD card. One game is enough.",
+  "repository_url": "https://github.com/annejan/tanmatsu-blakestone",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.1",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "JAM Productions and Apogee - BStone by Boris Bendovsky - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-or-later AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND OFL-1.1 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "blakestone.bin"
+    }
+  ]
+}
