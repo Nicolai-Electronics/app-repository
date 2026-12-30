@@ -1,0 +1,28 @@
+{
+  "name": "Atari Lynx",
+  "description": "Atari Lynx handheld. Plays lnx cartridges and free o programs from /lynx on the SD card - also in a zip. Turned games - saved states - scores. Keys or a USB gamepad. Needs no system ROM. No games included.",
+  "repository_url": "https://github.com/annejan/tanmatsu-lynx",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "K. Wilkins (Handy) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "MIT AND Zlib AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND CC0-1.0 AND OFL-1.1 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "lynx.bin"
+    }
+  ]
+}
