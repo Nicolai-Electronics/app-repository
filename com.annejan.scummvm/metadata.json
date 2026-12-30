@@ -1,11 +1,11 @@
 {
   "name": "ScummVM",
-  "description": "Adventures and RPGs on ScummVM. LucasArts and Humongous - Sierra AGI to SCI32 - Discworld - Simon - Zork - Eye of the Beholder - Ultima IV and VIII - Another World - Little Big Adventure and more. Bring your own data in /scummvm on the SD card.",
+  "description": "Adventures and RPGs on ScummVM. LucasArts and Humongous - Sierra AGI to SCI32 - Discworld - Toonstruck - Zork - Eye of the Beholder - Ultima IV and VIII - Another World - Little Big Adventure and more. Bring your own data in /scummvm on the SD card.",
   "repository_url": "https://github.com/annejan/tanmatsu-scummvm",
   "categories": [
     "games"
   ],
-  "version": "0.8.0",
+  "version": "0.9.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 10,
+      "revision": 11,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "scummvm.bin",
@@ -81,6 +81,10 @@
           "target_file": "engines/made.plg"
         },
         {
+          "source_file": "engines/neverhood.plg",
+          "target_file": "engines/neverhood.plg"
+        },
+        {
           "source_file": "engines/parallaction.plg",
           "target_file": "engines/parallaction.plg"
         },
@@ -111,6 +115,10 @@
         {
           "source_file": "engines/tinsel.plg",
           "target_file": "engines/tinsel.plg"
+        },
+        {
+          "source_file": "engines/toon.plg",
+          "target_file": "engines/toon.plg"
         },
         {
           "source_file": "engines/twine.plg",
