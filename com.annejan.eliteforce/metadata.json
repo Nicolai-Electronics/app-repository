@@ -1,0 +1,43 @@
+{
+  "name": "Elite Force",
+  "description": "Star Trek Voyager - Elite Force (2000) - the campaign with speech and music. Keyboard - USB mouse - USB gamepad. Only for owners of the full game - bring your own data converted on a Linux PC - see the README. Free - game code under Raven Software terms.",
+  "repository_url": "https://github.com/annejan/tanmatsu-eliteforce",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Raven Software - AwayTeamEF and ioquake3 contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND LicenseRef-Raven-Limited-Use AND MPL-2.0 AND IJG AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Zlib AND Apache-2.0 AND (Unlicense OR CC0-1.0) AND GPL-3.0-or-later WITH GCC-exception-3.1",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "eliteforce.bin",
+      "assets": [
+        {
+          "source_file": "efgame.plg",
+          "target_file": "efgame.plg"
+        },
+        {
+          "source_file": "efui.plg",
+          "target_file": "efui.plg"
+        },
+        {
+          "source_file": "efgame-efui-LICENSE.txt",
+          "target_file": "efgame-efui-LICENSE.txt"
+        }
+      ],
+      "external_only": true
+    }
+  ]
+}
