@@ -1,0 +1,42 @@
+{
+  "name": "Atari ST",
+  "description": "Atari 520 ST and 1040 ST and STE in colour or black and white. Starts with the free EmuTOS or with your own TOS. Plays st and msa and stx disks from /atarist on the SD card - also inside a zip. No games included. Keys - USB gamepad - USB mouse.",
+  "repository_url": "https://github.com/annejan/tanmatsu-atarist",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Robert Lucencic (esp32ste) - Karl Stenerud (Musashi) - the EmuTOS development team - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "MIT AND GPL-2.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND OFL-1.1 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "atarist.bin",
+      "assets": [
+        {
+          "source_file": "etos192us.img",
+          "target_file": "etos192us.img"
+        },
+        {
+          "source_file": "etos256us.img",
+          "target_file": "etos256us.img"
+        },
+        {
+          "source_file": "EMUTOS-LICENSE.txt",
+          "target_file": "EMUTOS-LICENSE.txt"
+        }
+      ]
+    }
+  ]
+}
