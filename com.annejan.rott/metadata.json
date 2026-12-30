@@ -1,0 +1,28 @@
+{
+  "name": "Rise of the Triad",
+  "description": "The Apogee shooter Rise of the Triad - Dark War from 1995 with the Taradino engine. Bring your own data - copy DARKWAR.WAD and DARKWAR.RTL and ROTTSITE.RTC from your copy of the game (GOG or Steam) to the folder /rott on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-rott",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Apogee Software - engine Taradino by Fabian Greffrath and contributors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND OFL-1.1 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "rott.bin"
+    }
+  ]
+}
