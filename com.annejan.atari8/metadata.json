@@ -1,0 +1,28 @@
+{
+  "name": "Atari 8-bit",
+  "description": "Atari 400 and 800 and 800XL and 130XE. Starts with the free AltirraOS and Altirra BASIC or with your own ROMs. Plays atr disks - xex programs - car cartridges - cas tapes from /atari8 on the SD card - also in a zip. No games included. Keys - USB gamepad.",
+  "repository_url": "https://github.com/annejan/tanmatsu-atari8",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Robert Lucencic (esp32xl) - Avery Lee (AltirraOS and Altirra BASIC) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "MIT AND FSFAP AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND CC0-1.0 AND OFL-1.1 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "atari8.bin"
+    }
+  ]
+}
