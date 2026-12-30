@@ -1,0 +1,35 @@
+{
+  "name": "Pixel Heartbeat",
+  "description": "A demoscene demo. Tanmatsu brings the fire back. It starts as the badge boots and then flies into the picture - 3.5 minutes of old game memories in 3D set to a song. No GPU. F1 plays it again.",
+  "repository_url": "https://github.com/annejan/tanmatsu-brings-fire-back",
+  "categories": [
+    "demo"
+  ],
+  "version": "1.0.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Anne Jan Brouwer",
+  "license_type": "MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND CC0-1.0",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "pixelheartbeat.bin",
+      "external_only": true,
+      "assets": [
+        {
+          "source_file": "music.wav",
+          "target_file": "music.wav"
+        }
+      ]
+    }
+  ]
+}
