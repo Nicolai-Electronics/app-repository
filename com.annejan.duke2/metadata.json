@@ -1,0 +1,28 @@
+{
+  "name": "Duke Nukem II",
+  "description": "The 1993 platform game with all four episodes. AdLib music - digital effects - films. Keyboard or USB gamepad. Bring your own data - put NUKEM2.CMP and NUKEM2.F1 to F5 of the full version in /duke2 on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-duke2",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Apogee Software - RigelEngine and Duke2Reconstructed by Nikolai Wuttke - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND MIT AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "duke2.bin"
+    }
+  ]
+}
