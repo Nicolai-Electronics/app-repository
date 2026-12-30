@@ -67,6 +67,13 @@ and nothing in MultiMesh is licensed under it.
 - `nicolaielectronics/bmi270` — Copyright (c) 2025 Nicolai Electronics;
   Copyright (c) 2023 Bosch Sensortec GmbH. All rights reserved.
 
+## SIL Open Font License 1.1
+
+- Noto Emoji — Copyright 2013 Google LLC. The pictures in
+  `components/mm_ui/emoji_data.c` are reduced from its artwork by
+  `tools/gen_emoji.py` and stay under that licence, whose text is in
+  `LICENSE-noto-emoji.txt` (in this repository, `components/mm_ui/`).
+
 ## Cryptographic constants
 
 Two published network keys appear in the source, and both are public defaults

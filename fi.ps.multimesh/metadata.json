@@ -1,8 +1,9 @@
 {
   "name": "MultiMesh",
   "description": "Mesh communications for MeshCore and Meshtastic - switched with one key.",
+  "repository_url": "https://github.com/petrisi/tanmatsu-multimesh",
   "categories": ["communication", "tools"],
-  "version": "0.10.0",
+  "version": "0.11.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -15,7 +16,7 @@
     {
       "targets": ["tanmatsu"],
       "type": "appfs",
-      "revision": 48,
+      "revision": 49,
       "bsp_version": 1,
       "executable": "multimesh.bin",
       "assets": []
