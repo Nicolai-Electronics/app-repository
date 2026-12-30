@@ -6,9 +6,10 @@ Doom for Tanmatsu is built from Crispy Doom
 Chocolate Doom and id Software's Doom source release.
 
 The engine (components/crispy/crispy-doom) is copyright (c) 1993-1996 Id
-Software, Inc., 1993-2008 Raven Software, 2005-2014 Simon Howard and
-2014-2026 Fabian Greffrath, under the GNU General Public License, version 2
-or any later version. The Tanmatsu port's own files are under the same
+Software, Inc., 1993-2008 Raven Software, 1996 Rogue Entertainment /
+Velocity, Inc., 2005-2014 Simon Howard, 2010 James Haley and Samuel
+Villarreal, and 2014-2026 Fabian Greffrath, under the GNU General Public
+License, version 2 or any later version. The Tanmatsu port's own files are under the same
 licence. The app also links components of tanmatsu-port-kit that are under
 the GNU General Public License, version 3 or any later version. So the app as
 a whole is under the GNU General Public License, version 3 or any later
