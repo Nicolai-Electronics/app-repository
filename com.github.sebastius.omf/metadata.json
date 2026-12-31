@@ -5,7 +5,7 @@
     "categories": [
         "games"
     ],
-    "version": "0.1.0",
+    "version": "0.1.1",
     "icon": {
         "16x16": "icon16.png",
         "32x32": "icon32.png",
@@ -17,21 +17,21 @@
     "application": [
         {
             "targets": [
-                "tanmatsu"
-            ],
-            "type": "appfs",
-            "revision": 1,
-            "bsp_version": 2,
-            "executable": "omf-tanmatsu.bin"
-        },
-        {
-            "targets": [
                 "why2025"
             ],
             "type": "appfs",
-            "revision": 1,
+            "revision": 2,
             "bsp_version": 2,
             "executable": "omf-why2025.bin"
+        },
+        {
+            "targets": [
+                "tanmatsu"
+            ],
+            "type": "appfs",
+            "revision": 2,
+            "bsp_version": 2,
+            "executable": "omf-tanmatsu.bin"
         }
     ]
 }
