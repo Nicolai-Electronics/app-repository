@@ -1,0 +1,28 @@
+{
+  "name": "Aliens versus Predator",
+  "description": "Aliens versus Predator Classic 2000 by Rebellion. The campaigns of alien and marine and predator. Not for commercial use. Bring your own data - copy avp_huds and avp_rifs and fastfile and language.txt of the game to the folder avp on the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-avp",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Rebellion, creators and owners of the game and its source - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "LicenseRef-Rebellion-AvP AND MIT AND BSD-2-Clause AND Apache-2.0 AND CC0-1.0 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "avp.bin"
+    }
+  ]
+}
