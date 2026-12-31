@@ -1,0 +1,28 @@
+{
+  "name": "Magic Carpet",
+  "description": "Magic Carpet with Hidden Worlds and Magic Carpet 2. Fly over islands and through caves - take mana and build a castle. Keyboard or USB mouse or gamepad. Bring your own games - unpack-cd.py from the repository makes the folder for the SD card.",
+  "repository_url": "https://github.com/annejan/tanmatsu-magiccarpet",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Bullfrog Productions (the game) - the contributors of remc2 and Magic Carpet HD (the engine) - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-3.0-only AND GPL-3.0-or-later AND GPL-2.0-or-later AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND OFL-1.1 AND CC0-1.0 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "magiccarpet.bin"
+    }
+  ]
+}
