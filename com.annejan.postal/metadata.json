@@ -1,0 +1,28 @@
+{
+  "name": "POSTAL",
+  "description": "POSTAL by Running With Scissors from 1997 with its two add-ons and the challenges. For adults - a violent game. Bring your own data - put the folder res of POSTAL Classic and Uncut in /postal on the SD card. No multiplayer.",
+  "repository_url": "https://github.com/annejan/tanmatsu-postal",
+  "categories": [
+    "games"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Running With Scissors - Tanmatsu port by Anne Jan Brouwer",
+  "license_type": "GPL-2.0-only AND MIT AND BSD-2-Clause AND BSD-3-Clause AND Apache-2.0 AND OFL-1.1 AND (Unlicense OR CC0-1.0)",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "postal.bin"
+    }
+  ]
+}
