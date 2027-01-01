@@ -1,0 +1,47 @@
+Dune 2000 for Tanmatsu
+======================
+
+This app is built from the engine of wutaner/dune2000
+(https://github.com/wutaner/dune2000), a reconstruction of the program of
+Dune 2000 (Westwood Studios, 1998). It needs the files of the original CD,
+which are not part of this app. Its game logic was reconstructed from the
+original executable.
+
+The app as a whole is under the GNU General Public License, version 3 or
+later. Each part keeps its own licence. The full texts follow.
+
+1. The engine (components/dune2000/engine, a git submodule at 09ac9cd) and
+   the changes to it (components/dune2000/patches) are under the GNU General
+   Public License, version 3 or later. They are the work of wutaner and the
+   contributors of that project.
+
+2. tanmatsu-port-kit (port-kit, a git submodule) is copyright (c) 2026
+   Anne Jan Brouwer. The SPDX header of each of its files gives the licence:
+   MIT, BSD-2-Clause, or Unlicense OR CC0-1.0. The letters of its menu are
+   the font Saira, copyright 2020 The Saira Project Authors
+   (https://github.com/Omnibus-Type/Saira), under the SIL Open Font License
+   1.1, in the pixels of pax-gfx, copyright (c) 2021-2023 Julian Scheffers,
+   under the MIT licence.
+
+3. The Tanmatsu port (main, host, tools, components/dune2000/badge, port and
+   shim) is copyright (c) 2026 the authors of the Tanmatsu port of Dune 2000.
+   The SPDX header of each file gives its licence: MIT, CC0-1.0 or
+   GPL-3.0-or-later. The icons are original art, under the MIT licence.
+
+4. The app binary also has these libraries in it. They are not in the
+   repository: the build gets them from ESP-IDF and from the component
+   registry (dependencies.lock has the versions).
+   - ESP-IDF v6.0.2 and the Espressif components for USB and the display
+     panel: copyright (c) Espressif Systems (Shanghai) CO LTD, under the
+     Apache License, version 2.0. ESP-IDF has parts by others, under their
+     own licences: see "Copyrights and Licenses" in its documentation.
+   - badge-bsp and the Nicolai Electronics drivers for the audio codec, the
+     panel and the coprocessor: copyright (c) 2025 Nicolai Electronics,
+     badge-bsp also (c) 2024 Orange-Murker, under the MIT licence.
+   - hid-host: copyright (c) 2026 Anne Jan Brouwer, under the MIT licence.
+   - bmi270: copyright (c) 2025 Nicolai Electronics and (c) 2023 Bosch
+     Sensortec GmbH, under the BSD 3-Clause licence.
+
+Dune 2000 and its names are the property of their owners. This port is not
+made, endorsed or supported by Electronic Arts, by the owners of Dune or by
+the developers of the engine.
