@@ -2,7 +2,7 @@
   "name": "WiFi dongle",
   "description": "Turns the Tanmatsu into a USB WiFi adapter for your computer",
   "categories": [
-    "utility"
+    "tools"
   ],
   "version": "1.0.0",
   "icon": {
