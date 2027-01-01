@@ -1,0 +1,24 @@
+{
+    "name": "C6 Firmware",
+    "description": "Manage ESP32-C6 radio firmware images on the SD card. Flash any image to the C6 and download tanmatsu-radio releases from GitHub.",
+    "repository_url": "https://github.com/n0p/tanmatsu-c6fw",
+    "categories": ["tools", "system"],
+    "version": "0.1.0",
+    "icon": {
+        "16x16": "icon16.png",
+        "32x32": "icon32.png",
+        "64x64": "icon64.png"
+    },
+    "author": "n0p",
+    "license_type": "AGPL-3.0-or-later",
+    "license_file": "LICENSE",
+    "application": [
+        {
+            "targets": ["tanmatsu"],
+            "revision": 3,
+            "bsp_version": 1,
+            "type": "appfs",
+            "executable": "application.bin"
+        }
+    ]
+}
