@@ -21,7 +21,17 @@
       "type": "appfs",
       "revision": 1,
       "bsp_version": 2,
-      "executable": "application.bin",
+      "executable": "tanmatsu.bin",
+      "assets": []
+    },
+    {
+      "targets": [
+        "hackaday2025"
+      ],
+      "type": "appfs",
+      "revision": 1,
+      "bsp_version": 2,
+      "executable": "hackaday2025.bin",
       "assets": []
     }
   ]
