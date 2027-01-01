@@ -62,7 +62,7 @@ distribute the engine, free of charge and through the internet only.
 7. The app binary also has these libraries in it. They are not in this
    repository: the build gets them from ESP-IDF and from the component
    registry (dependencies.lock has the versions).
-   - ESP-IDF v6.0.2 and the Espressif components for USB and the display
+   - ESP-IDF v6.1.1 and the Espressif components for USB and the display
      panel: copyright (c) Espressif Systems (Shanghai) CO LTD, under the
      Apache License, version 2.0. ESP-IDF has parts by others, under their
      own licences: see "Copyrights and Licenses" in its documentation.
