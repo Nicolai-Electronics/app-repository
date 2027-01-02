@@ -1,0 +1,34 @@
+{
+  "name": "Barista",
+  "description": "Barista LLM on Tanmatsu",
+  "repository_url": "https://github.com/nullislandspace/tanmatsu-barista-grace",
+  "categories": ["tools"],
+  "version": "0.3.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Rene cavac Schickbauer",
+  "license_type": "MIT",
+  "application": [
+    {
+      "targets": ["tanmatsu"],
+      "revision": 7,
+      "external_only": true,
+      "type": "script",
+      "interpreter": "at.cavac.graceloader",
+      "executable": "app.so",
+      "assets": [
+        {"source_file": "app.so", "target_file": "app.so"},
+        {"source_file": "modules/barista.so", "target_file": "modules/barista.so"},
+        {"source_file": "modules/tinystories.so", "target_file": "modules/tinystories.so"},
+        {"source_file": "modules/tanmatsuexpert.so", "target_file": "modules/tanmatsuexpert.so"},
+        {"source_file": "models.json", "target_file": "models.json"},
+        {"source_file": "barista_model.bin", "target_file": "barista_model.bin"},
+        {"source_file": "tinystories_model.bin", "target_file": "tinystories_model.bin"},
+        {"source_file": "tanmatsuexpert_model.bin", "target_file": "tanmatsuexpert_model.bin"}
+      ]
+    }
+  ]
+}
