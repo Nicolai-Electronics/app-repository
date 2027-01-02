@@ -1,11 +1,11 @@
 {
   "name": "Hexen II",
-  "description": "Hexen II (1997) on Hammer of Thyrion with the software renderer and sound and OPL3 music. USB mouse works. Bring your own data - pak0.pak and pak1.pak of Hexen II 1.11 (Steam or GOG) in /hexen2/data1 on the SD card.",
+  "description": "Hexen II (1997) on Hammer of Thyrion with the software renderer and sound and OPL3 music. USB gamepad and USB mouse work. Bring your own data - pak0.pak and pak1.pak of Hexen II 1.11 (Steam or GOG) in /hexen2/data1 on the SD card.",
   "repository_url": "https://github.com/annejan/tanmatsu-hexen2",
   "categories": [
     "games"
   ],
-  "version": "0.1.0",
+  "version": "0.2.0",
   "icon": {
     "16x16": "icon16.png",
     "32x32": "icon32.png",
@@ -19,7 +19,7 @@
       "targets": [
         "tanmatsu"
       ],
-      "revision": 1,
+      "revision": 2,
       "bsp_version": 2,
       "type": "appfs",
       "executable": "hexen2.bin"
