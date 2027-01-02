@@ -1,0 +1,37 @@
+{
+  "name": "Logbook",
+  "description": "A journal and notes in Markdown with the source and the page on one screen. Works without WiFi. With WiFi you can edit in a browser or sync with your own WebDAV server. English and Dutch.",
+  "repository_url": "https://github.com/sebastius/why2025-tanmatsu",
+  "categories": [
+    "tools"
+  ],
+  "version": "0.1.0",
+  "icon": {
+    "16x16": "icon16.png",
+    "32x32": "icon32.png",
+    "64x64": "icon64.png"
+  },
+  "author": "Sebastian",
+  "license_type": "MIT",
+  "license_file": "LICENSE",
+  "application": [
+    {
+      "targets": [
+        "why2025"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "logbook-why2025.bin"
+    },
+    {
+      "targets": [
+        "tanmatsu"
+      ],
+      "revision": 1,
+      "bsp_version": 2,
+      "type": "appfs",
+      "executable": "logbook-tanmatsu.bin"
+    }
+  ]
+}
